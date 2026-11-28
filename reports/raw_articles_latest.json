@@ -1,19 +1,7 @@
 {
-  "timestamp": "2026-11-28_23-04",
-  "total_articles": 34,
+  "timestamp": "2026-11-29_02-58",
+  "total_articles": 32,
   "articles": [
-    {
-      "title": "FT: математики не до конца понимают решения сложнейших задач, полученные ИИ",
-      "url": "https://tass.ru/nauka/28365261",
-      "source": "ТАСС",
-      "published": "2026-11-28T15:54:46",
-      "description": "Как отмечает газета, прогресс вызывает восхищение, однако одновременно порождает опасения по поводу невостребованности математиков, соблюдения прав интеллектуальной собственности и полезности результатов, полученных без их полного понимания",
-      "tags": [],
-      "category": "general_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
     {
       "title": "FT: математики не могут объяснить предложенное ИИ решение задач",
       "url": "https://www.vedomosti.ru/technology/news/2026/11/28/1416258-predlozhennoe-ii-reshenie",
@@ -27,19 +15,37 @@
       ]
     },
     {
-      "title": "Дмитриев: ИИ помогает готовиться к международным переговорам",
-      "url": "https://www.vedomosti.ru/politics/news/2026/11/27/1416207-ii-pomogaet-gotovitsya",
-      "source": "Ведомости",
-      "published": "2026-11-27T20:19:45",
-      "description": "",
-      "tags": [],
-      "category": "general_news",
+      "title": "Любите «Черное зеркало»? Выключайте, сейчас вам станет по‑настоящему страшно",
+      "url": "https://habr.com/ru/articles/1113448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113448",
+      "source": "Habr_Топ_День",
+      "published": "2026-11-28T07:24:03",
+      "description": "<img src=\"https://habrastorage.org/extt/37/28/c3/3728c3ee9c7702aac9aba5c71ba989b4.png\" /><p><em>Пишу, сам удивленный до глубины души.</em> Ну что, пока вы переживали, что нейросети отнимут у вас работу, они провернули трюк поинтереснее. Они монетизировали ваше одиночество, обанкротились и выставили ваши самые грязные тайны на торги. Официально, через Федеральный суд по делам о банкротстве в штате Делавэр (<a href=\"https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf\" rel=\"noopener nofollow\">дело № 26-11603-BLS</a>, если кому-то нужны пруфы к утреннему кофе).</p><p>Знакомьтесь с главным хоррором конца 2026 года — <a href=\"https://blog.character.ai/chapter-11-update-and-transaction-notice/\" rel=\"noopener nofollow\">банкротством компании </a><strong><a href=\"https://blog.character.ai/chapter-11-update-and-transaction-notice/\" rel=\"noopener nofollow\">Character.AI</a></strong>!</p><p>Масштаб трагедии: <a href=\"https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf#page=6\" rel=\"noopener nofollow\">21,6 миллиона зарегистрированных аккаунтов только из США</a> по состоянию на 13 марта 2025 года (из них 2,1 миллиона — аккаунты пользователей, указавших возраст до 18 лет). На момент банкротства на платформе сидели <a href=\"https://www.ag.state.mn.us/Office/Communications/2026/11/20_CharacterAI.asp\" rel=\"noopener nofollow\">12 миллионов ежемесячно активных юзеров</a>, которые общались с чат-ботами в среднем <strong>по два часа в день</strong>. Люди годами выворачивали там душу перед виртуальными психологами, врачами и вымышленными партнерами: рассказывали о болячках, сексуальной жизни, семейных драмах, психологических кризисах и страхах. </p><p>Обещание оценили ровно в <strong>$10 миллионов</strong>. Именно с такой <a href=\"https://ppc.land/character-ai-drops-request-to-hide-who-backs-its-10m-bidder/\" rel=\"noopener nofollow\">стартовой цены</a> начинаются торги за платформу вместе со всей этой базой человеческих душ.</p> <a href=\"https://habr.com/ru/articles/1113448/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113448#habracut\">Интересно?</a>",
+      "tags": [
+        "tech",
+        "dev"
+      ],
+      "category": "tech_news",
       "matched_keywords": [
-        "ИИ"
+        "AI"
       ]
     },
     {
-      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP-приложению",
+      "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+      "url": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-11-28T20:50:55",
+      "description": "<img src=\"https://habrastorage.org/extt/a6/a6/1f/a6a61fd14e09f16aca4fa0ca51a86d34.jpg\" /><p>Однажды утром Claude Code не ответил на первый же запрос. Вместо ответа пришло вежливое <code>This organization has been disabled</code>, а в почте — письмо от Anthropic’s Safeguards Team: «An internal investigation of suspicious signals associated with your account indicates a violation of our Usage Policy. As a result, we have revoked your access to Claude». Подписку Max за 200 долларов я продлил за шесть дней до этого. Это были самые дорогие шесть дней в моей жизни разработчика. Первым подозреваемым стал кот, который спал на клавиатуре, но он ни при чём.</p><p>Правил я не нарушал. Живу и работаю в стране, где Claude доступен официально, но много езжу: роуминг, гостиничный Wi-Fi, иногда VPN в публичных сетях. Видимо, этого хватило. Подал апелляцию и через девять дней получил шаблонный отказ.</p><p>Позлился и полез разбираться, как всё это устроено. В статье расскажу, куда на самом деле ходит Claude Code (с таблицей, скриптом для проверки и замером), почему <code>ANTHROPIC_BASE_URL</code> перенаправляет меньше, чем кажется, как должен быть устроен шлюз, через который весь трафик уходит из одного места, и где у такого шлюза граница доверия. Клиентская часть открыта на GitHub, серверную опишу схемами и словами.</p> <a href=\"https://habr.com/ru/articles/1113634/?utm_campaign=1113634&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "policy"
+      ]
+    },
+    {
+      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
       "url": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-11-28T19:58:46",
@@ -69,11 +75,11 @@
       ]
     },
     {
-      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
+      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и «зоопарк» агентов",
       "url": "https://habr.com/ru/articles/1113562/?utm_campaign=1113562&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-11-28T14:16:58",
-      "description": "<p>Представьте ситуацию: у вас под рукой рабочая станция мечты. Внутри - свежий i9 Core Ultra (285K), профессиональная видеокарта NVIDIA RTX 4000 Ada / Blackwell (24 ГБ VRAM), два скоростных Samsung 990 Pro по 2 ТБ и “барские” (но ещё не “царские”) 192 ГБ оперативной памяти DDR5. Казалось бы, с таким запасом ОЗУ о слове «нехватка памяти» можно было забыть лет на пять. Но стоило построить на этой машине локальный стенд для автономных ИИ-агентов, как Windows 11 и VirtualBox устроили настоящий технический детектив: при 30+ гигабайтах формально свободной памяти гипервизор наотрез отказывался запускать новые виртуальные машины. Рассказываю, как проходил этот квест, почему отключение файла подкачки на 192 ГБ ОЗУ оказалось ловушкой и как короткий вызов недокументированной функции ядра ntdll.dll решил проблему без потери производительности.</p><p><strong>Уровень 1. Архитектура стенда и завязка сюжета.</strong></p><p>Железо выбиралось под конкретную задачу: полностью локальная, автономная среда разработки с ИИ-агентами без утечки кода в облака. • Хост (Windows 11): на нём в среде Strata крутится одна тяжелая локальная модель - Qwen 3.8 Unsloth Q8 (в “правильной” редакции), расшаренная по локальной сети в режиме OpenAI Compatible API. • Виртуальные машины (VirtualBox): несколько изолированных сред на базе Windows 11 и Kali Linux, внутри которых развёрнуты VS Code + Cline и Hermes Agent. Агенты одновременно дёргают локальный API хоста, пишут код, запускают тесты, пентестят, парсят окружение и дружно познают мир. Чтобы агенты не толкались локтями, виртуалок нужно много, а памяти, как уже было сказано ранее -192 ГБ. Файл подкачки по старой привычке «у меня много ОЗУ, зачем насиловать SSD» был полностью отключен.</p> <a href=\"https://habr.com/ru/articles/1113562/?utm_campaign=1113562&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "description": "<p>Представьте ситуацию: у вас под рукой рабочая станция мечты. Внутри - свежий i9 Core Ultra (285K), профессиональная видеокарта NVIDIA RTX 4000 Ada / Blackwell (24 ГБ VRAM), два скоростных Samsung 990 Pro по 2 ТБ и “барские” (но ещё не “царские”) 192 ГБ оперативной памяти DDR5. Казалось бы, с таким запасом ОЗУ о слове «нехватка памяти» можно было забыть лет на пять. Но стоило построить на этой машине локальный стенд для автономных ИИ-агентов, как Windows 11 и VirtualBox устроили настоящий технический детектив: при 30+ гигабайтах формально свободной памяти гипервизор наотрез отказывался запускать новые виртуальные машины. Рассказываю, как проходил этот квест, почему отключение файла подкачки на 192 ГБ ОЗУ оказалось ловушкой и как короткий вызов недокументированной функции ядра ntdll.dll решил проблему без потери производительности.</p> <a href=\"https://habr.com/ru/articles/1113562/?utm_campaign=1113562&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
       "tags": [
         "ai",
         "ml"
@@ -84,7 +90,7 @@
       ]
     },
     {
-      "title": "Нейросети всё чаще ссылаются на YouTube — где лежит ответ: в заголовке, описании, субтитрах или под видео?",
+      "title": "Нейросети всё чаще ссылаются на YouTube — где лежит ответ: в заголовке, описании, субтитрах или под видео?",
       "url": "https://habr.com/ru/articles/1113554/?utm_campaign=1113554&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-11-28T13:19:55",
@@ -178,7 +184,7 @@
       ]
     },
     {
-      "title": "Любите «Черное зеркало»? Выключайте, сейчас вам станет по-настоящему страшно",
+      "title": "Любите «Черное зеркало»? Выключайте, сейчас вам станет по‑настоящему страшно",
       "url": "https://habr.com/ru/articles/1113448/?utm_campaign=1113448&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-11-28T07:24:03",
@@ -198,36 +204,6 @@
       "source": "Habr_AI",
       "published": "2026-11-28T03:52:15",
       "description": "<img src=\"https://habrastorage.org/extt/7e/59/62/7e59627d51a2b624da971cb9151e1458.png\" /><p>В команде проекта дистрибутива Ubuntu <a href=\"https://discourse.ubuntu.com/t/beyond-a-launcher-a-new-way-to-interact-with-ubuntu/92365\" rel=\"noopener nofollow\">сообщили</a> о работе над новым приложением под названием Ubuntu Launcher. Этот инструмент будет включать в себя возможности ИИ‑ассистента. </p> <a href=\"https://habr.com/ru/articles/1112986/?utm_campaign=1112986&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Вайбкодинг для дизайнеров: разрешить нельзя запретить",
-      "url": "https://habr.com/ru/articles/1113430/?utm_campaign=1113430&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T21:28:42",
-      "description": "<img src=\"https://habrastorage.org/extt/73/98/e2/7398e2e425d30f2f635007fe2082a80b.png\" /><p>Раньше дизайнер приносил макет в Figma и гифку с Dribbble: «Тут карточка выезжает с пружинкой, а при свайпе — лёгкий хаптик». Программист вздыхал и угадывал, сколько миллисекунд длится «приятная пружинка» и на каком Android она взорвёт батарейку.</p><p>Но на дворе ИИ-трансформация, надо меняться. Что в наших силах поменять? Дать дизайнеру ИИ-агента и клавиатуру.</p><p>Дизайнер открывает <s>Claude Code</s> закончился, Codex, OpenCode, AGY, да хоть ZCode — и внезапно он теперь не просто двигает кнопки в Figma, а «тыжпрограммист».</p><p>ПО ставит задачу, и через двадцать минут у нас живой экран. Все в восторге! ПМ, ПО, ПЛ и CPO плачут от радости, ругают лишённых вкуса программистов и уже прикидывают, кого бы сократить. Влить! Срочно влить и катить в прод, чтобы пользователи пищали от счастья при виде «совершенного UI/UX»!</p> <a href=\"https://habr.com/ru/articles/1113430/?utm_campaign=1113430&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ‑стоматолог для Planmeca: от поиска патологий на всей панораме к анализу каждого зуба",
-      "url": "https://habr.com/ru/articles/1113422/?utm_campaign=1113422&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T20:48:50",
-      "description": "<img src=\"https://habrastorage.org/extt/87/11/ab/8711ab3fb66164e9c88b891d774f0490.png\" /><p><em>Исследовательский эксперимент на открытых данных. Это не медицинское изделие и не инструмент диагностики.</em></p><p>Мне нужна была модель, которая работает на снимках конкретного оборудования, Planmeca 3D. Это двумерная панорама, реконструированная из КЛКТ. Открытые датасеты собраны на другой технике. На их валидации метрики выглядят хорошо, но на реальном снимке Planmeca результат оказался другим.</p><p>Ниже я описываю, как перешёл от одного детектора на всю панораму к схеме «найти зуб, присвоить номер FDI, классифицировать отдельно». Заодно рассказываю, что получилось на Planmeca и что не получилось.</p> <a href=\"https://habr.com/ru/articles/1113422/?utm_campaign=1113422&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
       "tags": [
         "ai",
         "ml"
@@ -313,21 +289,6 @@
       ]
     },
     {
-      "title": "Регулирование Ханки: комплексный план от приморских и китайских экспертов - VladNews",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UW9UYndpRTJ0Y2pBdEUzdndoT0xIdEpuTUUydFpSckhtdlBQcmR3T2RBZGpYRG9HR2hWQ2VCU3FKVFVuNDRiQURpR21NZG5KS05DdnJfRS1aNWx3WUpTRkJLUXUxd0VI0gFuQVVfeXFMT04zQ0U3VmVnTWxIcExsb3E3Nk84X2pKNGhjd1h6eVdiMHF0QmNJc3J4RXVJWmprWkw3UDRvZHVUaHgzeFZ3dmpQMmpsVTBVRE9qdXZaRHZlaENIaUhUcGpxWW0yM29TcmxFVms4ekE?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T04:47:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE56UW9UYndpRTJ0Y2pBdEUzdndoT0xIdEpuTUUydFpSckhtdlBQcmR3T2RBZGpYRG9HR2hWQ2VCU3FKVFVuNDRiQURpR21NZG5KS05DdnJfRS1aNWx3WUpTRkJLUXUxd0VI0gFuQVVfeXFMT04zQ0U3VmVnTWxIcExsb3E3Nk84X2pKNGhjd1h6eVdiMHF0QmNJc3J4RXVJWmprWkw3UDRvZHVUaHgzeFZ3dmpQMmpsVTBVRE9qdXZaRHZlaENIaUhUcGpxWW0yM29TcmxFVms4ekE?oc=5\" target=\"_blank\">Регулирование Ханки: комплексный план от приморских и китайских экспертов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VladNews</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "регулирование",
-      "matched_keywords": [
-        "регулирование"
-      ]
-    },
-    {
       "title": "Как мы можем внедрить принципы ESG, не перегружая вьетнамский бизнес? - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDFPTjZDMEpnYVpWYkxZcWhvOHhtR3IzWkJCeG9KazZicXlDZTU5VWYycXJfQUFwaVVUSDlaVWJwOGpidmU1UlhWTndQSjkwbENhWmphUnFKWGpLaFBycDFBeFRrSkdwa0VaaklBNE5uMlZzRzQ4U2J5Y2hIRVJCMmZ3?oc=5",
       "source": "Google News",
@@ -358,6 +319,21 @@
       ]
     },
     {
+      "title": "Как разбиваются сердца тех, кто влюбился в ИИ-бота: главные ИИ-глюки ноября - Ведомости",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3l6NnBIemp5ZnhlVG5IRFdHcnBhZlNqb3pVQ0N5N3ViWmdwUmpERzJlMXVnZkhwQzBJbHd3SldfT21kNU1OVHFUUUgyLW9BWmVCNFJ6UkFYQlZyR2wzRzdWX1lOMjUyVjRVaEJDOE5LMnd6RDV1bkJDSVM4X01pM3k2U3N4WjgwTWtrNzRR?oc=5",
+      "source": "Google News",
+      "published": "2026-11-28T04:50:08",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3l6NnBIemp5ZnhlVG5IRFdHcnBhZlNqb3pVQ0N5N3ViWmdwUmpERzJlMXVnZkhwQzBJbHd3SldfT21kNU1OVHFUUUgyLW9BWmVCNFJ6UkFYQlZyR2wzRzdWX1lOMjUyVjRVaEJDOE5LMnd6RDV1bkJDSVM4X01pM3k2U3N4WjgwTWtrNzRR?oc=5\" target=\"_blank\">Как разбиваются сердца тех, кто влюбился в ИИ-бота: главные ИИ-глюки ноября</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "ИИ‑агенты в виртуальных IT‑компаниях провалили более 90% реальных рабочих задач - Хабр",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mTlVvb1p0S0lqTDhNdEprd0JwSFZBRmRTdGVUb3RWNlpVRlhrZmpkczA5czRaZjhxTW9sOU05QVh5VXI0RjFXb01qeUl3QdIBWEFVX3lxTFBQOW1iaXFNVHlVZm1xU1ZRd2Jxc1RzZEVaQm5HQ0x4M0p1LTRTNVU1UDVFXzF1T3NLQVlFdXVFbUFibC1ZYUpuZTNVMkxFQTFCVnAxSmJGZC0?oc=5",
       "source": "Google News",
@@ -373,26 +349,11 @@
       ]
     },
     {
-      "title": "Разработчик ИИ-агентов Сбера объявил о сотрудничестве с Московской биржей - Финансы Mail",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWxrUmJjd253Yk5FRnIyeU1YZjB0QTNwZS1JLThmZU1ZMUtFR01lbGhfaGlXMGRHWXlITGR1T0h4LU42V1F2VFFEUFppaE1BVkR4dDh3NW9lVHFLZERfYkVXQVU3enJvUFZpS2pPdTFFNDJlWmRSendRbG05NnVDdlY0cFFnTG1Fci12REo4X2o3dTNiYktnRDR3aFN4OEkxYWNMeENzRWlyUkJ0T0hlRG9nd2xNUHJkMXc?oc=5",
+      "title": "Адвокаты раскрыли, чем опасны советы ИИ - ВФокусе Mail",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDNlRmRWWmZIb2xyUTZnbDZyZUN4SVdYQS1VMjBHOFBFTkZlSTRmS25QZlFqc1FTSU1XeWo4dGNLdG45UmRBM3l3a0JRaVpYYTR2cEs0TzNqSzNWbTVvVkp0YkVOOGJMNG1kTU5fLThKYmlRN25fUWNJREFjUElibktmQlo1ZkF0V3c?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T07:22:53",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWxrUmJjd253Yk5FRnIyeU1YZjB0QTNwZS1JLThmZU1ZMUtFR01lbGhfaGlXMGRHWXlITGR1T0h4LU42V1F2VFFEUFppaE1BVkR4dDh3NW9lVHFLZERfYkVXQVU3enJvUFZpS2pPdTFFNDJlWmRSendRbG05NnVDdlY0cFFnTG1Fci12REo4X2o3dTNiYktnRDR3aFN4OEkxYWNMeENzRWlyUkJ0T0hlRG9nd2xNUHJkMXc?oc=5\" target=\"_blank\">Разработчик ИИ-агентов Сбера объявил о сотрудничестве с Московской биржей</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Как разбиваются сердца тех, кто влюбился в ИИ-бота: главные ИИ-глюки ноября - Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3l6NnBIemp5ZnhlVG5IRFdHcnBhZlNqb3pVQ0N5N3ViWmdwUmpERzJlMXVnZkhwQzBJbHd3SldfT21kNU1OVHFUUUgyLW9BWmVCNFJ6UkFYQlZyR2wzRzdWX1lOMjUyVjRVaEJDOE5LMnd6RDV1bkJDSVM4X01pM3k2U3N4WjgwTWtrNzRR?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T04:50:08",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3l6NnBIemp5ZnhlVG5IRFdHcnBhZlNqb3pVQ0N5N3ViWmdwUmpERzJlMXVnZkhwQzBJbHd3SldfT21kNU1OVHFUUUgyLW9BWmVCNFJ6UkFYQlZyR2wzRzdWX1lOMjUyVjRVaEJDOE5LMnd6RDV1bkJDSVM4X01pM3k2U3N4WjgwTWtrNzRR?oc=5\" target=\"_blank\">Как разбиваются сердца тех, кто влюбился в ИИ-бота: главные ИИ-глюки ноября</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
+      "published": "2026-11-28T13:51:39",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDNlRmRWWmZIb2xyUTZnbDZyZUN4SVdYQS1VMjBHOFBFTkZlSTRmS25QZlFqc1FTSU1XeWo4dGNLdG45UmRBM3l3a0JRaVpYYTR2cEs0TzNqSzNWbTVvVkp0YkVOOGJMNG1kTU5fLThKYmlRN25fUWNJREFjUElibktmQlo1ZkF0V3c?oc=5\" target=\"_blank\">Адвокаты раскрыли, чем опасны советы ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ВФокусе Mail</font>",
       "tags": [
         "google_news"
       ],
@@ -418,11 +379,11 @@
       ]
     },
     {
-      "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов - Независимая газета",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5",
+      "title": "Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров - Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T15:36:40",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5\" target=\"_blank\">ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Независимая газета</font>",
+      "published": "2026-11-28T19:47:56",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5\" target=\"_blank\">Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
       "tags": [
         "google_news"
       ],
@@ -448,11 +409,26 @@
       ]
     },
     {
-      "title": "Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров - Компьютерра",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5",
+      "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов - Независимая газета",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T19:47:56",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5\" target=\"_blank\">Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
+      "published": "2026-11-28T15:36:40",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5\" target=\"_blank\">ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Независимая газета</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Армения начала производить собственные беспилотники с ИИ на борту - Вестник Кавказа",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGpNQjVQMEJJZXpNNTBtb0tPZ2VGcUxOaERaWlZmTG5iVDZKcXhVbVNMWkQzaVp0QU9Yb0lQd1JfbjBkYU84TU5RWlZxeklIWkZxZTlvZjEwRHZvMTZpSXNMdnp5amdwVV9BeWh4bHh4MUhZdFkxbUo5UzJFLW5TN3hTalRyRzZMMmRRdXdtdFdrLWNfeHJvbGxyRktnX0XSAUpBVV95cUxOZEJIVjVFdVJZOFptQmZLcjZlcnBLbjdyeHVOU3YyNnlmWkZWZmJGU291d0VtQXFFQmotNWJOZVNHVGFKdXBzS0kxdw?oc=5",
+      "source": "Google News",
+      "published": "2026-11-28T20:07:48",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGpNQjVQMEJJZXpNNTBtb0tPZ2VGcUxOaERaWlZmTG5iVDZKcXhVbVNMWkQzaVp0QU9Yb0lQd1JfbjBkYU84TU5RWlZxeklIWkZxZTlvZjEwRHZvMTZpSXNMdnp5amdwVV9BeWh4bHh4MUhZdFkxbUo5UzJFLW5TN3hTalRyRzZMMmRRdXdtdFdrLWNfeHJvbGxyRktnX0XSAUpBVV95cUxOZEJIVjVFdVJZOFptQmZLcjZlcnBLbjdyeHVOU3YyNnlmWkZWZmJGU291d0VtQXFFQmotNWJOZVNHVGFKdXBzS0kxdw?oc=5\" target=\"_blank\">Армения начала производить собственные беспилотники с ИИ на борту</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Вестник Кавказа</font>",
       "tags": [
         "google_news"
       ],
@@ -478,21 +454,6 @@
       ]
     },
     {
-      "title": "Стали известны победители четвертой национальной премии «Лидеры ИИ» - Объясняем.рф",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaW9KS0VnSzJ5azhfMGhQanVXZmFYUldLaHotS0c5WV9BcFFOOHYweHJYTUlHNTZ5dndRTUd4WnpBQWdUekFOTmFJOGVMby1IT3N4SGczWXV4NmY0RlIwOE42c3JtYWdHVWJSUGxNU09wQnNOZjE2VE1PczJDRDdfZlV2dk85dE02WGJoWFNBZjMwa00yR3pSZnlNUkQwY1lqb2lfbFQwc19ERnVzNTA0UWRiejhOa1U?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T15:48:22",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOaW9KS0VnSzJ5azhfMGhQanVXZmFYUldLaHotS0c5WV9BcFFOOHYweHJYTUlHNTZ5dndRTUd4WnpBQWdUekFOTmFJOGVMby1IT3N4SGczWXV4NmY0RlIwOE42c3JtYWdHVWJSUGxNU09wQnNOZjE2VE1PczJDRDdfZlV2dk85dE02WGJoWFNBZjMwa00yR3pSZnlNUkQwY1lqb2lfbFQwc19ERnVzNTA0UWRiejhOa1U?oc=5\" target=\"_blank\">Стали известны победители четвертой национальной премии «Лидеры ИИ»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Объясняем.рф</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Технологию для повышения энергоэффективности ИИ-центров разработали в ЛЭТИ - Научная Россия",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVMVWVBT0NwRnF5S2hhRDFJMG1PWldKVmFFQkF6ODduS3c4NTVJNnZqemRpQ3hlVHRSQ3dSLWRGdDB1QlJaU2JqU09laDJCOWwxZmoyTXhlVDZZZWhpZzhEbDYwcDNqUGNvTkJvSFdOYTRpNGZoTXZBcGNOb0psT1NhemgzOXpRNEVESmllN3U3a3d3Y2N1cXdaQXNpUkMyQjJCM2xLT3B0U2NfYk1xUg?oc=5",
       "source": "Google News",
@@ -506,27 +467,42 @@
       "matched_keywords": [
         "ИИ"
       ]
+    },
+    {
+      "title": "Даже если на графике нет цифр, ИИ их восстановит. NVIDIA научила нейросеть читать сложные документы - SecurityLab.ru",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uR1VlbGhzdHJ1S0EzeUNkeGdLbzAzZFhyV2Z4TWtjMmxLcEFOWVd5djE3Vl9EYmdvVmlwVVFJcXI0UUdwVnJBMG9CWDMwVHFneWpPeQ?oc=5",
+      "source": "Google News",
+      "published": "2026-11-28T16:30:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uR1VlbGhzdHJ1S0EzeUNkeGdLbzAzZFhyV2Z4TWtjMmxLcEFOWVd5djE3Vl9EYmdvVmlwVVFJcXI0UUdwVnJBMG9CWDMwVHFneWpPeQ?oc=5\" target=\"_blank\">Даже если на графике нет цифр, ИИ их восстановит. NVIDIA научила нейросеть читать сложные документы</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SecurityLab.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
     }
   ],
   "groups": {
     "by_source": {
-      "ТАСС": 1,
-      "Ведомости": 2,
-      "Habr_AI": 13,
+      "Ведомости": 1,
+      "Habr_Топ_День": 1,
+      "Habr_AI": 12,
       "3DNews": 4,
       "VC_ru_Технологии": 1,
       "Google News": 13
     },
     "by_category": {
-      "general_news": 3,
+      "general_news": 1,
       "tech_news": 17,
       "ai_and_regulation": 1,
       "google_news": 13
     },
     "by_keyword": {
-      "ИИ": 29,
-      "AI": 6,
-      "регулирование": 1,
+      "ИИ": 26,
+      "AI": 7,
+      "policy": 1,
       "ESG": 2
     }
   }

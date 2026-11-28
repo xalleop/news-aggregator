@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-28_23-04",
-  "total_articles": 34,
+  "timestamp": "2026-11-29_02-58",
+  "total_articles": 32,
   "sources": {
-    "ТАСС": 1,
-    "Ведомости": 2,
-    "Habr_AI": 13,
+    "Ведомости": 1,
+    "Habr_Топ_День": 1,
+    "Habr_AI": 12,
     "3DNews": 4,
     "VC_ru_Технологии": 1,
     "Google News": 13
@@ -12,24 +12,36 @@
   "top_keywords": [
     [
       "ИИ",
-      29
+      26
     ],
     [
       "AI",
-      6
+      7
     ],
     [
       "ESG",
       2
     ],
     [
-      "регулирование",
+      "policy",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP-приложению",
+      "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-28T20:50:55"
+    },
+    {
+      "title": "Армения начала производить собственные беспилотники с ИИ на борту - Вестник Кавказа",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGpNQjVQMEJJZXpNNTBtb0tPZ2VGcUxOaERaWlZmTG5iVDZKcXhVbVNMWkQzaVp0QU9Yb0lQd1JfbjBkYU84TU5RWlZxeklIWkZxZTlvZjEwRHZvMTZpSXNMdnp5amdwVV9BeWh4bHh4MUhZdFkxbUo5UzJFLW5TN3hTalRyRzZMMmRRdXdtdFdrLWNfeHJvbGxyRktnX0XSAUpBVV95cUxOZEJIVjVFdVJZOFptQmZLcjZlcnBLbjdyeHVOU3YyNnlmWkZWZmJGU291d0VtQXFFQmotNWJOZVNHVGFKdXBzS0kxdw?oc=5",
+      "published": "2026-11-28T20:07:48"
+    },
+    {
+      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
       "source": "Habr_AI",
       "url": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
       "published": "2026-11-28T19:58:46"
@@ -47,22 +59,16 @@
       "published": "2026-11-28T19:16:34"
     },
     {
-      "title": "FT: математики не до конца понимают решения сложнейших задач, полученные ИИ",
-      "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28365261",
-      "published": "2026-11-28T15:54:46"
+      "title": "Даже если на графике нет цифр, ИИ их восстановит. NVIDIA научила нейросеть читать сложные документы - SecurityLab.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uR1VlbGhzdHJ1S0EzeUNkeGdLbzAzZFhyV2Z4TWtjMmxLcEFOWVd5djE3Vl9EYmdvVmlwVVFJcXI0UUdwVnJBMG9CWDMwVHFneWpPeQ?oc=5",
+      "published": "2026-11-28T16:30:00"
     },
     {
       "title": "В России около 70% опрошенных пользователей ИИ не платят за нейросети - Финансы Mail",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXdoTWhyX0FvdllfbThsblM0MFJWRVdseGxvR2phTTNldnV6Q0ZPZ2NKV0VIOE9uM1oxd294UVdYMTE1OUJIWmNjWFFYc0ZYODJxNWVfR3psLVZHZ2dwVm5iWkR1RE5ia2ZWWkNfTFBhbExsUHAweDhtUkYwY0pfemU5LWJzWDhvYlM4SVhJaDNOVUtJRmRoeE0wbndoa21fVExDSWNPOEN6Sk5KeDdVVUFR?oc=5",
       "published": "2026-11-28T15:50:54"
-    },
-    {
-      "title": "Стали известны победители четвертой национальной премии «Лидеры ИИ» - Объясняем.рф",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaW9KS0VnSzJ5azhfMGhQanVXZmFYUldLaHotS0c5WV9BcFFOOHYweHJYTUlHNTZ5dndRTUd4WnpBQWdUekFOTmFJOGVMby1IT3N4SGczWXV4NmY0RlIwOE42c3JtYWdHVWJSUGxNU09wQnNOZjE2VE1PczJDRDdfZlV2dk85dE02WGJoWFNBZjMwa00yR3pSZnlNUkQwY1lqb2lfbFQwc19ERnVzNTA0UWRiejhOa1U?oc=5",
-      "published": "2026-11-28T15:48:22"
     },
     {
       "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов - Независимая газета",
@@ -81,12 +87,6 @@
       "source": "Habr_AI",
       "url": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
       "published": "2026-11-28T14:33:53"
-    },
-    {
-      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113562/?utm_campaign=1113562&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-28T14:16:58"
     }
   ]
 }
