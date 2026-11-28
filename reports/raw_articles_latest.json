@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-28_17-34",
-  "total_articles": 44,
+  "timestamp": "2026-11-28_23-04",
+  "total_articles": 34,
   "articles": [
     {
-      "title": "В Роскосмосе приступили к оцифровке архива для ИИ-модели создания техники",
-      "url": "https://tass.ru/kosmos/28364879",
+      "title": "FT: математики не до конца понимают решения сложнейших задач, полученные ИИ",
+      "url": "https://tass.ru/nauka/28365261",
       "source": "ТАСС",
-      "published": "2026-11-28T10:45:18",
-      "description": "В компании оцифровывают как чертежи, так и научно-исследовательскую документацию и опытно-конструкторские работы, отметил заместитель генерального директора госкорпорации по цифровой трансформации Дмитрий Горшков",
+      "published": "2026-11-28T15:54:46",
+      "description": "Как отмечает газета, прогресс вызывает восхищение, однако одновременно порождает опасения по поводу невостребованности математиков, соблюдения прав интеллектуальной собственности и полезности результатов, полученных без их полного понимания",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -15,11 +15,11 @@
       ]
     },
     {
-      "title": "В России зарегистрировано около 30 решений в сфере ИИ",
-      "url": "https://www.interfax.ru/russia/1132010",
-      "source": "Интерфакс",
-      "published": "2026-11-28T08:59:00",
-      "description": "Порядка 30 программных решений в сфере искусственного интеллекта (ИИ) зарегистрировано в российских исследовательских центрах, разработки уже используются в компаниях, сообщил вице-премьер РФ Дмитрий Чернышенко.\"У нас есть исследовательские центры искусственного интеллекта.",
+      "title": "FT: математики не могут объяснить предложенное ИИ решение задач",
+      "url": "https://www.vedomosti.ru/technology/news/2026/11/28/1416258-predlozhennoe-ii-reshenie",
+      "source": "Ведомости",
+      "published": "2026-11-28T14:39:53",
+      "description": "",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -39,18 +39,33 @@
       ]
     },
     {
-      "title": "По ком звонит Гигачат?",
-      "url": "https://habr.com/ru/articles/1113400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113400",
-      "source": "Habr_Топ_День",
-      "published": "2026-11-27T18:41:23",
-      "description": "<p>26 ноября 2026 года весь AI мир содрогнулся - «Сбер» явил человечеству новую линейку LLM под названием <strong><em>GigaChat 4</em></strong>. После цунами из поздравлений и восторженных комментариев от ботов, пора разгрести все наносное и тленное, и с чувством, с толком, с расстановкой вынести беспристрастный вердикт не только конкретно этой линейке моделей, но и проекту GigaChat в целом. Пристегнитесь, мы начинаем!</p> <a href=\"https://habr.com/ru/articles/1113400/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113400#habracut\">Читать далее</a>",
+      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP-приложению",
+      "url": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-11-28T19:58:46",
+      "description": "<img src=\"https://habrastorage.org/extt/32/9e/74/329e743b1e960719107c4872b870da0c.png\" /><p>Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать внешние инструменты, получать данные из других систем и выполнять реальные действия.</p><p>Представим, что у нас есть AI-ассистент, встроенный в интернет-магазин. Пользователь может задавать ему вопросы:</p> <a href=\"https://habr.com/ru/articles/1113612/?utm_campaign=1113612&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
       "tags": [
-        "tech",
-        "dev"
+        "ai",
+        "ml"
       ],
       "category": "tech_news",
       "matched_keywords": [
         "AI"
+      ]
+    },
+    {
+      "title": "После хайпа ИИ‑агенты оставят рутину коду",
+      "url": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-11-28T14:33:53",
+      "description": "<img src=\"https://habrastorage.org/extt/4a/bc/09/4abc0967071f3d7c5fab441a7333e5fe.jpg\" /><p>Хайп вокруг «ИИ-трансформации» схлопнется, когда бизнес перестанет платить за слова. Качество моделей тут ни при чём. Останется конкретный процесс с болью и метрикой, а слово «ИИ» в его описании станет необязательным.</p><p>В заметке описано что уже видно из практики, откуда берется перекос, а также наш опыт и скромный прогноз на будущее.</p> <a href=\"https://habr.com/ru/articles/1113564/?utm_campaign=1113564&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
       ]
     },
     {
@@ -223,82 +238,6 @@
       ]
     },
     {
-      "title": "По ком звонит Гигачат?",
-      "url": "https://habr.com/ru/articles/1113400/?utm_campaign=1113400&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T18:41:23",
-      "description": "<p>26 ноября 2026 года весь AI мир содрогнулся - «Сбер» явил человечеству новую линейку LLM под названием <strong><em>GigaChat 4</em></strong>. После цунами из поздравлений и восторженных комментариев от ботов, пора разгрести все наносное и тленное, и с чувством, с толком, с расстановкой вынести беспристрастный вердикт не только конкретно этой линейке моделей, но и проекту GigaChat в целом. Пристегнитесь, мы начинаем!</p> <a href=\"https://habr.com/ru/articles/1113400/?utm_campaign=1113400&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Разработка в эпоху ИИ: часть 2",
-      "url": "https://habr.com/ru/companies/naumen/articles/1113352/?utm_campaign=1113352&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T15:17:08",
-      "description": "<img src=\"https://habrastorage.org/extt/1a/77/ba/1a77ba56f54884abccd2410a9f0ba4ce.png\" /><p>Недавно <a href=\"https://habr.com/ru/companies/naumen/articles/1112318/\">говорили</a> о том, как ИИ помогает разработчикам в повседневных задачах и почему его работу важно проверять. Теперь разбираемся, как меняются требования к самим специалистам.</p> <a href=\"https://habr.com/ru/articles/1113352/?utm_campaign=1113352&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Видит ли «Алиса» сны о Чайнике Рассела?",
-      "url": "https://habr.com/ru/articles/1113336/?utm_campaign=1113336&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T14:53:06",
-      "description": "<img src=\"https://habrastorage.org/extt/e0/82/69/e0826942c043a01bb6866c74c22ebd44.jpg\" /><p>Минцифры опубликовало <a href=\"https://regulation.gov.ru/projects/173286/\" rel=\"noopener nofollow\">проект постановления Правительства «Об утверждении Правил подтверждения соответствия больших фундаментальных моделей искусственного интеллекта законодательству Российской Федерации и традиционным российским духовно-нравственным ценностям»</a>.</p><p>Еще раз: это не регламент общественной комиссии при паперти, не ИА «Панорама», это проект постановления правительства страны, которое намерено на <s>серьезных щах</s> научной основе оценивать ИИ на <s>степень мракобесия</s> соответствие <a href=\"http://www.kremlin.ru/acts/bank/48502\" rel=\"noopener nofollow\">высочайше утвержденным «традиционным ценностям»</a>.</p><p>Подтверждением соответствия за счет бюджета Минцифры займется <a href=\"https://www.ispras.ru\" rel=\"noopener nofollow\">ФГБУ науки Институт системного программирования им. В.П. Иванникова РАН</a>.</p><p>Берегись, Anthropic, со своим бездуховным и безнравственным!</p> <a href=\"https://habr.com/ru/articles/1113336/?utm_campaign=1113336&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "Минцифры",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "10 минут в CAD против 3 часов с GPT-6: эксперимент с 3D‑моделированием проставки для вентилятора",
-      "url": "https://habr.com/ru/articles/1112948/?utm_campaign=1112948&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-11-27T14:50:30",
-      "description": "<img src=\"https://habrastorage.org/extt/4e/ad/80/4ead807953b79a5b65bd27ee28178169.png\" /><p>Недавно мне понадобилась простая пластиковая проставка для крепления вентилятора процессорного кулера. Обычно я бы открыл Tinkercad или другой CAD-редактор, потратил 5–10 минут на замеры и моделирование, а затем отправил деталь на 3D-принтер.</p><p>Но стало интересно: а сможет ли ChatGPT на модели GPT-6 сделать то же самое по обычному техническому заданию?</p><p>Результат получился неоднозначным. <strong>Рабочую деталь мы получили, но вместо 5–10 минут потратили около трёх часов общения с ИИ.</strong> Причём большая часть времени ушла совсем не на моделирование.</p> <a href=\"https://habr.com/ru/articles/1112948/?utm_campaign=1112948&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Совкомбанк делает ставку на ИИ-агентов для повышения эффективности бизнеса",
-      "url": "https://www.cnews.ru/news/line/2026-11-27_sovkombank_delaet_stavku",
-      "source": "CNews",
-      "published": "2026-11-27T14:40:00",
-      "description": "Совкомбанк масштабирует внедрение искусственного интеллекта, переходя от использования ИИ-ассистентов к автономным...",
-      "tags": [
-        "tech",
-        "business"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Слухи о взломе RSA с помощью ИИ набирают обороты — что будет с интернетом, если они подтвердятся",
       "url": "https://3dnews.ru/1151930",
       "source": "3DNews",
@@ -344,41 +283,11 @@
       ]
     },
     {
-      "title": "«Сбер» представил мультимодальную ИИ-модель GigaChat Omni — она понимает речь, текст и изображения одновременно",
-      "url": "https://3dnews.ru/1151901",
-      "source": "3DNews",
-      "published": "2026-11-27T15:53:00",
-      "description": "&laquo;Сбер&raquo; представил GigaChat Omni &mdash; мультимодальную нейросеть, способную воспринимать любые комбинации текста, изображений, аудио, видео и формировать текстовые ответы. В компании её назвали первой в России такого класса. Источник изображения: &laquo;Сбер&raquo;",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Бум ИИ обрушил поставки смартфонов на рекордные 21 % — и рынок ещё не достиг дна",
       "url": "https://3dnews.ru/1151922",
       "source": "3DNews",
       "published": "2026-11-28T06:45:00",
       "description": "Мировые поставки смартфонов в III квартале 2026 года рухнули на 21,2 % год к году &mdash; с 327,3 до 258,1 млн устройств. По итоговым данным IDC, это самое резкое годовое падение за всю историю квартальных наблюдений. Главной причиной аналитики называют дефицит и подорожание памяти на фоне бума ИИ. Быстрого восстановления они не ждут: по прогнозу Counterpoint Research, в 2027 году поставки сократятся ещё на 6 %. По словам старшего директора по исследованиям IDC Набилы Попал (Nabila Popal), рынок ещё не достиг дна. С прошлого года затраты производителей смартфонов на память выросли примерно на 400 %. В III квартале рост цен на память замедлился до низких двузначных значений по сравнению со II кварталом, тогда как в предыдущих кварталах цены подскакивали на 50&ndash;100 %. При этом другие ключевые комплектующие тоже остаются дорогими. В IDC считают, что эти ограничения будут сдерживать рынок весь 2027 год, а восстановление возможно не раньше 2028-го.",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Новейшие чипы Nvidia Blackwell обнаружились в китайском дата-центре, у которого нашли связь с любовницей Хуанга",
-      "url": "https://3dnews.ru/1151909",
-      "source": "3DNews",
-      "published": "2026-11-27T18:21:00",
-      "description": "В китайском дата-центре, связанном с предпринимательницей Элис Хуан (Alice Huang), которая стала известная широким массам из-за своей скандальной связи с главой Nvidia Дженсеном Хуангом (Jensen Huang), обнаружились сведения о наличии новейших ИИ-систем Nvidia Blackwell, поставки которых в КНР требуют разрешения властей США. Документы китайских компаний указывают на использование серверной стойки GB300 NVL72 и оборудования GB200. Источник оригинального изображения: Nvidia",
       "tags": [
         "tech",
         "hardware"
@@ -449,11 +358,11 @@
       ]
     },
     {
-      "title": "Адвокаты раскрыли, чем опасны советы ИИ - ВФокусе Mail",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDNlRmRWWmZIb2xyUTZnbDZyZUN4SVdYQS1VMjBHOFBFTkZlSTRmS25QZlFqc1FTSU1XeWo4dGNLdG45UmRBM3l3a0JRaVpYYTR2cEs0TzNqSzNWbTVvVkp0YkVOOGJMNG1kTU5fLThKYmlRN25fUWNJREFjUElibktmQlo1ZkF0V3c?oc=5",
+      "title": "ИИ‑агенты в виртуальных IT‑компаниях провалили более 90% реальных рабочих задач - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mTlVvb1p0S0lqTDhNdEprd0JwSFZBRmRTdGVUb3RWNlpVRlhrZmpkczA5czRaZjhxTW9sOU05QVh5VXI0RjFXb01qeUl3QdIBWEFVX3lxTFBQOW1iaXFNVHlVZm1xU1ZRd2Jxc1RzZEVaQm5HQ0x4M0p1LTRTNVU1UDVFXzF1T3NLQVlFdXVFbUFibC1ZYUpuZTNVMkxFQTFCVnAxSmJGZC0?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T13:51:39",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDNlRmRWWmZIb2xyUTZnbDZyZUN4SVdYQS1VMjBHOFBFTkZlSTRmS25QZlFqc1FTSU1XeWo4dGNLdG45UmRBM3l3a0JRaVpYYTR2cEs0TzNqSzNWbTVvVkp0YkVOOGJMNG1kTU5fLThKYmlRN25fUWNJREFjUElibktmQlo1ZkF0V3c?oc=5\" target=\"_blank\">Адвокаты раскрыли, чем опасны советы ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ВФокусе Mail</font>",
+      "published": "2026-11-28T11:47:21",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mTlVvb1p0S0lqTDhNdEprd0JwSFZBRmRTdGVUb3RWNlpVRlhrZmpkczA5czRaZjhxTW9sOU05QVh5VXI0RjFXb01qeUl3QdIBWEFVX3lxTFBQOW1iaXFNVHlVZm1xU1ZRd2Jxc1RzZEVaQm5HQ0x4M0p1LTRTNVU1UDVFXzF1T3NLQVlFdXVFbUFibC1ZYUpuZTNVMkxFQTFCVnAxSmJGZC0?oc=5\" target=\"_blank\">ИИ‑агенты в виртуальных IT‑компаниях провалили более 90% реальных рабочих задач</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
       "tags": [
         "google_news"
       ],
@@ -464,86 +373,11 @@
       ]
     },
     {
-      "title": "Британские рестораны возвращаются к бронированию по телефону из-за ИИ-агентов, которые разбирают все свободные столики — The Guardian - The Insider",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oaWpUMmJaS19wYkRFYlVCRmNSRFN5S3hJYW02aDRXOC1JTjl0WkFPQmtiOEtfdEpRSlBCQWE0SVU1dDg?oc=5",
+      "title": "Разработчик ИИ-агентов Сбера объявил о сотрудничестве с Московской биржей - Финансы Mail",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWxrUmJjd253Yk5FRnIyeU1YZjB0QTNwZS1JLThmZU1ZMUtFR01lbGhfaGlXMGRHWXlITGR1T0h4LU42V1F2VFFEUFppaE1BVkR4dDh3NW9lVHFLZERfYkVXQVU3enJvUFZpS2pPdTFFNDJlWmRSendRbG05NnVDdlY0cFFnTG1Fci12REo4X2o3dTNiYktnRDR3aFN4OEkxYWNMeENzRWlyUkJ0T0hlRG9nd2xNUHJkMXc?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T10:22:24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oaWpUMmJaS19wYkRFYlVCRmNSRFN5S3hJYW02aDRXOC1JTjl0WkFPQmtiOEtfdEpRSlBCQWE0SVU1dDg?oc=5\" target=\"_blank\">Британские рестораны возвращаются к бронированию по телефону из-за ИИ-агентов, которые разбирают все свободные столики — The Guardian</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Insider</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "В России зарегистрировано около 30 решений в сфере ИИ - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLeXZQLXJCUXNkN1pudWR4VXhrX2FpMkdtSXFvOHNYQWg1X2ZJUHVucWg4OS14cVBCcl9oc3FSeURWQzFUcUEtSWZjUlJ1RVHSAUtBVV95cUxQejR2dHZzbmF6UUd6WFNrNmFaQjVneUpGbXJUZlZ1eWtLcU1TWUZJNTdHR1d3S1V1OFFjMHJiSmJMX2VwaGloM292Qmc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T08:59:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLeXZQLXJCUXNkN1pudWR4VXhrX2FpMkdtSXFvOHNYQWg1X2ZJUHVucWg4OS14cVBCcl9oc3FSeURWQzFUcUEtSWZjUlJ1RVHSAUtBVV95cUxQejR2dHZzbmF6UUd6WFNrNmFaQjVneUpGbXJUZlZ1eWtLcU1TWUZJNTdHR1d3S1V1OFFjMHJiSmJMX2VwaGloM292Qmc?oc=5\" target=\"_blank\">В России зарегистрировано около 30 решений в сфере ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Половина работы моих ИИ-агентов уходит на хозяйство. На деньги 4% / Хабр - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBSGNocUxPSjlGcm1ZQ2YyMTI0OGxpNUNlaURSNlNUcWFPU1dWUDZoYUVua21LVTd0SUNSbUpsSjJkZkg0Nl9ILTZ6VGpnZw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-27T18:11:41",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBSGNocUxPSjlGcm1ZQ2YyMTI0OGxpNUNlaURSNlNUcWFPU1dWUDZoYUVua21LVTd0SUNSbUpsSjJkZkg0Nl9ILTZ6VGpnZw?oc=5\" target=\"_blank\">Половина работы моих ИИ-агентов уходит на хозяйство. На деньги 4% / Хабр</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "В Anthropic разработали тест‑приманку для ИИ‑агентов Siren - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13eDhOQWRweE9mSERrTHFSSzJLaE03UElfMHZZb0ZMNDNkWDZEV0pvOUdlZjR2Nkp2NVBpNzhJU1IyY0o5THh2RU9CaE04UdIBWEFVX3lxTE9NcG04VXNSUmFPMTRQVGZiZkV0TTZER3BjZy1qMzBFaG1waWlveHhrUEJKVnhHZmttaEM3WWhkX1JfQlhtYVp3MnlRTE41cGY1d2NKa3NaaG8?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T11:27:19",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE13eDhOQWRweE9mSERrTHFSSzJLaE03UElfMHZZb0ZMNDNkWDZEV0pvOUdlZjR2Nkp2NVBpNzhJU1IyY0o5THh2RU9CaE04UdIBWEFVX3lxTE9NcG04VXNSUmFPMTRQVGZiZkV0TTZER3BjZy1qMzBFaG1waWlveHhrUEJKVnhHZmttaEM3WWhkX1JfQlhtYVp3MnlRTE41cGY1d2NKa3NaaG8?oc=5\" target=\"_blank\">В Anthropic разработали тест‑приманку для ИИ‑агентов Siren</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Технологию для повышения энергоэффективности ИИ-центров разработали в ЛЭТИ - Научная Россия",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVMVWVBT0NwRnF5S2hhRDFJMG1PWldKVmFFQkF6ODduS3c4NTVJNnZqemRpQ3hlVHRSQ3dSLWRGdDB1QlJaU2JqU09laDJCOWwxZmoyTXhlVDZZZWhpZzhEbDYwcDNqUGNvTkJvSFdOYTRpNGZoTXZBcGNOb0psT1NhemgzOXpRNEVESmllN3U3a3d3Y2N1cXdaQXNpUkMyQjJCM2xLT3B0U2NfYk1xUg?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T11:01:39",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVMVWVBT0NwRnF5S2hhRDFJMG1PWldKVmFFQkF6ODduS3c4NTVJNnZqemRpQ3hlVHRSQ3dSLWRGdDB1QlJaU2JqU09laDJCOWwxZmoyTXhlVDZZZWhpZzhEbDYwcDNqUGNvTkJvSFdOYTRpNGZoTXZBcGNOb0psT1NhemgzOXpRNEVESmllN3U3a3d3Y2N1cXdaQXNpUkMyQjJCM2xLT3B0U2NfYk1xUg?oc=5\" target=\"_blank\">Технологию для повышения энергоэффективности ИИ-центров разработали в ЛЭТИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Научная Россия</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Российские исследовательские центры ИИ зарегистрировали около 30 программных решений - Объясняем.рф",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VtNnhqZkVzYXd0Z2hQS0xyd1hQSVVXYlZ5U21oMUhCWm56Z2hpeGVvN1VnS3Q2SEpkMHpIWk9GVGlydGEzTWpvQ2dTcFBkS0k5bmU3TjJ1dlB6M0ZYWnlxQnZrQXVydzdqQlpicG1lenRVZEVnVXRlbXVVejRDcF9sZzVLb01BNGJjOXAtQ0xlTXl6VjJNdFlXRHpWUmVxZTJsaXFlVTFXRXNSbU5GSDhTeWhyVmlPdzFKd3pnNTNSM0FSWUNQdjZHcHgyQXlZdWc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-28T09:51:20",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2VtNnhqZkVzYXd0Z2hQS0xyd1hQSVVXYlZ5U21oMUhCWm56Z2hpeGVvN1VnS3Q2SEpkMHpIWk9GVGlydGEzTWpvQ2dTcFBkS0k5bmU3TjJ1dlB6M0ZYWnlxQnZrQXVydzdqQlpicG1lenRVZEVnVXRlbXVVejRDcF9sZzVLb01BNGJjOXAtQ0xlTXl6VjJNdFlXRHpWUmVxZTJsaXFlVTFXRXNSbU5GSDhTeWhyVmlPdzFKd3pnNTNSM0FSWUNQdjZHcHgyQXlZdWc?oc=5\" target=\"_blank\">Российские исследовательские центры ИИ зарегистрировали около 30 программных решений</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Объясняем.рф</font>",
+      "published": "2026-11-28T07:22:53",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWxrUmJjd253Yk5FRnIyeU1YZjB0QTNwZS1JLThmZU1ZMUtFR01lbGhfaGlXMGRHWXlITGR1T0h4LU42V1F2VFFEUFppaE1BVkR4dDh3NW9lVHFLZERfYkVXQVU3enJvUFZpS2pPdTFFNDJlWmRSendRbG05NnVDdlY0cFFnTG1Fci12REo4X2o3dTNiYktnRDR3aFN4OEkxYWNMeENzRWlyUkJ0T0hlRG9nd2xNUHJkMXc?oc=5\" target=\"_blank\">Разработчик ИИ-агентов Сбера объявил о сотрудничестве с Московской биржей</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
       "tags": [
         "google_news"
       ],
@@ -569,11 +403,11 @@
       ]
     },
     {
-      "title": "ИИ в здравоохранении. Дайджест Vademecum за 23–28 ноября 2026 года - Vademec.ru",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1g1Tkp4bVk1X3ZkSTlyQ0xEUUVuWVRPSW1ObE5ZclhkbG9ZbWxmYjhnRzhGTnU5bjhBZTFlbU11U1VMRDBzQS1XcGpRTGRxT2xDQURIWmE1ckd1ejlrd0VlLU83ZzdVMGx5UkdVZDMwdnl0NTR0SWJfaWstQUVJX2hVUllfbm1ZUEtlVXlOVGpJN3lIajYtU0U1UTNZMDNqRDA0THA3OGQ?oc=5",
+      "title": "В России зарегистрировано около 30 решений в сфере ИИ - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLeXZQLXJCUXNkN1pudWR4VXhrX2FpMkdtSXFvOHNYQWg1X2ZJUHVucWg4OS14cVBCcl9oc3FSeURWQzFUcUEtSWZjUlJ1RVHSAUtBVV95cUxQejR2dHZzbmF6UUd6WFNrNmFaQjVneUpGbXJUZlZ1eWtLcU1TWUZJNTdHR1d3S1V1OFFjMHJiSmJMX2VwaGloM292Qmc?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T07:58:45",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1g1Tkp4bVk1X3ZkSTlyQ0xEUUVuWVRPSW1ObE5ZclhkbG9ZbWxmYjhnRzhGTnU5bjhBZTFlbU11U1VMRDBzQS1XcGpRTGRxT2xDQURIWmE1ckd1ejlrd0VlLU83ZzdVMGx5UkdVZDMwdnl0NTR0SWJfaWstQUVJX2hVUllfbm1ZUEtlVXlOVGpJN3lIajYtU0U1UTNZMDNqRDA0THA3OGQ?oc=5\" target=\"_blank\">ИИ в здравоохранении. Дайджест Vademecum за 23–28 ноября 2026 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vademec.ru</font>",
+      "published": "2026-11-28T08:59:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLeXZQLXJCUXNkN1pudWR4VXhrX2FpMkdtSXFvOHNYQWg1X2ZJUHVucWg4OS14cVBCcl9oc3FSeURWQzFUcUEtSWZjUlJ1RVHSAUtBVV95cUxQejR2dHZzbmF6UUd6WFNrNmFaQjVneUpGbXJUZlZ1eWtLcU1TWUZJNTdHR1d3S1V1OFFjMHJiSmJMX2VwaGloM292Qmc?oc=5\" target=\"_blank\">В России зарегистрировано около 30 решений в сфере ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
       "tags": [
         "google_news"
       ],
@@ -584,11 +418,11 @@
       ]
     },
     {
-      "title": "Новость \\ Павел Кадочников рассказал о применении ИИ в работе Большого Минфина - minfin.gov.ru",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ydkNvaTR2XzRObXhlTEloeWgxQWJXNF9XdDNNRkN4Q3NFeWhTZlh5WWcyNVB6eHptMjNOU1ZpZUZzdU93YkhvcGdRMTd3U3AzVlNia21KSlFwOWo3c2c?oc=5",
+      "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов - Независимая газета",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5",
       "source": "Google News",
-      "published": "2026-11-27T23:17:53",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ydkNvaTR2XzRObXhlTEloeWgxQWJXNF9XdDNNRkN4Q3NFeWhTZlh5WWcyNVB6eHptMjNOU1ZpZUZzdU93YkhvcGdRMTd3U3AzVlNia21KSlFwOWo3c2c?oc=5\" target=\"_blank\">Новость \\ Павел Кадочников рассказал о применении ИИ в работе Большого Минфина</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">minfin.gov.ru</font>",
+      "published": "2026-11-28T15:36:40",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5\" target=\"_blank\">ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Независимая газета</font>",
       "tags": [
         "google_news"
       ],
@@ -599,11 +433,11 @@
       ]
     },
     {
-      "title": "Контроль над ИИ может быть утрачен раньше, чем это заметят люди - tagilcity.ru",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVDJtX0lWRXlCSFNNVERIRndDbWNTZGQ3bk5OWG9vRVhkb0JCRG93NzM5ZVJsOHFEYjBzd3VDb1E2SXNZUXlYLW96cHRNY1gyY0otRU9Fckd0Mmd6VGZsZ0ZnTGV6MVhOMHNLZ1MxeURHN3hoVUIxTHFFSW05WEJLYUV5Yy1Sc0U4SG05VEVjOGlIZ0ZBNlZKRXJRTHZPZTFrM0h1am9XR1VyaDVTbVFn?oc=5",
+      "title": "В России около 70% опрошенных пользователей ИИ не платят за нейросети - Финансы Mail",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXdoTWhyX0FvdllfbThsblM0MFJWRVdseGxvR2phTTNldnV6Q0ZPZ2NKV0VIOE9uM1oxd294UVdYMTE1OUJIWmNjWFFYc0ZYODJxNWVfR3psLVZHZ2dwVm5iWkR1RE5ia2ZWWkNfTFBhbExsUHAweDhtUkYwY0pfemU5LWJzWDhvYlM4SVhJaDNOVUtJRmRoeE0wbndoa21fVExDSWNPOEN6Sk5KeDdVVUFR?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T12:05:59",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOVDJtX0lWRXlCSFNNVERIRndDbWNTZGQ3bk5OWG9vRVhkb0JCRG93NzM5ZVJsOHFEYjBzd3VDb1E2SXNZUXlYLW96cHRNY1gyY0otRU9Fckd0Mmd6VGZsZ0ZnTGV6MVhOMHNLZ1MxeURHN3hoVUIxTHFFSW05WEJLYUV5Yy1Sc0U4SG05VEVjOGlIZ0ZBNlZKRXJRTHZPZTFrM0h1am9XR1VyaDVTbVFn?oc=5\" target=\"_blank\">Контроль над ИИ может быть утрачен раньше, чем это заметят люди</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">tagilcity.ru</font>",
+      "published": "2026-11-28T15:50:54",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXdoTWhyX0FvdllfbThsblM0MFJWRVdseGxvR2phTTNldnV6Q0ZPZ2NKV0VIOE9uM1oxd294UVdYMTE1OUJIWmNjWFFYc0ZYODJxNWVfR3psLVZHZ2dwVm5iWkR1RE5ia2ZWWkNfTFBhbExsUHAweDhtUkYwY0pfemU5LWJzWDhvYlM4SVhJaDNOVUtJRmRoeE0wbndoa21fVExDSWNPOEN6Sk5KeDdVVUFR?oc=5\" target=\"_blank\">В России около 70% опрошенных пользователей ИИ не платят за нейросети</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
       "tags": [
         "google_news"
       ],
@@ -614,11 +448,11 @@
       ]
     },
     {
-      "title": "ИИ распознал анонимных пользователей по деталям биографии - naukatv.ru",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmUybmJEMlJnR2RqVnZoRW5vYVh2WTVGMEJnd05SamlPTFhNd0szNFJCeU55QzhObUk0b1IyOXBZSl81RDBLLURRdEVKOFBBdS16U2FvSHZWMy1YY3d0clJEMUVOeE1mdUhzYnUwREJZajg4MzMxejlUY25VZFl5TlNSd0lZSUQ3?oc=5",
+      "title": "Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров - Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T14:31:14",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmUybmJEMlJnR2RqVnZoRW5vYVh2WTVGMEJnd05SamlPTFhNd0szNFJCeU55QzhObUk0b1IyOXBZSl81RDBLLURRdEVKOFBBdS16U2FvSHZWMy1YY3d0clJEMUVOeE1mdUhzYnUwREJZajg4MzMxejlUY25VZFl5TlNSd0lZSUQ3?oc=5\" target=\"_blank\">ИИ распознал анонимных пользователей по деталям биографии</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">naukatv.ru</font>",
+      "published": "2026-11-28T19:47:56",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5\" target=\"_blank\">Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
       "tags": [
         "google_news"
       ],
@@ -629,11 +463,11 @@
       ]
     },
     {
-      "title": "Я ненавижу ИИ. Нейросети убили весь кайф от покупки гаджетов - click-or-die.ru",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVpqWkJ6TkZveVFaUHZxWGJFVmdqZFJnOU5IQVZ3cDdnMzVPX3JsdlFWaS1vN3BleXhQUzlVWHExaXE2NjNjWnNYYzBJWkxSdXFNbVM0enBBODVCeHlZVGZ2VnVUWXZmdUFpWWNUZUhLTFhCZTgzM2NZTm5RR0EyNjhlTDZnRGZfaUJtT1BzSzV6QnEyYWRJU1Z3?oc=5",
+      "title": "ИИ решает задачи, над которыми учёные бились десятилетиями, но математики не понимают доказательства - Мойка78.ру",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc3BiNWJHQm9yLTJWaVlkTnJITUg2djZJcW5xb08tU1E2cGdKT2dydS1pRkM1LV9sQmtWekhvUmJIOXc1OFgwZzJOQnJyWlUxX1QxcFBYR0I2Yk1iRWJSU1B1eEhTSlhyNUVyYWljakVNU29fTGNkaXk5ZW1PWmw0Z1ZfcnIxeTh6Rk01ZUF3ZDc0cEt1RDJXTzcwOC00YjVjR2RtdEVyakF6dFZJekZDQUV1RXdhMkVob3dsR3F1UTBQRkFXalhSSDY2MzdsdGd0bFo2ZGF0TnRIWDFDZlVlRw?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T03:42:09",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVpqWkJ6TkZveVFaUHZxWGJFVmdqZFJnOU5IQVZ3cDdnMzVPX3JsdlFWaS1vN3BleXhQUzlVWHExaXE2NjNjWnNYYzBJWkxSdXFNbVM0enBBODVCeHlZVGZ2VnVUWXZmdUFpWWNUZUhLTFhCZTgzM2NZTm5RR0EyNjhlTDZnRGZfaUJtT1BzSzV6QnEyYWRJU1Z3?oc=5\" target=\"_blank\">Я ненавижу ИИ. Нейросети убили весь кайф от покупки гаджетов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">click-or-die.ru</font>",
+      "published": "2026-11-28T19:16:34",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc3BiNWJHQm9yLTJWaVlkTnJITUg2djZJcW5xb08tU1E2cGdKT2dydS1pRkM1LV9sQmtWekhvUmJIOXc1OFgwZzJOQnJyWlUxX1QxcFBYR0I2Yk1iRWJSU1B1eEhTSlhyNUVyYWljakVNU29fTGNkaXk5ZW1PWmw0Z1ZfcnIxeTh6Rk01ZUF3ZDc0cEt1RDJXTzcwOC00YjVjR2RtdEVyakF6dFZJekZDQUV1RXdhMkVob3dsR3F1UTBQRkFXalhSSDY2MzdsdGd0bFo2ZGF0TnRIWDFDZlVlRw?oc=5\" target=\"_blank\">ИИ решает задачи, над которыми учёные бились десятилетиями, но математики не понимают доказательства</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Мойка78.ру</font>",
       "tags": [
         "google_news"
       ],
@@ -644,11 +478,26 @@
       ]
     },
     {
-      "title": "Как общепит и ритейлеры используют ИИ для контроля качества - Shopper’s",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUhHNUQ1elpYOUNCVXpIUHZxSzNMUS1BR3NKRy1waTl1MGNLMV9HUGJUZGhCMEowRWh5VTBzc2tuelkwY1F0YlB6V3JJVldVUTRsT0JYRDM3X1V1WVFQUkZSWU9ubWlhMjZfZVY1cHRYeWx6UU5IeG82aVpJZTFVMFdJal9mSktteU5YX3o2ZFdvUVJLRHZRSHpuNmZ1VTZheWxz?oc=5",
+      "title": "Стали известны победители четвертой национальной премии «Лидеры ИИ» - Объясняем.рф",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaW9KS0VnSzJ5azhfMGhQanVXZmFYUldLaHotS0c5WV9BcFFOOHYweHJYTUlHNTZ5dndRTUd4WnpBQWdUekFOTmFJOGVMby1IT3N4SGczWXV4NmY0RlIwOE42c3JtYWdHVWJSUGxNU09wQnNOZjE2VE1PczJDRDdfZlV2dk85dE02WGJoWFNBZjMwa00yR3pSZnlNUkQwY1lqb2lfbFQwc19ERnVzNTA0UWRiejhOa1U?oc=5",
       "source": "Google News",
-      "published": "2026-11-28T09:00:50",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUhHNUQ1elpYOUNCVXpIUHZxSzNMUS1BR3NKRy1waTl1MGNLMV9HUGJUZGhCMEowRWh5VTBzc2tuelkwY1F0YlB6V3JJVldVUTRsT0JYRDM3X1V1WVFQUkZSWU9ubWlhMjZfZVY1cHRYeWx6UU5IeG82aVpJZTFVMFdJal9mSktteU5YX3o2ZFdvUVJLRHZRSHpuNmZ1VTZheWxz?oc=5\" target=\"_blank\">Как общепит и ритейлеры используют ИИ для контроля качества</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shopper’s</font>",
+      "published": "2026-11-28T15:48:22",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOaW9KS0VnSzJ5azhfMGhQanVXZmFYUldLaHotS0c5WV9BcFFOOHYweHJYTUlHNTZ5dndRTUd4WnpBQWdUekFOTmFJOGVMby1IT3N4SGczWXV4NmY0RlIwOE42c3JtYWdHVWJSUGxNU09wQnNOZjE2VE1PczJDRDdfZlV2dk85dE02WGJoWFNBZjMwa00yR3pSZnlNUkQwY1lqb2lfbFQwc19ERnVzNTA0UWRiejhOa1U?oc=5\" target=\"_blank\">Стали известны победители четвертой национальной премии «Лидеры ИИ»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Объясняем.рф</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Технологию для повышения энергоэффективности ИИ-центров разработали в ЛЭТИ - Научная Россия",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVMVWVBT0NwRnF5S2hhRDFJMG1PWldKVmFFQkF6ODduS3c4NTVJNnZqemRpQ3hlVHRSQ3dSLWRGdDB1QlJaU2JqU09laDJCOWwxZmoyTXhlVDZZZWhpZzhEbDYwcDNqUGNvTkJvSFdOYTRpNGZoTXZBcGNOb0psT1NhemgzOXpRNEVESmllN3U3a3d3Y2N1cXdaQXNpUkMyQjJCM2xLT3B0U2NfYk1xUg?oc=5",
+      "source": "Google News",
+      "published": "2026-11-28T11:19:06",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVMVWVBT0NwRnF5S2hhRDFJMG1PWldKVmFFQkF6ODduS3c4NTVJNnZqemRpQ3hlVHRSQ3dSLWRGdDB1QlJaU2JqU09laDJCOWwxZmoyTXhlVDZZZWhpZzhEbDYwcDNqUGNvTkJvSFdOYTRpNGZoTXZBcGNOb0psT1NhemgzOXpRNEVESmllN3U3a3d3Y2N1cXdaQXNpUkMyQjJCM2xLT3B0U2NfYk1xUg?oc=5\" target=\"_blank\">Технологию для повышения энергоэффективности ИИ-центров разработали в ЛЭТИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Научная Россия</font>",
       "tags": [
         "google_news"
       ],
@@ -662,25 +511,21 @@
   "groups": {
     "by_source": {
       "ТАСС": 1,
-      "Интерфакс": 1,
-      "Ведомости": 1,
-      "Habr_Топ_День": 1,
-      "Habr_AI": 15,
-      "CNews": 1,
-      "3DNews": 6,
+      "Ведомости": 2,
+      "Habr_AI": 13,
+      "3DNews": 4,
       "VC_ru_Технологии": 1,
-      "Google News": 17
+      "Google News": 13
     },
     "by_category": {
       "general_news": 3,
-      "tech_news": 23,
+      "tech_news": 17,
       "ai_and_regulation": 1,
-      "google_news": 17
+      "google_news": 13
     },
     "by_keyword": {
-      "ИИ": 38,
-      "AI": 7,
-      "Минцифры": 1,
+      "ИИ": 29,
+      "AI": 6,
       "регулирование": 1,
       "ESG": 2
     }
