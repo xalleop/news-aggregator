@@ -1,22 +1,24 @@
 {
-  "timestamp": "2026-11-29_17-35",
-  "total_articles": 36,
+  "timestamp": "2026-11-29_23-32",
+  "total_articles": 42,
   "sources": {
     "ТАСС": 1,
-    "Ведомости": 2,
-    "Habr_AI": 15,
+    "Коммерсантъ": 1,
+    "Ведомости": 1,
+    "Habr_AI": 20,
     "iXBT": 1,
-    "3DNews": 2,
-    "Google News": 15
+    "3DNews": 3,
+    "Don't Worry About the Vase": 1,
+    "Google News": 14
   },
   "top_keywords": [
     [
       "ИИ",
-      30
+      34
     ],
     [
       "AI",
-      7
+      9
     ],
     [
       "policy",
@@ -33,64 +35,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
+      "title": "Представлен компактный ИИ для ускоренной разработки микросхем - Наука Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzBreEthSm5HcG91cU9NTXJOVzF0RnZDeDVERko3bWRHRXhOZ2hjMERBZDFudGNqR2daS2tqNG80YU56TDgwRXctVV9FQzNyNnNYVGlmckdjUzZMSC1BSFNUM292WjR6ZnI1ckYzTE9jVkhOSWF2anllLTQ3ZGtOeg?oc=5",
+      "published": "2026-11-29T19:30:00"
+    },
+    {
+      "title": "Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/bothub/articles/1113750/?utm_campaign=1113750&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-29T14:21:51"
+      "url": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T19:06:08"
+    },
+    {
+      "title": "Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZkk0cXVNUWxQMlpiUVh2WDJVMG1jdHFVWWh5V0tYRXFDcmdyX254d09rNmRvMXZ5NHRPN2NsSlVNN0R4bHplOHNaYkdPZ9IBWEFVX3lxTFBOOWVENldwTzZQTjJtd1pJNW1sb3lSTEN1X204aXlPdG1SOWI3RmZPYk82WU9nWW5NbVFVcEdHWWtTbEhORkt5VVE5MnZiOW5oTkVZNm9aenI?oc=5",
+      "published": "2026-11-29T19:06:08"
+    },
+    {
+      "title": "Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T18:37:14"
     },
     {
       "title": "Новая норма: как ИИ ведет к массовым сбоям в работе технологий - Naked Science",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0ZlIzNHhLcGI3dVZ4NFBWRXp0UGI1MGdTMDdGVW1IZzNGeFhBTV84ZnYzQTVvanBXSVZmVi1qOWxDSnQzc1NaUjZfVTVJMk1UMzVFZA?oc=5",
-      "published": "2026-11-29T14:20:33"
+      "published": "2026-11-29T17:53:32"
     },
     {
-      "title": "Разработку военных морских дронов с ИИ закрепят за судостроительным центром в Петербурге. Его научного руководителя будет назначать Путин - The Insider",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0zSkZrVWRYVEM0YkU2T1VhdlhJZ1lWZmlyYVgyMFZzdWRrTmx3blBVTWlqa2hzTFJkMWR1VjVCLVJHVUE?oc=5",
-      "published": "2026-11-29T13:52:31"
-    },
-    {
-      "title": "Студенты МИЭТа настроили ИИ-помощника для подготовки испытаний спутников и стали призёрами космического хакатона - Zelenograd.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wUzFReVJSakNjY3U0TmQ1UzJnV0Utd1RTWlBnUlNCSmFBR1JIb1Q1ZGJWTnJKOTd6NnA2bU9rMVd5bko2cFowSzluWmEydw?oc=5",
-      "published": "2026-11-29T13:41:00"
-    },
-    {
-      "title": "Доказал бы да Lean: как мы строим гибридную верификацию и почему ИИ-пруверы ломаются о реальность",
+      "title": "Слоп я создающий или креатив имею?",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113746/?utm_campaign=1113746&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-29T13:33:24"
+      "url": "https://habr.com/ru/articles/1112324/?utm_campaign=1112324&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T17:49:38"
     },
     {
-      "title": "Кто вправе замедлить ИИ?",
+      "title": "Monthly Roundup #48: November 2026",
+      "source": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+      "published": "2026-11-29T17:46:33"
+    },
+    {
+      "title": "ИИ-прогноз утреннего веса, неделя первая",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113742/?utm_campaign=1113742&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-29T13:32:36"
+      "url": "https://habr.com/ru/articles/1113788/?utm_campaign=1113788&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T17:14:04"
     },
     {
-      "title": "Кто вправе замедлить ИИ? - Хабр",
+      "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено - iXBT.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02VWRvZ1Q4UmR3Wll0NWQyMlBtM2NEVFJrMlBXSGxoOUt4ZnhYWTUwMjAzTEtRZVQ4UUZGSWUtcEItTDVGZEM3cUJZMTllQdIBWEFVX3lxTE0xTVhmSTJ6a2FTaTNMYktPNUJZRFlPc3IxNnh4cURpRGt4QWZ5R2NmWTduRWJjR0RWakZWSTM3N083bV9GX0JpVTlhTG4tOHlDeHFJNTdlNmg?oc=5",
-      "published": "2026-11-29T13:32:36"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmJqbTl6cXo1MXh3V1ZwWkNraHkybWpOVXd5WlNyOFFuRGVCeko0dHVCZzNyaV9pRlZIVDFlVkE2VnB1Y0FhVDN4bklid19ad29mWFpZWm1OVy1QRUVvNUtmVnZGVG5IVnJWWnJ3MWhXcVV3TkVqZS05b3B4VG1RS0dRVHp3NGFGeGxxekNlck5hQXlmQkRLVVFVYlZlY3ZhTGNIeUpZNFM0dk1SWXVyM0xFb3I5NEZoV2ZraE9NamNKMFpQQk5RejRObUFGUQ?oc=5",
+      "published": "2026-11-29T16:58:00"
     },
     {
-      "title": "На AI Journey представили и подписали Манифест «ЧЕЛОВЕК» о совместной работе людей и ИИ-агентов в генеративной разработке ПО - Пензенская правда",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3NWa2RwQkotRk0zajRGY0IwWTVTZ2wySlN6NGhDRDlBNjZoSkRPdFpKd1ZVV0VET2lZSnl6V2VfWUE4OFE0SlF0N0NUczRxcndDMmo4ZGluWWhndXhWemZNd2ZjeXYydUFBNWpfckJVYXEtekc0M1M0Tm5CdFBVQ2QtZm9ZUFFZTWZCcVQwYVljU2kxaHVZTjVCMGxQQl9yaUVZc3dmRndIQTVZTVpvTXdhWGl6NWpWNWRPb21idW1aWFAzNUtjR1dWX2hhRXdYTmQzTjFR?oc=5",
-      "published": "2026-11-29T12:34:57"
-    },
-    {
-      "title": "Хотели найти ситтера, а выстроили экосистему. Как AI позволил с другой стороны посмотреть на использование канвасов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113730/?utm_campaign=1113730&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-29T12:29:19"
-    },
-    {
-      "title": "Эксперт назвал признаки взлома при помощи ИИ - ПензаИнформ",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVabmFSVWNCLUZ6NjMzMHlwRXhhcG15SzBtRDFFejF5ODJKTFBiVG05WDdJNTlscUFDMEl4dVVDT2REeG9nOXhGWExaWl96cW11eEthU0I4d3dGU3dZSmN4YXJfb3Fhc0o2Ylh4ZWU4WldodnJwRTZPTE81ZXN5TTg0bVVqazJrYkJKRWQ4NVRvdWxLMjBzendoRjJ5a00?oc=5",
-      "published": "2026-11-29T11:49:00"
+      "title": "В США назвали страшной проблемой для экономики возможную победу Китая в ИИ-гонке",
+      "source": "ТАСС",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28366839",
+      "published": "2026-11-29T16:56:29"
     }
   ]
 }
