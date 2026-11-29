@@ -1,92 +1,96 @@
 {
-  "timestamp": "2026-11-29_02-58",
-  "total_articles": 32,
+  "timestamp": "2026-11-29_17-35",
+  "total_articles": 36,
   "sources": {
-    "Ведомости": 1,
-    "Habr_Топ_День": 1,
-    "Habr_AI": 12,
-    "3DNews": 4,
-    "VC_ru_Технологии": 1,
-    "Google News": 13
+    "ТАСС": 1,
+    "Ведомости": 2,
+    "Habr_AI": 15,
+    "iXBT": 1,
+    "3DNews": 2,
+    "Google News": 15
   },
   "top_keywords": [
     [
       "ИИ",
-      26
+      30
     ],
     [
       "AI",
       7
     ],
     [
-      "ESG",
-      2
+      "policy",
+      1
     ],
     [
-      "policy",
+      "регулирование",
+      1
+    ],
+    [
+      "искусственный интеллект",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз",
+      "title": "MCP-серверы в Claude, Codex и OpenCode: сравниваем подключение",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-28T20:50:55"
+      "url": "https://habr.com/ru/companies/bothub/articles/1113750/?utm_campaign=1113750&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T14:21:51"
     },
     {
-      "title": "Армения начала производить собственные беспилотники с ИИ на борту - Вестник Кавказа",
+      "title": "Новая норма: как ИИ ведет к массовым сбоям в работе технологий - Naked Science",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGpNQjVQMEJJZXpNNTBtb0tPZ2VGcUxOaERaWlZmTG5iVDZKcXhVbVNMWkQzaVp0QU9Yb0lQd1JfbjBkYU84TU5RWlZxeklIWkZxZTlvZjEwRHZvMTZpSXNMdnp5amdwVV9BeWh4bHh4MUhZdFkxbUo5UzJFLW5TN3hTalRyRzZMMmRRdXdtdFdrLWNfeHJvbGxyRktnX0XSAUpBVV95cUxOZEJIVjVFdVJZOFptQmZLcjZlcnBLbjdyeHVOU3YyNnlmWkZWZmJGU291d0VtQXFFQmotNWJOZVNHVGFKdXBzS0kxdw?oc=5",
-      "published": "2026-11-28T20:07:48"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0ZlIzNHhLcGI3dVZ4NFBWRXp0UGI1MGdTMDdGVW1IZzNGeFhBTV84ZnYzQTVvanBXSVZmVi1qOWxDSnQzc1NaUjZfVTVJMk1UMzVFZA?oc=5",
+      "published": "2026-11-29T14:20:33"
     },
     {
-      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+      "title": "Разработку военных морских дронов с ИИ закрепят за судостроительным центром в Петербурге. Его научного руководителя будет назначать Путин - The Insider",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0zSkZrVWRYVEM0YkU2T1VhdlhJZ1lWZmlyYVgyMFZzdWRrTmx3blBVTWlqa2hzTFJkMWR1VjVCLVJHVUE?oc=5",
+      "published": "2026-11-29T13:52:31"
+    },
+    {
+      "title": "Студенты МИЭТа настроили ИИ-помощника для подготовки испытаний спутников и стали призёрами космического хакатона - Zelenograd.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wUzFReVJSakNjY3U0TmQ1UzJnV0Utd1RTWlBnUlNCSmFBR1JIb1Q1ZGJWTnJKOTd6NnA2bU9rMVd5bko2cFowSzluWmEydw?oc=5",
+      "published": "2026-11-29T13:41:00"
+    },
+    {
+      "title": "Доказал бы да Lean: как мы строим гибридную верификацию и почему ИИ-пруверы ломаются о реальность",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-28T19:58:46"
+      "url": "https://habr.com/ru/articles/1113746/?utm_campaign=1113746&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T13:33:24"
     },
     {
-      "title": "Секунды вместо часов: как ИИ меняет работу поисковых отрядов и находит быстрее, чем 30 волонтеров - Компьютерра",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YmtGU3pTSEMtQkNtSWZyWUdIc0tCb2kxelUzV2syUmg2LXpsMUxKaWtkMVEwdTBwV2JtTFBTeWpkT3FZb2NUbHJvbFFfcWJlaDRncVZWMUxpcklRQUlybXBpVV9tb01E?oc=5",
-      "published": "2026-11-28T19:47:56"
-    },
-    {
-      "title": "ИИ решает задачи, над которыми учёные бились десятилетиями, но математики не понимают доказательства - Мойка78.ру",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc3BiNWJHQm9yLTJWaVlkTnJITUg2djZJcW5xb08tU1E2cGdKT2dydS1pRkM1LV9sQmtWekhvUmJIOXc1OFgwZzJOQnJyWlUxX1QxcFBYR0I2Yk1iRWJSU1B1eEhTSlhyNUVyYWljakVNU29fTGNkaXk5ZW1PWmw0Z1ZfcnIxeTh6Rk01ZUF3ZDc0cEt1RDJXTzcwOC00YjVjR2RtdEVyakF6dFZJekZDQUV1RXdhMkVob3dsR3F1UTBQRkFXalhSSDY2MzdsdGd0bFo2ZGF0TnRIWDFDZlVlRw?oc=5",
-      "published": "2026-11-28T19:16:34"
-    },
-    {
-      "title": "Даже если на графике нет цифр, ИИ их восстановит. NVIDIA научила нейросеть читать сложные документы - SecurityLab.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uR1VlbGhzdHJ1S0EzeUNkeGdLbzAzZFhyV2Z4TWtjMmxLcEFOWVd5djE3Vl9EYmdvVmlwVVFJcXI0UUdwVnJBMG9CWDMwVHFneWpPeQ?oc=5",
-      "published": "2026-11-28T16:30:00"
-    },
-    {
-      "title": "В России около 70% опрошенных пользователей ИИ не платят за нейросети - Финансы Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXdoTWhyX0FvdllfbThsblM0MFJWRVdseGxvR2phTTNldnV6Q0ZPZ2NKV0VIOE9uM1oxd294UVdYMTE1OUJIWmNjWFFYc0ZYODJxNWVfR3psLVZHZ2dwVm5iWkR1RE5ia2ZWWkNfTFBhbExsUHAweDhtUkYwY0pfemU5LWJzWDhvYlM4SVhJaDNOVUtJRmRoeE0wbndoa21fVExDSWNPOEN6Sk5KeDdVVUFR?oc=5",
-      "published": "2026-11-28T15:50:54"
-    },
-    {
-      "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов - Независимая газета",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBbHJlUXBSU2FlbnU4cFBJeE9sZnpZbjdoQV83LVlvclpmRkV5RUVjUlVkcjZtemdtSFhGRXE2ZUdRcEV2ZEVnVUpB?oc=5",
-      "published": "2026-11-28T15:36:40"
-    },
-    {
-      "title": "FT: математики не могут объяснить предложенное ИИ решение задач",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/11/28/1416258-predlozhennoe-ii-reshenie",
-      "published": "2026-11-28T14:39:53"
-    },
-    {
-      "title": "После хайпа ИИ‑агенты оставят рутину коду",
+      "title": "Кто вправе замедлить ИИ?",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-11-28T14:33:53"
+      "url": "https://habr.com/ru/articles/1113742/?utm_campaign=1113742&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T13:32:36"
+    },
+    {
+      "title": "Кто вправе замедлить ИИ? - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02VWRvZ1Q4UmR3Wll0NWQyMlBtM2NEVFJrMlBXSGxoOUt4ZnhYWTUwMjAzTEtRZVQ4UUZGSWUtcEItTDVGZEM3cUJZMTllQdIBWEFVX3lxTE0xTVhmSTJ6a2FTaTNMYktPNUJZRFlPc3IxNnh4cURpRGt4QWZ5R2NmWTduRWJjR0RWakZWSTM3N083bV9GX0JpVTlhTG4tOHlDeHFJNTdlNmg?oc=5",
+      "published": "2026-11-29T13:32:36"
+    },
+    {
+      "title": "На AI Journey представили и подписали Манифест «ЧЕЛОВЕК» о совместной работе людей и ИИ-агентов в генеративной разработке ПО - Пензенская правда",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3NWa2RwQkotRk0zajRGY0IwWTVTZ2wySlN6NGhDRDlBNjZoSkRPdFpKd1ZVV0VET2lZSnl6V2VfWUE4OFE0SlF0N0NUczRxcndDMmo4ZGluWWhndXhWemZNd2ZjeXYydUFBNWpfckJVYXEtekc0M1M0Tm5CdFBVQ2QtZm9ZUFFZTWZCcVQwYVljU2kxaHVZTjVCMGxQQl9yaUVZc3dmRndIQTVZTVpvTXdhWGl6NWpWNWRPb21idW1aWFAzNUtjR1dWX2hhRXdYTmQzTjFR?oc=5",
+      "published": "2026-11-29T12:34:57"
+    },
+    {
+      "title": "Хотели найти ситтера, а выстроили экосистему. Как AI позволил с другой стороны посмотреть на использование канвасов",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1113730/?utm_campaign=1113730&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-11-29T12:29:19"
+    },
+    {
+      "title": "Эксперт назвал признаки взлома при помощи ИИ - ПензаИнформ",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVabmFSVWNCLUZ6NjMzMHlwRXhhcG15SzBtRDFFejF5ODJKTFBiVG05WDdJNTlscUFDMEl4dVVDT2REeG9nOXhGWExaWl96cW11eEthU0I4d3dGU3dZSmN4YXJfb3Fhc0o2Ylh4ZWU4WldodnJwRTZPTE81ZXN5TTg0bVVqazJrYkJKRWQ4NVRvdWxLMjBzendoRjJ5a00?oc=5",
+      "published": "2026-11-29T11:49:00"
     }
   ]
 }
