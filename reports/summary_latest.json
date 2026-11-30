@@ -1,92 +1,105 @@
 {
-  "timestamp": "2026-11-30_03-42",
-  "total_articles": 45,
+  "timestamp": "2026-11-30_20-28",
+  "total_articles": 99,
   "sources": {
-    "Коммерсантъ": 1,
-    "Ведомости": 1,
-    "Habr_AI": 20,
-    "iXBT": 1,
-    "3DNews": 5,
-    "Google News": 17
+    "ТАСС": 4,
+    "Интерфакс": 2,
+    "Ведомости": 4,
+    "Digital_Russia": 1,
+    "Habr_AI": 22,
+    "CNews": 34,
+    "3DNews": 9,
+    "VC_ru_Технологии": 1,
+    "AI Futures Project": 1,
+    "ИИ комплаенс и этика": 1,
+    "Google News": 20
   },
   "top_keywords": [
     [
       "ИИ",
-      39
+      81
     ],
     [
       "AI",
-      7
+      12
     ],
     [
-      "регулирование",
-      1
+      "Минцифры",
+      6
     ],
     [
       "искусственный интеллект",
-      1
+      4
+    ],
+    [
+      "регулирование",
+      3
+    ],
+    [
+      "ESG",
+      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Научное сообщество обеспокоено успехами ИИ в решении математических задач - Вечерний Санкт-Петербург",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3hNUVd5bWdPTmVMOE9PcnVta1NoVXVZRnVUVTdua3M2QjlrdFBkZTByRHgwM2VoRldWR2wtWDJoa25MQ3YybE1CZW1BcklGQnNRenNZbURLT1ZwVmN6UWktUjdRbTE4cXNzVVk5R3J6WEF4RXEwOGJRZ0RnYVBPWVBXeFk2dWQwNzM5NVlLR25jZWpZQkRGeG1n?oc=5",
-      "published": "2026-11-30T00:07:33"
-    },
-    {
-      "title": "Миллионы мимо кассы. Компании экономят с помощью ИИ, но не спешат оценить финансовую отдачу - ComNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU25CeFpuYm9oTmRZdFJLSkRJdWp0enVjLUVtZXRGQ2NDbVMwT1lLdXgtdVNrRWhKMTNkUUdydjVCOUJFMVQzZGI3M0tCNTZWQXE5MWR2c3FIQXRPUzUyYVRXU0NjNldFaUhSVVpMdkptdThLb0REZ1F1X2hUYWFJRTBJaW5UcTlIVjBWa2FranBfajk2U2tsVmZVU1Jsa0NUSHNaVUhhSHB3VFVJQkFzVktTQkI4MkVETFUxcUV1aUlVWlp2cTd5Rm1tOE14bmZuWjNfQ1A0Mlc4bjhkWFE1UFZKWnBKenk1U0xV?oc=5",
-      "published": "2026-11-29T23:36:19"
-    },
-    {
-      "title": "Nvidia обязала неооблака раскрывать списки клиентов перед покупкой ИИ-ускорителей",
+      "title": "Глава Anthropic решил замедлить развитие ИИ собственным примером — компания будет делать паузы между поколениями моделей",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1151950",
-      "published": "2026-11-29T22:50:00"
+      "url": "https://3dnews.ru/1151975",
+      "published": "2026-11-30T17:23:00"
     },
     {
-      "title": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ",
+      "title": "Nvidia будет следить за своими ИИ-чипами по всему миру, чтобы пресечь контрабанду в Китай",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1151948",
-      "published": "2026-11-29T22:49:00"
+      "url": "https://3dnews.ru/1151974",
+      "published": "2026-11-30T17:19:00"
     },
     {
-      "title": "Бан всего Google‑аккаунта за ИИ‑клиенты: где паника, а за что реально банят - Хабр",
+      "title": "Очки с ИИ и субтитрами, небоскреб с речным охлаждением и летающее такси: технологии будущего Китая - Euronews.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBROGdHcWVnVnJia0ltczQ4cGZhY3N5VFBiQ3NpZ3dxUDlVc0U2cXlvQ3RmM05hVWFBMDJ1dzJaU0k2STNURFB5d0FpNHZnZ9IBWEFVX3lxTE5Wb1ZwY1dicXRQQ0hPekpHWUdlRzE4OFhZMVpVNFNDWlc5UEt2azZuMEJfSlZEUjNFTXpBdzF6eF9PU1BpM2I5cHVFaHRvc2ltOUtXcFl3SjA?oc=5",
-      "published": "2026-11-29T22:40:10"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFJ1NERSQkNzX3VJTzYtemJFY2xUUm9yYWVvaEJ5M1FKV1JUNlRwRHFyNVVVZDQxX1FrMnRLbmZpNTctZ2FQQkc0eENhTl9kQmk1LWh6WVJRQUhVNnJQeEQyNGtVMVhWYjhHWnBqcllYSWcxalpuV1ZKNGtKVHRCQkdINW9hUHFSY3BWV2t1UUJZMUVBTUdGNDUzamRueU1sazRzUHhseFVmdGVuT2NoOUhXenR6Yi12SFB1QkFwN1ppbmM?oc=5",
+      "published": "2026-11-30T17:00:46"
     },
     {
-      "title": "Уже 35% покупателей в eСom используют нейропоиск. Как брендам попасть в рекомендации ИИ - E-pepper",
+      "title": "Lamoda открыла цифровую примерочную с ИИ в торговом центре «Авиапарк» - rb.ru",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEhnT3ZVZWZrb0YyMHZwZl9ja2IyT1RGU0JiWDNzTzVCQU42N2Y4OFBPWTZXSmNRS2Y5X2xVOUx6UHk2eW8zQzZYWUpkejJNbzRjMHdHeVlLWUNQTWhIeXdDdjVCam80SEcxOGZDYWlQTzRvanhkQVVzVWxPSlFFWjF5NWVNRjBrYllBV25VclNVRnJVemxIUlVBUUhncUlORnk3TlFHZTB4ZzJxeXlfX2ExUHZPbVBj?oc=5",
-      "published": "2026-11-29T22:16:00"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjhjbUVrekFvT0swMDhpZDY5VlFyUklxVHlpQk9QaDdFN0lzY3BFTk12Ri1BRFFPS0pmU0JGTDdGZUFVVlZBNjBGakdxYWlqUlRUUnQ0NS1jMWtvQlR1cVAxVVhVNGlTcjZxd2xwNnkzTmJsc0wzdXF5T3Z2a0Q3SkZpRkhIQ1k2dkw3SDkxU2Q3WFNqVndvbTBnQ1djb3BseWRhcWhBOVZIS1FveXNXS3BMRDR5T0RmbFBsaDVHU3p2Zw?oc=5",
+      "published": "2026-11-30T17:00:00"
     },
     {
-      "title": "Обработка семейного фото с помощью ИИ вызвала скандал в Конгрессе США - RTVI",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFZVVTdaWHF4czVxRWdCZ2loSXNRakRacEItSWF1M3JldFByY3p2VktCdmZlZVk2dFpCMmhGT2lkdUlyVjh6YUZIQ1Z1YUJqT1V0Mm9saDNNZUxtNFp3eTFFQUJQcE92VXNFWWJUbWFsM2JTR0kwNkRVVVlKTzNTTi04UWM5N3UxUkxiendFOHdVS1RKdWtvRFNiaWFZdWdSQkI4?oc=5",
-      "published": "2026-11-29T22:07:41"
+      "title": "В ЕК видят риски для общества в бесконтрольном расширении возможностей ИИ",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/digital/1132376",
+      "published": "2026-11-30T16:57:00"
     },
     {
-      "title": "Значительную часть контента EdTech-компании уже создают с участием ИИ - Ведомости",
+      "title": "В ЕК видят риски для общества в бесконтрольном расширении возможностей ИИ - Интерфакс",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckRaajJWWmV4enNYZi1tdEwxMXk0WHRPZHYzRUlFRXZOcFQ0MUw4cUhuTTBRY2V0WUdCc3pXMnh3TlEtMWdiRG1zSGJrbzJPOGpYUjhXNWtYRm1Jd25ra04xMjBUZjhUZjZqN0pxS3V1X3BEcklTWFlHUi1DZUpZakRIWlZ4ZG5ZVjBmcFNhbEhnYzI4WFQxb3R3TkhLWmljZWlZSHJB?oc=5",
-      "published": "2026-11-29T22:07:19"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PRzRERVJpX0tsV2JFWXlqc2tPOFdubU0tLW16eVRQM1hGTFd1b3BuNFlIV05OOE1veVpzbjFxb0hCakFtYVhORk9KaEZEMWFP0gFLQVVfeXFMT3ZMZzFPWUNkaWY2bEJtT2QzNjN2eEtGV1NrUk90R0RaWTdtZ1BxMDJKdXhpUWpfREZ1S2xGWU1KZ01tTjRjeHZGbjFz?oc=5",
+      "published": "2026-11-30T16:57:00"
     },
     {
-      "title": "Какие профессии не заменит ИИ - DW.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGdqdlRqcVRPNXdzYnZsamRJbzB1eVpnMWlUN2V4U3RMdkNIR2lMN3ltYWYxODREX29vZ25ZNS15UWlvQll6QnFiQjlGcHowZEk2UDVkUGZQTUluUFkwdkhkZkR1ZnRfRllDb3JPM1VOcXQxLTlhUTE5ZUpMeURwNDBiZHJLMW9GbTBBOVc3bTZuNVlVUzdJZg?oc=5",
-      "published": "2026-11-29T21:36:57"
+      "title": "Лагард ожидает роста экономики еврозоны в 2026 году выше прогнозов",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/business/1132377",
+      "published": "2026-11-30T16:53:00"
     },
     {
-      "title": "Каждый четвёртый российский бизнес экономит на ИИ от 1 до 5 млн рублей в год - IT Channel News",
+      "title": "Бернэм пообещал сделать контроль над ИИ приоритетом председательства Британии в G20",
+      "source": "ТАСС",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28369963",
+      "published": "2026-11-30T16:35:49"
+    },
+    {
+      "title": "Посланник ЕС по ИИ: у Европы около 12–18 месяцев, чтобы сократить отставание в гонке ИИ - Euronews.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wR01mdjhfNzNGZW5oVkNqZFRJYko1aEdKaXBtWHJJNXB2QlkyTmJ5eTFvel9rc1ZsQ19HZFRmZElpakZfR1p2bXVoMEtBVWNkaFpaVi1QVUtJM2NXNTJKN3hTUnYyeTQ?oc=5",
-      "published": "2026-11-29T21:00:00"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjJYMl9IS0hoNEhyX1o5a2t4THhXRlJnREs3c0FFNDAtY2JSZnFxWEs1dHdHMTVzU1RYd3FfNTVEeDhNTUhrNVNCYzFROU1DQmFHTC1VY1NvUW1qNHFIdGx4UHJXSWQ1WjB1SDlxc1dqTnd4czA3bVJlQkF4SGRZOWo5VExLUFVOZFAyRnpDQTVhcWZhc3lrc3I0bG5iXy1yd0dMX0gyNl9fbEN6YncxVGViSUFNZzVCWU1lUU43eWszQQ?oc=5",
+      "published": "2026-11-30T16:26:47"
+    },
+    {
+      "title": "Владимир Григорьев станет вице-президентом Российского книжного союза",
+      "source": "ТАСС",
+      "url": "https://tass.ru/kultura/28369889",
+      "published": "2026-11-30T16:16:38"
     }
   ]
 }
