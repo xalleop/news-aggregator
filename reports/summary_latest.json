@@ -1,105 +1,107 @@
 {
-  "timestamp": "2026-12-01_11-42",
-  "total_articles": 110,
+  "timestamp": "2026-12-02_03-26",
+  "total_articles": 90,
   "sources": {
-    "ТАСС": 2,
-    "Коммерсантъ": 3,
+    "ТАСС": 4,
     "Ведомости": 4,
-    "Digital_Russia": 1,
-    "Habr_AI": 21,
-    "CNews": 26,
-    "3DNews": 20,
-    "VC_ru_Технологии": 1,
-    "AI Futures Project": 1,
+    "Digital_Russia": 5,
+    "Habr_AI": 25,
+    "CNews": 14,
+    "3DNews": 13,
+    "VC_ru_Технологии": 2,
     "ИИ комплаенс и этика": 1,
-    "Google News": 30
+    "Google News": 22
   },
   "top_keywords": [
     [
       "ИИ",
-      87
+      71
     ],
     [
       "AI",
-      9
-    ],
-    [
-      "ESG",
-      7
+      11
     ],
     [
       "Минцифры",
+      5
+    ],
+    [
+      "регулирование",
+      4
+    ],
+    [
+      "ESG",
       4
     ],
     [
       "искусственный интеллект",
-      3
+      2
     ],
     [
-      "регулирование",
-      3
+      "цифровая трансформация",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Из ядра Linux удалят 9000 строк кода из‑за ИИ‑сообщений об ошибках",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1114416/?utm_campaign=1114416&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-01T08:27:06"
-    },
-    {
-      "title": "В \"Яндексе\" рассказали, что ИИ пишет 75% кода",
+      "title": "Макрон выступил за создание международного механизма оценки опасности ИИ-моделей",
       "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28371803",
-      "published": "2026-12-01T08:14:01"
+      "url": "https://tass.ru/ekonomika/28374817",
+      "published": "2026-12-01T23:20:46"
     },
     {
-      "title": "\"Яндекс\" допустил, что ИИ сможет оплачивать квитанции ЖКУ",
+      "title": "«Так написано в Книге Бытия»: вице-президент США Вэнс напомнил о божественном замысле в эпоху ИИ - RTVI",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVdYNnVNdTNxMGxMRl8taEhSaDllZ2piQnRGZU5ETDdoRGtkWjQ4NmdQM0swRlU1QzJlN0dtVFFiSVVFRVJhVXkzTG9PbDkwZUQ2U2E2bFlzQjlKeTdNak1vOVE3c3Z5T2FUS01JMVRnNGVESkdxakR0S1JVMjBsMEpFbjgwQWduSURuSkN0VkFIQUZJV1VLeVQxTl9YTEdVRVN5S0JQd2VvQWZTUk9XMngtVVd0cnZRM181bGNfLWs2V2xK?oc=5",
+      "published": "2026-12-01T23:17:50"
+    },
+    {
+      "title": "Просто добавь SRAM: AWS представила систему Trainium3SR, впятеро ускоряющую инференс",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152060",
+      "published": "2026-12-01T23:07:00"
+    },
+    {
+      "title": "В ОП предложили разработать для начальной школы вводный курс по изучению ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28371813",
-      "published": "2026-12-01T08:13:53"
+      "url": "https://tass.ru/obschestvo/28374785",
+      "published": "2026-12-01T22:52:33"
     },
     {
-      "title": "Робособака, оснащённая ИИ, (почти) самостоятельно совершила поход по Швейцарским Альпам",
+      "title": "Написал свой агентский харнесс на Swift и пользуюсь им везде",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1114248/?utm_campaign=1114248&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-01T08:13:05"
+      "url": "https://habr.com/ru/articles/1114784/?utm_campaign=1114784&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-01T22:44:57"
     },
     {
-      "title": "Свой Notion в AI-чате на Vue: как мы сделали useMCP и нашли дыру в OAuth до релиза",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1111664/?utm_campaign=1111664&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-01T08:00:03"
+      "title": "Макрон заявил об отставании Европы в сфере развития ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28374771",
+      "published": "2026-12-01T22:18:23"
     },
     {
-      "title": "[Media] 🇺🇸⚖️ 42 генеральных прокурора штатов США требуют заблокировать продажу третьим лицам п [...]",
-      "source": "ИИ комплаенс и этика",
-      "url": "https://t.me/ai_and_law_rus/1214",
-      "published": "2026-12-01T07:54:17"
-    },
-    {
-      "title": "Подключаем сторонний LLM API к LangChain",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/bothub/articles/1114408/?utm_campaign=1114408&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-01T07:49:52"
-    },
-    {
-      "title": "Глава Anthropic предложил план по ограничению развития ИИ - БИЗНЕС Online — Новости Казани",
+      "title": "ИИ поможет российским специалистам с прогнозом сезонных эпидемий - Наука Mail",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zNzlsNjBZaXVCdi15TmNSVmRBSlh0aV90MmdhRVI5eWs1R3pGanYxb1N0MklBX01rTG9XcVV3NXgyY1FMTHhkbThNY2EzLURtMDRJY9IBU0FVX3lxTE9Cc2MxdnNQN1Y2WHAyT010dE15b1BmTGJ1aWNEckhYY2VQOGM5dWJiZ1RhSXlOQy1IUXFidEYxRFFST29RSzh5amZvbWJlcXBYS0lZ?oc=5",
-      "published": "2026-12-01T07:46:00"
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94WVJTRVRoa203bDVwc2UwQ1hIME9sUHMyNDg0cVhVbU85S2h5blNHY2QweEVlZ1QtdzdxWHRONl9zUFRIVEhwcVV1dkI5Z1o2MjNSbE44eW1HcWpGeHQtdlRiblZ2RGxVYjJ6V0dCdHNkOGxSN0NYa21MYTM?oc=5",
+      "published": "2026-12-01T22:12:57"
     },
     {
-      "title": "В «Яндексе» допускают, что ИИ сможет сам платить за ЖКХ в будущем - Финам",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM0xPMmVrVVV6MDNiYjZZcFNXUFBlNjFVY3l4OFN2YlJOQ05VZnZiMHJxT2t3dWp0UndCT3J2LXFBdmhmY3V2eV95eHZBczNIdHZzcTZBTTZoS21jZGNTcFRMWGJmb0NJMmVTeWNDUWd5NVVPRlBXNnM1aTFLT1F4YkU3ZkN0UFYwaTFkSjd1MmxFYm5rNWlVRlBhWmtTeS16Y0VncnlOMGlmRHBUb0U1MnI1dXVSZ3MxYzZINm15aW9tZw?oc=5",
-      "published": "2026-12-01T07:38:39"
+      "title": "Hugging Face: открытые ИИ-модели почти догнали лучшие проприетарные в программировании, но провалились в науке",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152058",
+      "published": "2026-12-01T21:28:00"
     },
     {
-      "title": "ThreatBook закрыла репозиторий открытой версии фреймворка для пентестов с ИИ CyberStrikeAI",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1114126/?utm_campaign=1114126&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-01T07:35:57"
+      "title": "Почти телепатия за $499: наушники Tacit позволяют общаться с ИИ, не произнося слова вслух",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152055",
+      "published": "2026-12-01T21:08:00"
+    },
+    {
+      "title": "\"Яковлев\" внедрил ИИ для обеспечения безопасности сотрудников",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28374711",
+      "published": "2026-12-01T21:05:57"
     }
   ]
 }
