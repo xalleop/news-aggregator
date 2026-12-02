@@ -1,100 +1,102 @@
 {
-  "timestamp": "2026-12-02_13-54",
+  "timestamp": "2026-12-02_18-16",
   "total_articles": 92,
   "sources": {
-    "ТАСС": 2,
-    "Интерфакс": 1,
-    "Ведомости": 2,
-    "Digital_Russia": 3,
-    "Habr_AI": 26,
-    "CNews": 23,
-    "3DNews": 15,
-    "VC_ru_Технологии": 2,
+    "ТАСС": 4,
+    "Коммерсантъ": 1,
+    "Digital_Russia": 2,
+    "Habr_AI": 24,
+    "CNews": 27,
+    "3DNews": 14,
     "ИИ комплаенс и этика": 1,
-    "Google News": 17
+    "Google News": 19
   },
   "top_keywords": [
     [
       "ИИ",
-      77
+      78
     ],
     [
       "AI",
       18
     ],
     [
-      "Минцифры",
-      5
-    ],
-    [
-      "искусственный интеллект",
+      "ESG",
       4
     ],
     [
-      "регулирование",
-      2
+      "искусственный интеллект",
+      3
+    ],
+    [
+      "Минцифры",
+      3
+    ],
+    [
+      "ответственный бизнес",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Две модели OpenAI впервые прошли сложнейший тест на автономные кибератаки — организаторы случайно им помогли",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152077",
-      "published": "2026-12-02T10:46:00"
+      "title": "Google сообщил об успешном применении ИИ для выбора лекарств",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/google-soobshhil-o-krajne-uspeshnom-primenenii-ii-dlya-vybora-lekarstv.html",
+      "published": "2026-12-02T15:06:13"
     },
     {
-      "title": "Нехватка комплектующих в ФРГ: как ИИ-бум спровоцировал дефицит электроники и печатных плат - Финансы Mail",
+      "title": "Google сообщил о крайне успешном применении ИИ для выбора лекарств - Digital Russia",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0tkUFdQZk1DUDJBT3ZHckc0M09IbEpSQlhTWDE0WDFFeC1wcTFZOGk4Ui1IWmREdm9EbmxiWlJhU0pyODNRV1U2ZDN0d3BTZlgzXzV2VGFIbjZWWmVDZUFaSEktTW9vX1FkQ1hXbk5aRjBFQ1VJdXF0NkZyXzhNdFRORTM1QkRzYU5YaGtNYjVrSU5Od05GY1BZdU5RaXl4ZDNFUk9pcEJDcUEtZ1pIdVFLbw?oc=5",
-      "published": "2026-12-02T10:45:27"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODFKWldadmJxUkpaTE9Vb3ljTjRvSG9HbzBuWUdRWFlzLW16cjhjcndxYUhEbzhMT3dnMk5FWTdLMkd3UXp4T2hpbHhXWEtFTk56amxxQVdJNVhuQ0lCQlM3Y2JXVVI5elNsajYzcndpbkM1ME5xMEx0QUlfYU5DVEIxTzRiYVlyWVRydFpTdUY3bkhVelUwTldCNA?oc=5",
+      "published": "2026-12-02T15:06:13"
     },
     {
-      "title": "Как мы в ZeBrains подходим к агентской разработке: AGENTS.md, спеки и TDD без компромиссов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1115024/?utm_campaign=1115024&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-02T10:45:07"
-    },
-    {
-      "title": "Tacit представила наушники, которые набирают текст, управляют ПК и обращаются к ИИ без произнесения слов вслух",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1115018/?utm_campaign=1115018&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-02T10:44:29"
-    },
-    {
-      "title": "VK запустила нейропоиск Discovery AI в проектах Mail",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-02_vk_zapustila_nejropoisk_discovery",
-      "published": "2026-12-02T10:40:00"
-    },
-    {
-      "title": "ОДКБ считает, что использование ИИ в военных целях требует пристального внимания",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/world/1132843",
-      "published": "2026-12-02T10:39:00"
-    },
-    {
-      "title": "ОДКБ считает, что использование ИИ в военных целях требует пристального внимания - Интерфакс",
+      "title": "Внедрят ИИ - ТРК",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MQ0NBSGJkR18zdmZiSnQtR3dEM1J0cUp3c3JkU1JhclZaMERSWWhBSzFIeFZVVWsxeUMzdUtwbEhEODFJVllreXVhVHoxd9IBS0FVX3lxTE5rREhlenZpQ2c1TEdRN3NFR3ZqUzZuOG1OQ2I0OENWbDY0TmxaSWt1ak5jVkVDZjhocENqTXZEcXlkdHNnM2tQUmU2Yw?oc=5",
-      "published": "2026-12-02T10:39:00"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0RIMzVESDNqY2M2QktVUWMtU25wMXF4X1dZTEd1WXkxNlJ6RE1NOVhPOS15cmtRdVNscG1DU3BuWVM0bGZaYVVZT293NXRndlBKblJ5SFJvR0g4TWg0bUxyUUpqdm10ejhyNU4xaTBNNDVFS1JtSVF4T2dsREVXNk5XN0lWaUFtWFQ4dXVzLWNOcHc?oc=5",
+      "published": "2026-12-02T15:03:44"
     },
     {
-      "title": "«Информзащита»: в 5 раз выросло число новых средств защиты ИИ",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-02_informzashchita_v_5_raz_vyroslo",
-      "published": "2026-12-02T10:36:00"
-    },
-    {
-      "title": "OpenHarn: пересадить OpenCode в интерфейс DeepSeek Harness",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1115004/?utm_campaign=1115004&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-02T10:35:14"
-    },
-    {
-      "title": "\"Яндекс\" и ведущие вузы РФ изучат влияние ИИ на образование",
+      "title": "Эксперт Федоров: ИИ подталкивает к созданию новых форм научной кооперации",
       "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28376547",
-      "published": "2026-12-02T10:34:16"
+      "url": "https://tass.ru/nauka/28377733",
+      "published": "2026-12-02T14:58:35"
+    },
+    {
+      "title": "Новый «Битрикс24» «Основание»: Агент «Коворк/Код», BitrixGPT 6, видеозвонки на 1000+ человек, HR AI и «Почта 2.0»",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-02_novyj_bitriks24_osnovanie",
+      "published": "2026-12-02T14:48:00"
+    },
+    {
+      "title": "Модели OpenAI за пять часов взломали самый сложный тест Института ИИ‑безопасности Британии - Euronews.com",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1h2QmpJbzl0NGlPdFdiUXZSMkQta3RSVzJvSGhLNWVmWVNwRlF3OEMtemtJY1IwRmk5c2VWSFdfVmQ4dTNxbFVYdWw0b005NGs0S0RwTkN4cGI2QVNMSUdMVThqb2kxQkpNTURidE9Nc2hLT2ZIeU1tYWM2S01UWTFRajk3dWdQR1V2SFd4Mi1ZUU96c2ZUbVhOM3VLdw?oc=5",
+      "published": "2026-12-02T14:47:24"
+    },
+    {
+      "title": "Вузы показали на конгрессе ИИ-инструменты для науки - Наука Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRDRTRi15ZUtRRW5feEFvMlk2ZHdnWFlSOXpNaXpsaFIxclI3TGtHYUY5OE1sbS16NjFQRG9wMDAtMC1EUXo2VUFleGx6MlByNEpCMDNVRElGNEpGUEF2OVJmVDk4Y2dRclE?oc=5",
+      "published": "2026-12-02T14:44:44"
+    },
+    {
+      "title": "В \"Яндекс такси\" пообещали улучшить работу поддержки",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28377721",
+      "published": "2026-12-02T14:37:36"
+    },
+    {
+      "title": "Вышла модель для глубоких исследований — DR Tulu 2",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_campaign=1114986&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-02T14:30:58"
+    },
+    {
+      "title": "Ковальчук: ИИ-пузырь на Западе быстро лопнет",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28377623",
+      "published": "2026-12-02T14:29:12"
     }
   ]
 }
