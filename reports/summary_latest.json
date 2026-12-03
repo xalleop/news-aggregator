@@ -1,111 +1,108 @@
 {
-  "timestamp": "2026-12-03_08-39",
-  "total_articles": 97,
+  "timestamp": "2026-12-03_18-04",
+  "total_articles": 100,
   "sources": {
-    "ТАСС": 5,
-    "Коммерсантъ": 2,
-    "Ведомости": 1,
+    "ТАСС": 4,
+    "Ведомости": 2,
     "Digital_Russia": 2,
-    "Habr_AI": 22,
-    "CNews": 24,
-    "3DNews": 11,
+    "Habr_AI": 28,
+    "CNews": 18,
+    "3DNews": 10,
+    "VC_ru_Технологии": 2,
+    "AI Policy Perspectives": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 29
+    "Google News": 32
   },
   "top_keywords": [
     [
       "ИИ",
-      75
+      72
     ],
     [
       "AI",
-      14
+      16
     ],
     [
       "регулирование",
-      6
-    ],
-    [
-      "Минцифры",
-      5
+      7
     ],
     [
       "ESG",
-      5
+      7
     ],
     [
-      "policy",
-      2
+      "Минцифры",
+      4
     ],
     [
       "искусственный интеллект",
-      2
+      3
     ],
     [
-      "ответственный бизнес",
+      "aigovernance",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Политолог Эммануилидис назвал ИИ самым серьезным испытанием для евроинтеграции",
-      "source": "ТАСС",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28379357",
-      "published": "2026-12-03T05:26:12"
-    },
-    {
-      "title": "Чип окунули в «Байкал»: компания вложила до 600 млн рублей в создание ИИ-процессора - Forbes.ru",
+      "title": "IBM и AWS займутся внедрением ИИ в компаниях Азиатско-Тихоокеанского региона - ForkLog",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGdUUWtQS0xEM0xXU0gtdTU0QjdHMUswV2Uwc1FXanRUWFpRTF9HTUdBZzVDVlVhMkJlWFRRMUc0ckM0UnEyamVjcDlPN1gzRmx6VmFVdmFFYnAzTHN6eGVuemRROEZZbXdpYTJTMjNJSkZfSlRpUUpad0s2bzdpbUNXWGdsdWY2RWhZNFl4TWJOZHpvbkhKRlg5a2dOdTRBZmlGdTZJREZQa3FEdWlVR0tzamdqUFNWVWY5cmZR?oc=5",
-      "published": "2026-12-03T05:12:15"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGVKdjNDdG9oTEltY093SVpNZlRlRmR6WG1PaDN5V1oyRG5fa3NVcG5iWnR1anUyd29UV2hRZmNXTThyVjA4YjltQXpwaWJndEdpSm5RdVRPd1pRcTI0cXBTMVFCMGtNTzdQbm0wZERiUS1QOEdzX0Q5NjJTZjRjUkFSQXNKc2thMG04R0NibEJJY3RYLW1XMl9CZHZZblE?oc=5",
+      "published": "2026-12-03T15:00:00"
     },
     {
-      "title": "Китайские эксперты отвергли призывы западных компаний замедлить развитие ИИ",
+      "title": "Эксперт Анаников рассказал, что тормозит развитие химических ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28379315",
-      "published": "2026-12-03T05:09:00"
+      "url": "https://tass.ru/ekonomika/28382013",
+      "published": "2026-12-03T14:58:48"
     },
     {
-      "title": "В Минэнерго сообщили о росте доли компаний ТЭК РФ, использующих ИИ - Финансы Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0hMMjhTakpXQ0E5cVpKRWtnTDYxdXFTMTl6em90U1Q2d2lGdkRFTkdlM0tfVW9GYlVMTFFpQ0tjdHAzREdTTmZldThGdEJXRnlCOWpMbVhidXJjWFBlUXM1Q2dRUEhiVnhXbXJ4Rk5GdlJYWUgzcjJJcWJCSlhjcVJXRXlTQ3VnZGZzZUtlbkprSUsxVWU0TWVQOXEzQ1lLMEVzd0VSYXIyQ09xZy1BQg?oc=5",
-      "published": "2026-12-03T04:58:57"
+      "title": "Эксперт Зинченко: 90% детей семи-восьми лет считают умную колонку членом семьи",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28381949",
+      "published": "2026-12-03T14:58:45"
     },
     {
-      "title": "ИИ-вытрезвитель: код, который никто не понимает, системы, которыми никто не владеет",
+      "title": "Центробанк Китая пообещал усилить финансовую поддержку занимающихся ИИ компаний",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/tsentrobank-kitaya-poobeshhal-usilit-finansovuyu-podderzhku-zanimayushhihsya-ii-kompanij.html",
+      "published": "2026-12-03T14:53:07"
+    },
+    {
+      "title": "Что должен помнить ИИ-агент: когда хватает истории чатов, а когда нужна внешняя память",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1115312/?utm_campaign=1115312&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-03T04:53:34"
+      "url": "https://habr.com/ru/articles/1115632/?utm_campaign=1115632&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-03T14:42:46"
     },
     {
-      "title": "Минцифры: Уже используемые телефоны не будут отключать от связи из-за запуска базы IMEI",
+      "title": "Минцифры предложило закрепить доступность сайтов для людей с инвалидностью",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28381875",
+      "published": "2026-12-03T14:24:20"
+    },
+    {
+      "title": "The AI Paper Trail (#9)",
+      "source": "AI Policy Perspectives",
+      "url": "https://www.aipolicyperspectives.com/p/the-ai-paper-trail-9",
+      "published": "2026-12-03T14:21:15"
+    },
+    {
+      "title": "Паниковать рано, но готовиться пора: Великобритания установила срок перехода на постквантовое шифрование",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152142",
+      "published": "2026-12-03T14:21:00"
+    },
+    {
+      "title": "ИИ-помощник «АльфаСтрахование» заполнит заявление по ОСАГО за клиента",
       "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
-      "published": "2026-12-03T04:52:00"
+      "url": "https://www.cnews.ru/news/line/2026-12-03_ii-pomoshchnik_alfastrahovanie",
+      "published": "2026-12-03T14:17:00"
     },
     {
-      "title": "Академик РАН Сергеев: изучение алгоритмов ИИ может помочь понять работу мозга",
-      "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28379253",
-      "published": "2026-12-03T04:40:31"
-    },
-    {
-      "title": "Академик РАН​​​​​​​ Александр Сергеев: большая часть человечества окажется \"на игле\" ИИ",
-      "source": "ТАСС",
-      "url": "https://tass.ru/interviews/28374219",
-      "published": "2026-12-03T04:30:01"
-    },
-    {
-      "title": "Инструменты для сушильщика карандашной дощечки 3-го разряда",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1115310/?utm_campaign=1115310&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-03T04:29:41"
-    },
-    {
-      "title": "НИУ ВШЭ совместно с «Яндексом» разработает критерии оценки самостоятельности студентов при работе с ИИ - CNews.ru",
+      "title": "«ИИ-агент» признали словом года в науке – 2026 - Наука РФ",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tcnc2c3J5ZkxBOXVxVTg1WTBmWk1BUlFvTFJ4NlQzYlYtRnYtSzV1ZjYwcFdSd2RadTROMTA4blE2UnRHTlZveTJKZTVZT05GWVJmME1ESHJ2NG9RV2ZoMm5EWmxLVEZPTDBpVjJzN2d6d0M3VmlnaVhXTHE?oc=5",
-      "published": "2026-12-03T04:19:09"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09RNWxMMmtnU0REUE8zUE5QMGlKcXJ3M2doZ0NUbk9IZzVZQUpIaF8tb0pZZXlaNUdodjR0bktfbVNRUDhULWJyYzBKVnp5NHg5UmxQQ1dCemxXb2h3VmhRT2t4RWNRdEItdEdfMllrMzZWcGtxeHNib1d6U1pfRw?oc=5",
+      "published": "2026-12-03T14:15:37"
     }
   ]
 }
