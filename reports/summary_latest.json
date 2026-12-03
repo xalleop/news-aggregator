@@ -1,36 +1,45 @@
 {
-  "timestamp": "2026-12-02_18-16",
-  "total_articles": 92,
+  "timestamp": "2026-12-03_08-39",
+  "total_articles": 97,
   "sources": {
-    "ТАСС": 4,
-    "Коммерсантъ": 1,
+    "ТАСС": 5,
+    "Коммерсантъ": 2,
+    "Ведомости": 1,
     "Digital_Russia": 2,
-    "Habr_AI": 24,
-    "CNews": 27,
-    "3DNews": 14,
+    "Habr_AI": 22,
+    "CNews": 24,
+    "3DNews": 11,
     "ИИ комплаенс и этика": 1,
-    "Google News": 19
+    "Google News": 29
   },
   "top_keywords": [
     [
       "ИИ",
-      78
+      75
     ],
     [
       "AI",
-      18
+      14
     ],
     [
-      "ESG",
-      4
-    ],
-    [
-      "искусственный интеллект",
-      3
+      "регулирование",
+      6
     ],
     [
       "Минцифры",
-      3
+      5
+    ],
+    [
+      "ESG",
+      5
+    ],
+    [
+      "policy",
+      2
+    ],
+    [
+      "искусственный интеллект",
+      2
     ],
     [
       "ответственный бизнес",
@@ -39,64 +48,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Google сообщил об успешном применении ИИ для выбора лекарств",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/google-soobshhil-o-krajne-uspeshnom-primenenii-ii-dlya-vybora-lekarstv.html",
-      "published": "2026-12-02T15:06:13"
-    },
-    {
-      "title": "Google сообщил о крайне успешном применении ИИ для выбора лекарств - Digital Russia",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODFKWldadmJxUkpaTE9Vb3ljTjRvSG9HbzBuWUdRWFlzLW16cjhjcndxYUhEbzhMT3dnMk5FWTdLMkd3UXp4T2hpbHhXWEtFTk56amxxQVdJNVhuQ0lCQlM3Y2JXVVI5elNsajYzcndpbkM1ME5xMEx0QUlfYU5DVEIxTzRiYVlyWVRydFpTdUY3bkhVelUwTldCNA?oc=5",
-      "published": "2026-12-02T15:06:13"
-    },
-    {
-      "title": "Внедрят ИИ - ТРК",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0RIMzVESDNqY2M2QktVUWMtU25wMXF4X1dZTEd1WXkxNlJ6RE1NOVhPOS15cmtRdVNscG1DU3BuWVM0bGZaYVVZT293NXRndlBKblJ5SFJvR0g4TWg0bUxyUUpqdm10ejhyNU4xaTBNNDVFS1JtSVF4T2dsREVXNk5XN0lWaUFtWFQ4dXVzLWNOcHc?oc=5",
-      "published": "2026-12-02T15:03:44"
-    },
-    {
-      "title": "Эксперт Федоров: ИИ подталкивает к созданию новых форм научной кооперации",
+      "title": "Политолог Эммануилидис назвал ИИ самым серьезным испытанием для евроинтеграции",
       "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28377733",
-      "published": "2026-12-02T14:58:35"
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28379357",
+      "published": "2026-12-03T05:26:12"
     },
     {
-      "title": "Новый «Битрикс24» «Основание»: Агент «Коворк/Код», BitrixGPT 6, видеозвонки на 1000+ человек, HR AI и «Почта 2.0»",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-02_novyj_bitriks24_osnovanie",
-      "published": "2026-12-02T14:48:00"
-    },
-    {
-      "title": "Модели OpenAI за пять часов взломали самый сложный тест Института ИИ‑безопасности Британии - Euronews.com",
+      "title": "Чип окунули в «Байкал»: компания вложила до 600 млн рублей в создание ИИ-процессора - Forbes.ru",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1h2QmpJbzl0NGlPdFdiUXZSMkQta3RSVzJvSGhLNWVmWVNwRlF3OEMtemtJY1IwRmk5c2VWSFdfVmQ4dTNxbFVYdWw0b005NGs0S0RwTkN4cGI2QVNMSUdMVThqb2kxQkpNTURidE9Nc2hLT2ZIeU1tYWM2S01UWTFRajk3dWdQR1V2SFd4Mi1ZUU96c2ZUbVhOM3VLdw?oc=5",
-      "published": "2026-12-02T14:47:24"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGdUUWtQS0xEM0xXU0gtdTU0QjdHMUswV2Uwc1FXanRUWFpRTF9HTUdBZzVDVlVhMkJlWFRRMUc0ckM0UnEyamVjcDlPN1gzRmx6VmFVdmFFYnAzTHN6eGVuemRROEZZbXdpYTJTMjNJSkZfSlRpUUpad0s2bzdpbUNXWGdsdWY2RWhZNFl4TWJOZHpvbkhKRlg5a2dOdTRBZmlGdTZJREZQa3FEdWlVR0tzamdqUFNWVWY5cmZR?oc=5",
+      "published": "2026-12-03T05:12:15"
     },
     {
-      "title": "Вузы показали на конгрессе ИИ-инструменты для науки - Наука Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRDRTRi15ZUtRRW5feEFvMlk2ZHdnWFlSOXpNaXpsaFIxclI3TGtHYUY5OE1sbS16NjFQRG9wMDAtMC1EUXo2VUFleGx6MlByNEpCMDNVRElGNEpGUEF2OVJmVDk4Y2dRclE?oc=5",
-      "published": "2026-12-02T14:44:44"
-    },
-    {
-      "title": "В \"Яндекс такси\" пообещали улучшить работу поддержки",
+      "title": "Китайские эксперты отвергли призывы западных компаний замедлить развитие ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28377721",
-      "published": "2026-12-02T14:37:36"
+      "url": "https://tass.ru/obschestvo/28379315",
+      "published": "2026-12-03T05:09:00"
     },
     {
-      "title": "Вышла модель для глубоких исследований — DR Tulu 2",
+      "title": "В Минэнерго сообщили о росте доли компаний ТЭК РФ, использующих ИИ - Финансы Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0hMMjhTakpXQ0E5cVpKRWtnTDYxdXFTMTl6em90U1Q2d2lGdkRFTkdlM0tfVW9GYlVMTFFpQ0tjdHAzREdTTmZldThGdEJXRnlCOWpMbVhidXJjWFBlUXM1Q2dRUEhiVnhXbXJ4Rk5GdlJYWUgzcjJJcWJCSlhjcVJXRXlTQ3VnZGZzZUtlbkprSUsxVWU0TWVQOXEzQ1lLMEVzd0VSYXIyQ09xZy1BQg?oc=5",
+      "published": "2026-12-03T04:58:57"
+    },
+    {
+      "title": "ИИ-вытрезвитель: код, который никто не понимает, системы, которыми никто не владеет",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/selectel/articles/1114986/?utm_campaign=1114986&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-02T14:30:58"
+      "url": "https://habr.com/ru/articles/1115312/?utm_campaign=1115312&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-03T04:53:34"
     },
     {
-      "title": "Ковальчук: ИИ-пузырь на Западе быстро лопнет",
+      "title": "Минцифры: Уже используемые телефоны не будут отключать от связи из-за запуска базы IMEI",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
+      "published": "2026-12-03T04:52:00"
+    },
+    {
+      "title": "Академик РАН Сергеев: изучение алгоритмов ИИ может помочь понять работу мозга",
       "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28377623",
-      "published": "2026-12-02T14:29:12"
+      "url": "https://tass.ru/nauka/28379253",
+      "published": "2026-12-03T04:40:31"
+    },
+    {
+      "title": "Академик РАН​​​​​​​ Александр Сергеев: большая часть человечества окажется \"на игле\" ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/interviews/28374219",
+      "published": "2026-12-03T04:30:01"
+    },
+    {
+      "title": "Инструменты для сушильщика карандашной дощечки 3-го разряда",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1115310/?utm_campaign=1115310&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-03T04:29:41"
+    },
+    {
+      "title": "НИУ ВШЭ совместно с «Яндексом» разработает критерии оценки самостоятельности студентов при работе с ИИ - CNews.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tcnc2c3J5ZkxBOXVxVTg1WTBmWk1BUlFvTFJ4NlQzYlYtRnYtSzV1ZjYwcFdSd2RadTROMTA4blE2UnRHTlZveTJKZTVZT05GWVJmME1ESHJ2NG9RV2ZoMm5EWmxLVEZPTDBpVjJzN2d6d0M3VmlnaVhXTHE?oc=5",
+      "published": "2026-12-03T04:19:09"
     }
   ]
 }
