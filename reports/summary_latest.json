@@ -1,39 +1,39 @@
 {
-  "timestamp": "2026-12-04_09-23",
-  "total_articles": 103,
+  "timestamp": "2026-12-04_23-52",
+  "total_articles": 106,
   "sources": {
-    "ТАСС": 3,
-    "Ведомости": 2,
-    "Digital_Russia": 2,
-    "Habr_Топ_День": 2,
-    "Habr_AI": 25,
-    "CNews": 21,
-    "3DNews": 18,
-    "VC_ru_Технологии": 2,
-    "AI Policy Perspectives": 1,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 26
+    "ТАСС": 2,
+    "Интерфакс": 1,
+    "Коммерсантъ": 1,
+    "Ведомости": 4,
+    "Digital_Russia": 5,
+    "Habr_AI": 23,
+    "CNews": 29,
+    "3DNews": 14,
+    "VC_ru_Технологии": 1,
+    "ИИ комплаенс и этика": 2,
+    "Google News": 24
   },
   "top_keywords": [
     [
       "ИИ",
-      82
+      90
     ],
     [
       "AI",
-      19
+      14
+    ],
+    [
+      "искусственный интеллект",
+      5
+    ],
+    [
+      "Минцифры",
+      4
     ],
     [
       "ESG",
       4
-    ],
-    [
-      "искусственный интеллект",
-      2
-    ],
-    [
-      "Минцифры",
-      2
     ],
     [
       "регулирование",
@@ -46,64 +46,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Маск назвал ИИ и роботов единственным способом решить проблему госдолга США",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/04/1417950-mask-nazval",
-      "published": "2026-12-04T06:17:17"
+      "title": "ИИ захватывает соцсети: в каждой пятой публикации обнаружены признаки работы нейросетей",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152221",
+      "published": "2026-12-04T20:49:00"
     },
     {
-      "title": "Маск назвал ИИ и роботов единственным способом решить проблему госдолга США - Ведомости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CV1AxQVRGbGwtdldXaE8xWm9iVjAzdHpXUXhNRFpYM0VpallDWjM5NmhCempFczRmc0t0NGZUYy02S0NrYzBIY216M3AwOEU4NlNvY2lPY1BpMDNkNkYxYXo4RUZ3bkI1MmRVcHhfaXJMWnV5M0xNakRIZw?oc=5",
-      "published": "2026-12-04T06:17:17"
-    },
-    {
-      "title": "Правдоподобно ≠ правильно: как ревьюить код, написанный ИИ",
+      "title": "[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/korus_consulting/articles/1114688/?utm_campaign=1114688&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-04T06:00:36"
+      "url": "https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-04T20:10:16"
     },
     {
-      "title": "США смогут решить проблему госдолга только с помощью ИИ и роботов - Piter.tv",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbk1tUDAycm5YWkNkZXhzWkhQZjdab2hLeWFPMU5wd1MyTTRlYnl4d1czOVpWZGNHTFFwSzZYWk44Z3JwZ0Q4VWtpbHRON2UzSjhEVGZKWEY3dTNkRWFMVlVWb2FSbWlWU19hY0FWaUlfVnBEZkwwQ0t0cGZBcHlaN3BMN1h1SmFCaVFBQTc3LXNld3BON0E?oc=5",
-      "published": "2026-12-04T05:59:43"
+      "title": "В начале был промпт…",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1116152/?utm_campaign=1116152&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-04T19:36:29"
     },
     {
-      "title": "Politico: ЕС обеспокоен тем, что не получает от США полные данные о развитии ИИ",
+      "title": "Bloomberg: ЕК намерена расследовать кибератаки ИИ-агентов Anthropic и OpenAI",
       "source": "ТАСС",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28383317",
-      "published": "2026-12-04T05:58:55"
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28386215",
+      "published": "2026-12-04T19:28:20"
     },
     {
-      "title": "Politico: Британия попытается на саммите G20 создать коалицию регулирования ИИ",
+      "title": "Nvidia не успевает сдать финансовый отчёт — напуганные инвесторы обвалили акции на 8 %",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152218",
+      "published": "2026-12-04T19:16:00"
+    },
+    {
+      "title": "Владелец Jeep 1994 года подключил к машине ChatGPT и научил ИИ управлять ее системами - Компьютерра",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3lxSU03X09Pc08yU0hBMXZNVWlRRDgtWDVBX2hnczJBb21yYnQwbW5aTWp0el9RaTZOWVUyckVGWnVCeWJvUE5jbzFXZmlzYzVXU2dVeGY2MlZoZkxEcjBwT3ZZdnhXbVdsWmhRZVpiRkZCTkZVTmJTWnppVGtsbWRLMEtNMndLdDFicmdhVk5GRnpGMFQwQzUwbVNPckdjTXAwN2VxY1BRMW1XWDV4QjNoLUdTQnVpTDdRU19DV2V0dw?oc=5",
+      "published": "2026-12-04T18:54:15"
+    },
+    {
+      "title": "Intel и AMD объединились против Arm и RISC-V — процессоры x86 получат новые ИИ-инструкции",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152217",
+      "published": "2026-12-04T18:39:00"
+    },
+    {
+      "title": "Google заставит сайты обновить HTTPS-сертификаты — иначе Chrome будет кричать об их небезопасности",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152216",
+      "published": "2026-12-04T18:34:00"
+    },
+    {
+      "title": "Россия предложила установить ответственность за злонамеренные действия с ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28383295",
-      "published": "2026-12-04T05:40:51"
+      "url": "https://tass.ru/obschestvo/28386067",
+      "published": "2026-12-04T17:51:59"
     },
     {
-      "title": "Реальный кейс: «Ростелеком» научил школьников создавать программное обеспечение при помощи ИИ - Tomsk.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3NCSTVTb3Flb2pqRmJKeUc2ZmVvZWN2dGJXZEZnZ29tQ3dTTU5BT3ZRRFdsN29HR0pfckNTUlR5alpzc09aWF9pOGsxemU1SXBrc200eThyUUZNdk1kUkg1WTA5SzloeVYtMTRjLXhkU05fQVBtYmtkRlY4V3lnZmdpS2diS3ROa0Z3R2NNYlY5Q19HR0tlQ2NWZDRObFNBWWhQcjAyNlNUaG00bXdKWnFKTEt3ZFFCNDhEQ0YyMUd1Zw?oc=5",
-      "published": "2026-12-04T05:40:00"
-    },
-    {
-      "title": "Bloomberg: переименование Трампом ИИ в SI вызвало бум на рынке доменных имен",
-      "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28383265",
-      "published": "2026-12-04T05:31:22"
-    },
-    {
-      "title": "DeepSeek может закрыть доступ к самым мощным ИИ-моделям - Компьютерра",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVGMUQwNGxJOE9Vd3Z3N055V1RlaVVGS1U3dFZjYmNWZDN0MjVmWmNyNlFaZnVUcUgwa3NwUXZQVXV1cXdLUDV3NzRWMjRxUVpKbC1sS0h3N2tJdC1xYURobHJUZW9NclJzYlAxejE1YU1iZ0U4bnRjOFlwcV9LV051RnVhampwVUtfX3prRVZaRDFNSUFz?oc=5",
-      "published": "2026-12-04T05:25:03"
-    },
-    {
-      "title": "От роботов-уборщиков до тарифного регулирования: как Татарстан внедряет ИИ в ЖКХ - KazanFirst",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHl1WXoxeDUwb1lWdGV4TGxTMWpUcWRBOE1yRjBEQ1FvOEwwaXlTUVozbHVEandfaTdYRjFrZmtZNUU1eTVicHNRT0xwVG9zbnJYQTBhbHQyb25ObWhDNndKUFZPUEcwWUVmLTR3V3hfS3FPeWgtcnhEVm1Kd18wYVhINjVia1B0UVpnUlI3aTFoNVZZRWpoYUE5dnFUWmlrUFhnVWk1VmRzX09fdkZVNTBQd2dtZ9IBvgFBVV95cUxNSVpmeGtIR2wwYlM5YThTNnVsMUM4bzhJRmFkdEdDRlVaMjI1eG5NcjFfcjJwRmFMaTREVVlUSlRDVGF6RnBWMU5jQ0RlOHBGTmZZaVNOQjRNRnE5UmNHMFVGbmxrdS1tWTBKWnFrb3NtRHZvaGFzOVNIY2Z3OG9FZnRaYV9SZDdHYW9qMEExTENYLUxveTlnTUNZb3ZaRUNBNTA3SXIxTURRR0p1Nmg2NDJmT1huZzFvUF9nYzZB?oc=5",
-      "published": "2026-12-04T05:05:56"
+      "title": "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1116122/?utm_campaign=1116122&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-04T17:21:58"
     }
   ]
 }
