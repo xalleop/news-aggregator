@@ -1,25 +1,26 @@
 {
-  "timestamp": "2026-12-05_17-44",
-  "total_articles": 51,
+  "timestamp": "2026-12-05_23-31",
+  "total_articles": 48,
   "sources": {
-    "Habr_AI": 20,
-    "CNews": 1,
-    "3DNews": 11,
+    "ТАСС": 7,
+    "Ведомости": 1,
+    "Habr_AI": 17,
+    "3DNews": 7,
     "ИИ комплаенс и этика": 1,
-    "Google News": 18
+    "Google News": 15
   },
   "top_keywords": [
     [
       "ИИ",
-      41
+      39
     ],
     [
       "AI",
-      10
+      7
     ],
     [
       "искусственный интеллект",
-      2
+      5
     ],
     [
       "регулирование",
@@ -28,6 +29,10 @@
     [
       "ESG",
       2
+    ],
+    [
+      "ответственный бизнес",
+      1
     ],
     [
       "governance",
@@ -40,64 +45,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "ИИ, Китай и Россия: первая женщина во главе MI6 дала прогноз на 2027 год - RTVI",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUVmSTZ3TDh2Q0F2YjhlNENZTVc1b09PbVdUbjRaa0hVckZWYmZENVBfSUJOa2dPQW9DOHJ1UC11ZE1sNmdzVldCMFpiX3UzU3FPX2JZVGN5QXk1eXFIdWx5LUZJc1VNRXRobEFtcEp3bUtoUktOVXdnN0RxS1JPNHdhMlZXNzZVeUpMMTBYTnVLNkdRTWJJVHdNOGdHZ3JVUmQ4SEtR?oc=5",
-      "published": "2026-12-05T14:12:57"
+      "title": "Ролдугин объяснил, почему ИИ не заменит человека в искусстве",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28388251",
+      "published": "2026-12-05T20:26:01"
     },
     {
-      "title": "ЦРУ, ФБР и даже Минсельхоз — в США подозревают, что за серией взломов стоят китайские хакеры с ИИ",
+      "title": "Путин пошутил о перспективах Грефа стать композитором благодаря ИИ",
+      "source": "Ведомости",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/05/1418343-putin-poshutil",
+      "published": "2026-12-05T20:04:01"
+    },
+    {
+      "title": "RAEX: ответственный бизнес укрепляет кадровый потенциал Смоленской области",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28388225",
+      "published": "2026-12-05T19:49:00"
+    },
+    {
+      "title": "Пригожин: ИИ-музыка не составит конкуренцию артистам",
+      "source": "ТАСС",
+      "url": "https://tass.ru/kultura/28388217",
+      "published": "2026-12-05T19:42:04"
+    },
+    {
+      "title": "Путин не удивился сокращениям в Голливуде из-за ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28388215",
+      "published": "2026-12-05T19:41:24"
+    },
+    {
+      "title": "Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aDlxZlJwTW8yRk5DZXNzTld0NllqWkhoWWZxUHVfWlJ1RHl5Vi1KckxUSDBGSTVqa3lWcHdjWmpzUFhDNU54U204cVRoRVl1d2VUR1VHbHl2RjAzYVlWTjhn0gFYQVVfeXFMT1FIMzBnc3pFb3VxLTF6Q2FNRHQtZFdkdllqWWpSMVFQQnE1RjRITUxTdFZvbFhuYXF1MGR1MmpzYUVkNUg0M2s0bmQ5Yzk4aUVXdnJEY0VLbg?oc=5",
+      "published": "2026-12-05T19:37:22"
+    },
+    {
+      "title": "Путин пошутил, что с развитием ИИ лучшим композитором скоро может стать Греф",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28388201",
+      "published": "2026-12-05T19:33:41"
+    },
+    {
+      "title": "Голикова призвала оценить влияние ИИ на здоровье ребенка",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28388189",
+      "published": "2026-12-05T19:23:48"
+    },
+    {
+      "title": "Эксперт Логунов: программы создания индивидуальных биопрепаратов основаны на ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28388153",
+      "published": "2026-12-05T18:52:45"
+    },
+    {
+      "title": "OpenAI и Anthropic подтвердили: их ИИ нашёл слабые места в шифровании, на котором зиждется интернет",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152243",
-      "published": "2026-12-05T14:10:00"
-    },
-    {
-      "title": "Как Тейлор взломал маркетинг с помощью AI",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116326/?utm_campaign=1116326&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-05T14:01:21"
-    },
-    {
-      "title": "Купить или написать самим: как ИИ поменял наш список подписок в GPTunneL",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/gptunnel/articles/1116316/?utm_campaign=1116316&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-05T13:50:55"
-    },
-    {
-      "title": "YouTube отключит монетизацию за созданную при помощи ИИ музыку - Эксперт",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHpYd2xweUJndVZQdVhXc3AwNjZKMnlmX3BDdVFPamhFMjlSVnlQRmpTY0tPWGRQVm91bHZFVFQ0d0lHaXJoeThERnA0WFZXeTBzV2haQWNnajRNeGJnODlqRXgtbHV2VVU1OEtfZEpMVEhHRmRhV1J0ajBLSE95cnYwMTdRQkhVSWJVc0dJaktTSmE5Z2l3?oc=5",
-      "published": "2026-12-05T13:20:00"
-    },
-    {
-      "title": "Ивановцы с образованием и более высоким доходом строже оценивают возможности ИИ - Известно.ру",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2xtM2g3OXRVeFZOOFZCNmZacVEwRWJVT2dIMnBKTUVxX0xCTC14bE95aGdIQS0wRU5vbzJRcWZXNzhaeE5TSFlfWVJLQ3J6RlZDV3NjdDZJVnFxdU95cFgydlJFNWxxUVBDU2JVbTBsd1FGUmVxVGN4a1ktbWRYaDhuOEJYMUwwVkl6eWlELS05QzNtRkhySHMtbGhhSUtOYUplQ181RE1Md25BdjBfTHpCbXFDSENSLVU4?oc=5",
-      "published": "2026-12-05T13:06:18"
-    },
-    {
-      "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-05T13:02:57"
-    },
-    {
-      "title": "Угроза системам шифрования: Италия объявила тревогу из-за развития ИИ - Euronews.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrbGpZMGQxbDF5VGpXZEVUdWZ4WFU0WkliQi1KemRfdW5PSnBfWG40aVhLZGM5c3pObjhsZWwxdzh0OGpGTVEwckJKN3JxMi1FN3NJU1ZydXdMeWRqcEtnZDJMcmxyM2ZWTHREMkM3bw?oc=5",
-      "published": "2026-12-05T12:43:19"
-    },
-    {
-      "title": "ЕК проверит OpenAI и Anthropic из-за выхода ИИ-агентов за пределы тестов - Финансы Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUlrdm5QdUJvVDVSUDdZOHBYOW1mMVJESzVKTXZJNUdudERUcVgyendaX3J3R0xveUtMeEFwLWFCVEJIVWY2TkZENzFDUEFUOHd5NEFUdVAxNk9xNTV4NWpUTjFXODZzUFNkd0pPbkZiYW1jSlYtTUxzbTBzUG8tTm94eXRsOGdFNGpUc0xqZ0dadlpqT0Y3TEQ4VTVyZzhxUXBrTF9OZw?oc=5",
-      "published": "2026-12-05T11:52:46"
-    },
-    {
-      "title": "[Photo] 😎🆕 Открываем набор на 5-й поток AI Governance: регулирование и комплаенс ИИ-систем!",
-      "source": "ИИ комплаенс и этика",
-      "url": "https://t.me/ai_and_law_rus/1220",
-      "published": "2026-12-05T11:41:18"
+      "url": "https://3dnews.ru/1152247",
+      "published": "2026-12-05T18:28:00"
     }
   ]
 }
