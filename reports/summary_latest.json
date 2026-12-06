@@ -1,38 +1,86 @@
 {
-  "timestamp": "2026-12-06_17-43",
-  "total_articles": 34,
+  "timestamp": "2026-12-06_23-32",
+  "total_articles": 36,
   "sources": {
-    "Интерфакс": 1,
-    "Ведомости": 2,
-    "Habr_AI": 14,
+    "ТАСС": 1,
+    "Ведомости": 1,
+    "Habr_AI": 13,
     "iXBT": 1,
     "3DNews": 3,
     "VC_ru_Технологии": 1,
-    "Google News": 12
+    "Google News": 16
   },
   "top_keywords": [
     [
       "ИИ",
-      33
-    ],
-    [
-      "Минцифры",
-      2
+      34
     ],
     [
       "AI",
-      2
-    ],
-    [
-      "искусственный интеллект",
-      2
+      3
     ],
     [
       "policy",
       1
+    ],
+    [
+      "искусственный интеллект",
+      1
+    ],
+    [
+      "Минцифры",
+      1
     ]
   ],
   "recent_headlines": [
+    {
+      "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-06T20:29:21"
+    },
+    {
+      "title": "Apple готовит отдельный App Store для ИИ-агентов — Siri сможет поручать им работу",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152267",
+      "published": "2026-12-06T20:24:00"
+    },
+    {
+      "title": "ИИ в закупках: автоматизация отдельных операций ещё не означает роста производительности - Logistics.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnB5bmc4THB6WVJjZlRnTmhmTTZISDZUcXB6ZDA2YmZOczdzUU5MRWxMTVp0TTlLZXpadWNTbkN0SnJUN09UdjhaYlRpLTlwU2VZWUdrbkN5R09JT3MweXVwaURFMDR2NktzV3VhNnlMNWtvTkZ3cWVOaHFTNnctRUpuNnZmSXU5M0FmVFo0V3RJaTRzN0NMMUNMWGotZUQzWjZrR0txOGJ4dWV2RGQ5ei12TUlfQQ?oc=5",
+      "published": "2026-12-06T18:56:53"
+    },
+    {
+      "title": "В Башкирии представили дорожную карту по внедрению технологий ИИ до 2030 года [ВИДЕО] - Bash.News",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUFoZUZyZ2NqV25PSDZBb3NhcGtkX19CREZYcDdndUhNalVHNHNVSFZDTnFYRDd6RnllVjc2MDNYaTllSTlFR2ctcnZHN1hIM09ERjF4Vks2WjJMbjgyVnpqNHBDTnROTmliS2RLRHpkTEtSU0lDU1VJMlZqM054cVJNS3FiYWs1Ym1HUm4xZU5pbjJHZlM0dzdQTGdSb244bU1va0IwYlZHQnBfQUE?oc=5",
+      "published": "2026-12-06T17:22:00"
+    },
+    {
+      "title": "Разбираем, как видит LLM ответ от MCP",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/bothub/articles/1116610/?utm_campaign=1116610&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-06T16:24:01"
+    },
+    {
+      "title": "Физический ИИ вышел за пределы лабораторий: как в 2026 году машины научились действовать в реальном мире - Naked Science",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rY2xwdG85Rmw5OU54WW9aSk9FRkVLVkxFeW81ZnRPd1dCdkhlLXdpM18zcUZqMnItb2kwc0VKVGt6WkU5bG1TTlpKYi1ydlVwOVFjNg?oc=5",
+      "published": "2026-12-06T15:33:30"
+    },
+    {
+      "title": "У Минюста США нет свидетельств нарушения закона Хуангом или Nvidia",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28389567",
+      "published": "2026-12-06T15:10:28"
+    },
+    {
+      "title": "Противоречивые показания Хуанга в Конгрессе открыли «золотую жилу» для исков против Nvidia",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152261",
+      "published": "2026-12-06T14:43:00"
+    },
     {
       "title": "Nvidia, Google и Microsoft согласовали 10 принципов развития ИИ - RB.RU",
       "source": "Google News",
@@ -44,54 +92,6 @@
       "source": "VC_ru_Технологии",
       "url": "https://vc.ru/services/3302164-zakon-kalifornii-o-prave-na-chelovecheskoe-obsluzhivanie?from=rss",
       "published": "2026-12-06T13:47:46"
-    },
-    {
-      "title": "Тюменская область получила национальную премию «Лидеры ИИ» - Национальные проекты России",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWU0waUlQNEFaMGw1NnpPdTZqSW8yNVN1X0dJa05NMW01UVFHcUpESmd4aWV5a0x2T2lnRHhiNHcyV2dSSklFQlFPS19aVUlLZXZaV3dIUkdLNFM5dndibmJpTUtrT2dtRmVxY0RXQ3R0OUpERlA5RnowQVNqUUl2d3ZNZ3NuWGxINkhHVUZVMm5QWnZTMzB1aEdmaDQzTktVYVI2ejktRVgtY01EXzRsOVhn?oc=5",
-      "published": "2026-12-06T13:17:08"
-    },
-    {
-      "title": "SkillLayer: о самостоятельности программирующих агентов. Часть 3: Закрытый код и внедрение",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116558/?utm_campaign=1116558&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T13:07:57"
-    },
-    {
-      "title": "Кто из экспертов действительно умеет предсказывать будущее? Проверяем десятилетия прогнозов с помощью ИИ",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116554/?utm_campaign=1116554&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T12:49:08"
-    },
-    {
-      "title": "SkillLayer: о самостоятельности программирующих агентов. Часть 1: Права агента и обратная связь",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116550/?utm_campaign=1116550&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T12:46:05"
-    },
-    {
-      "title": "Как заставить ИИ-агента помнить архитектуру на 32 000 узлов: локальный Air-Gapped GraphRAG без облачных токенов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116548/?utm_campaign=1116548&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T12:30:28"
-    },
-    {
-      "title": "Amazon придумала, как удержать ИИ-агентов от опасных действий - Телеканал «Наука",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazAyczhEODJvcjVYbzBMREFBekJhS045ZFlJNzRjSU9Ra0dpSDdUZ3pRa21Lem5Lc2ZzTWo1ZW5yeDZSdUwtbGJTVEs0aHYtWk1GbjFiWEoxRk15Znktbk84SHpqenJBMTFoZlNmN1hkdG00RVFLZjhIRU5nM2tZTkU2TkxRSE90QmtqZg?oc=5",
-      "published": "2026-12-06T12:25:15"
-    },
-    {
-      "title": "ИИ помог разгадать величайшую загадку математики. Кому достанется премия в 1 млн долларов? - BBC",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pZHJjRDlMTjhBN1dsMDN6VENhdHc5UWpfeGVyRXAyZ3JBSW43LWM3T3hSVEJRdlFQU3o3VEtOUXFWMzBUY1FWZHgybnZuNmNlR05qMkgteFBPLW9OeVFB0gFkQVVfeXFMUE5Md0N2Q20xd245NlFmWDM0a25NN0dtSllYUFJoTm5DSDcteWVPSktRQXdUd0ZPeUx6bmhRUktsYkU0QzhJaHoyNWQxRDE2Q0FUblpHTUxBWGNVa1prWUsyeGh1Wg?oc=5",
-      "published": "2026-12-06T11:51:50"
-    },
-    {
-      "title": "Минпросвещения, Минцифры и Сбер разрабатывают модель ИИ для школьного образования",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/russia/1133683",
-      "published": "2026-12-06T11:33:00"
     }
   ]
 }
