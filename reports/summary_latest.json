@@ -1,92 +1,103 @@
 {
-  "timestamp": "2026-12-07_03-35",
-  "total_articles": 39,
+  "timestamp": "2026-12-07_20-36",
+  "total_articles": 80,
   "sources": {
-    "Коммерсантъ": 2,
-    "Ведомости": 1,
-    "Habr_AI": 13,
-    "3DNews": 4,
-    "VC_ru_Технологии": 1,
-    "Google News": 18
+    "ТАСС": 3,
+    "Ведомости": 2,
+    "Digital_Russia": 3,
+    "Habr_Топ_День": 1,
+    "Habr_AI": 30,
+    "CNews": 12,
+    "3DNews": 7,
+    "ИИ комплаенс и этика": 1,
+    "Google News": 21
   },
   "top_keywords": [
     [
       "ИИ",
-      35
+      67
     ],
     [
       "AI",
+      10
+    ],
+    [
+      "регулирование",
+      5
+    ],
+    [
+      "ESG",
       3
     ],
     [
-      "policy",
+      "Минцифры",
       2
     ],
     [
-      "Минцифры",
+      "искусственный интеллект",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Правительство не поддердало законопроект об отключении ИИ-контента в рекомендациях - ComNews.ru",
+      "title": "Android-трояны Godfather Tech используют ИИ для поиска наиболее состоятельных жертв - Хакер",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMVdwT0dUNndXZ0RDY25xSkd2SzBXSlp1ejVkVVR0SjZ4TXJrNFBXb3FRRk81elJpTWNxT3BpZ1Vlc3VpWW9Oem5zdF9WMnhELXQzSVVnMzdBNnMwZkUwTHhmQVBFM1VKOGFtZUUxcng3YXRwZmhkM1U3TVN4c1pqSEhaRjc0d1hkbnFmQkdVQllNRHpnVF9zcktZYUM4ZV9ab1dRNWltZGxBNlNwWUdlSmxvaVBaUTQ0aFBhZk5OLWd1aUVpcHFIc2pJS1JpZnc4OFVUTkJ3SldkbXJVcUNR?oc=5",
-      "published": "2026-12-06T23:36:09"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42S3dsWDdRX3gwQ05RRzNsWnRZLXdZLTdTUU9zcmJCTi11ZFQ2alctNUw4RjVlWEF1TGVDell1ZWRqaW9FX1RWUEpLeERTZkJJU2hrMFNR?oc=5",
+      "published": "2026-12-07T17:30:54"
     },
     {
-      "title": "Ролевая трансформация IT‑команд под влиянием ИИ - Хабр",
+      "title": "«Быть человеком, которого ИИ не сможет заменить»: Канделаки провела в Петербурге лекцию-практикум «Личный код» - RTVI",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uU0dUbDBDOUx6TklRaERhNUxvZzZJcUNPQnFBNEwtY0dmdDhoZ2NBSk9ZOVFSdktCV3ZBVGNTQUVXbnhwRVcwcjN6YzdIUdIBWEFVX3lxTFB4VjhOT1BBTXhFWlpZdW5sRW8yVHJ5VU9XU05uaWo4QkpxblFtUjBKbk9wb21MaWZpb0lmTXRTaFdUZ29ZNjhZMWJ4bmJSRWJlUFR0TngzdFc?oc=5",
-      "published": "2026-12-06T23:06:38"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUxvQ1JDTFJ1SE9FTUJfYnZwWEhJNWx1c0E3cVJNRFdWODMtVnhCdlNCcTZ0aG1scWtjSGRZVnIxdVh1cGcxSGtmOFctZlhja0xLWldEVzNpR1NOTUloZjl1RkRRMTFYOVpTUEhlVFplbE4yUTljNmpfYlFaR0RDNkNCcXpaR19IQ3o5S3E1cUtZQUdwS1NXZk83WHE0WjBxbUxxeTBqSWFfNEJmaTVzbDB0Z1AwWU45ekF0aG9idDhVeEZVMVVhdkhMZWRiMm8?oc=5",
+      "published": "2026-12-07T17:19:19"
     },
     {
-      "title": "Защита от роста // Технологический протекционизм КНР способен замедлить темпы увеличения мирового ВВП",
-      "source": "Коммерсантъ",
-      "url": "https://www.kommersant.ru/doc/9163745",
-      "published": "2026-12-06T22:45:10"
-    },
-    {
-      "title": "Оперативные иски // За нарушения по реализации СОРМ операторов штрафуют в большинстве случаев",
-      "source": "Коммерсантъ",
-      "url": "https://www.kommersant.ru/doc/9164661",
-      "published": "2026-12-06T22:45:10"
-    },
-    {
-      "title": "Мне грустно об этом говорить, но фронтенд всё",
+      "title": "Почему современные харнессы бесполезны для флагманов",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116666/?utm_campaign=1116666&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T21:36:35"
+      "url": "https://habr.com/ru/companies/bothub/articles/1117084/?utm_campaign=1117084&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-07T17:16:16"
     },
     {
-      "title": "АНБ тайно потребовало от OpenAI, Google и Anthropic замедлить развитие ИИ, способного взламывать шифрование",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152268",
-      "published": "2026-12-06T21:28:00"
+      "title": "Борисов снова покоряет Голливуд. Актер получил вторую номинацию на \"Золотой глобус\"",
+      "source": "ТАСС",
+      "url": "https://tass.ru/kultura/28392717",
+      "published": "2026-12-07T16:49:23"
     },
     {
-      "title": "Мурашко счел ИИ эффективным для повышения качества медпомощи - Ведомости",
+      "title": "Nature: пострадавший от ИИ математик стал одним из главных ньюсмейкеров года",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28392705",
+      "published": "2026-12-07T16:47:09"
+    },
+    {
+      "title": "Сотрудница ИИ-стартапа заменила нейросетью работу 10 человек и уволилась",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28392601",
+      "published": "2026-12-07T16:45:40"
+    },
+    {
+      "title": "Moore Threads поставила 20 000 GPU для одного ИИ-кластера - ForkLog",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXZIVEo3aEJaZEZya1plaVpxN1NqZVV4b0NMcV9CWXhiS3h1TlVkaWJQZVR1VDM0VUJ4X3RIWmRDZVh0LVMyV2Z1aExRcERGOVY0Q2daMGw2VHJaZDVYbjRBckk4MERBN0ZhWENZU2syYThCSXR3UXowcFdUU3BINW54ZHlEN1dtUzJ2NDgwVjMyNmti?oc=5",
-      "published": "2026-12-06T21:16:53"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1J4dTlwbUF2TnU5STZHeDhSUllPUVVsaDN4czg4Nzh3LTVsZDVMeG5jajZfR1ZuZ3pNZ3NVMlVLNjFhTldKeWJjd3hWQUNyTlZzWDNlX3BGb3pKSExDUzgyMUExS1dFM2xRbHpIOXFDblNRNVJ0Y3hudEtaNkIyWm9uenQ?oc=5",
+      "published": "2026-12-07T16:45:00"
     },
     {
-      "title": "Новости к завтраку: первую спецмодель ИИ для школы представят в сентябре 2027 года - Новости Хабаровска",
+      "title": "Президент Google по EMEA оценил потенциал ИИ для Европы в €1,2 трлн - Euronews.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91U2JQcVJJRWtaZHZZWFNpeHM1Y2xEUVhTcnJnZVFPQ3FZSWFKdWF4MHBCaEdlaTR1ZXVKUTcxMGNiQVFleFctMC1EN194Vlk1NmhvRjhmUzl5aERn?oc=5",
-      "published": "2026-12-06T21:05:53"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlYzTDV1Wkp4WUpYODFwS1lQcUtwN3hNdnhOVXJVZUtJN1MwbTBoTW8xZHFyaXE2T2xTQUUxeWNLQTZJZUdtRzhyWENVY0IwRDdvWkVLWlk1YWJSMktuR3JrSUhkbWk2Q0w0OWhqSjduXzJMTW5oY1VXQWlobHFiUXA1VXhjQ05aTFVKSmlScEF4OHZYdXFjMGhlTVdJaHZXSUZiVlk0ckE4dHpaQkR6UWhWQ2k?oc=5",
+      "published": "2026-12-07T16:43:02"
     },
     {
-      "title": "Бессонница для водителей. ИИ приходит в школу. Патрули в подземных переходах. ДГТУ и футбол. Спасенная книга - NVGazeta.ru",
+      "title": "Крупные ИИ-разработчики приостановили исследования по шифрованию по согласованию со спецслужбой США - DW.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRRzlUNHF4UmJYckJMdFVGeHE0RjhveG1TTmtqUG1kQUItYzVtcHUzUi11bnhGa2l2aTBBRjY1SzBING40d0VPZzFlZVFUUW8ySTdGTw?oc=5",
-      "published": "2026-12-06T21:01:43"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2tKTU9udExZM0xRX01hNFdaWEtFeEdCT1VpRkdseGRUSUxTMGdZR2NJLTRKS3cxaklUdGFRODhDTTduYXZnNGhBQkx3ckFXbVpWVGpJQ1o4cG80dGRYdmFPZ3JuTXY5TWtEcjVQZ3NXU0xzUHI1VkF5X0dpbnE1UkdwSkhxZjk4WW9Sa2t3akVrcTBpOVJZcXVBYUx2TDBQ0gGgAUFVX3lxTFBWMUNYeU5ZOHFnWUFORlV1TFRuaHVyVkIxa1ktSWtSM3VXS1FhVzY2T1NocVZWN0M4RjJQZllWVlF1ekRpTEZVTmtuVm5GNVNSaTJHQ0JuaHE0U05WU1dYT2pOOWVNU0lBa0RGUTZhTmhyUnVVM21BMVBGZUw2X19yNlA5S1JLT0Jqenk5Y1BwM2tMbldscDVSNG1qVTc1T3U?oc=5",
+      "published": "2026-12-07T16:30:04"
     },
     {
-      "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
+      "title": "Дал Claude Code руки в своём Safari и повесил на них замки",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-06T20:29:21"
+      "url": "https://habr.com/ru/articles/1117064/?utm_campaign=1117064&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-07T16:13:19"
     }
   ]
 }
