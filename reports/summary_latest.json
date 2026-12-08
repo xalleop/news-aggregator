@@ -1,103 +1,99 @@
 {
-  "timestamp": "2026-12-07_20-36",
-  "total_articles": 80,
+  "timestamp": "2026-12-08_05-01",
+  "total_articles": 71,
   "sources": {
-    "ТАСС": 3,
+    "ТАСС": 1,
+    "Коммерсантъ": 2,
     "Ведомости": 2,
     "Digital_Russia": 3,
-    "Habr_Топ_День": 1,
-    "Habr_AI": 30,
+    "Habr_AI": 28,
     "CNews": 12,
     "3DNews": 7,
     "ИИ комплаенс и этика": 1,
-    "Google News": 21
+    "Google News": 15
   },
   "top_keywords": [
     [
       "ИИ",
-      67
+      61
     ],
     [
       "AI",
-      10
-    ],
-    [
-      "регулирование",
-      5
+      9
     ],
     [
       "ESG",
       3
     ],
     [
-      "Минцифры",
+      "искусственный интеллект",
       2
     ],
     [
-      "искусственный интеллект",
-      1
+      "Минцифры",
+      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Android-трояны Godfather Tech используют ИИ для поиска наиболее состоятельных жертв - Хакер",
+      "title": "ИИ-музыка на стримингах: что показывают цифры и что делают Deezer, Spotify и Яндекс Музыка - Sostav.ru",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42S3dsWDdRX3gwQ05RRzNsWnRZLXdZLTdTUU9zcmJCTi11ZFQ2alctNUw4RjVlWEF1TGVDell1ZWRqaW9FX1RWUEpLeERTZkJJU2hrMFNR?oc=5",
-      "published": "2026-12-07T17:30:54"
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WR1lfU2Z5X0FDREZqeHVPQjdFczhidlRtS0NDcTN6TzdxMFZLRDA0eDZqTk1pbF9PSmVZQTZZUVhaNUpJLTNsTGdhdEJoaWZvNHlV?oc=5",
+      "published": "2026-12-08T01:34:23"
     },
     {
-      "title": "«Быть человеком, которого ИИ не сможет заменить»: Канделаки провела в Петербурге лекцию-практикум «Личный код» - RTVI",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUxvQ1JDTFJ1SE9FTUJfYnZwWEhJNWx1c0E3cVJNRFdWODMtVnhCdlNCcTZ0aG1scWtjSGRZVnIxdVh1cGcxSGtmOFctZlhja0xLWldEVzNpR1NOTUloZjl1RkRRMTFYOVpTUEhlVFplbE4yUTljNmpfYlFaR0RDNkNCcXpaR19IQ3o5S3E1cUtZQUdwS1NXZk83WHE0WjBxbUxxeTBqSWFfNEJmaTVzbDB0Z1AwWU45ekF0aG9idDhVeEZVMVVhdkhMZWRiMm8?oc=5",
-      "published": "2026-12-07T17:19:19"
+      "title": "\"Ведомости\": около 40% опрошенных молодых людей стало сложнее думать без ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28393251",
+      "published": "2026-12-08T00:33:29"
     },
     {
-      "title": "Почему современные харнессы бесполезны для флагманов",
+      "title": "Период высокой облачности // Российский корпоративный ИТ-рынок за год вырастет на 10%",
+      "source": "Коммерсантъ",
+      "url": "https://www.kommersant.ru/doc/9165537",
+      "published": "2026-12-07T22:25:48"
+    },
+    {
+      "title": "Продвижение малыми силами // В рекламном бизнесе появилось много индивидуальных предпринимателей",
+      "source": "Коммерсантъ",
+      "url": "https://www.kommersant.ru/doc/9165535",
+      "published": "2026-12-07T22:25:48"
+    },
+    {
+      "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/bothub/articles/1117084/?utm_campaign=1117084&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-07T17:16:16"
+      "url": "https://habr.com/ru/articles/1117156/?utm_campaign=1117156&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-07T22:14:17"
     },
     {
-      "title": "Борисов снова покоряет Голливуд. Актер получил вторую номинацию на \"Золотой глобус\"",
-      "source": "ТАСС",
-      "url": "https://tass.ru/kultura/28392717",
-      "published": "2026-12-07T16:49:23"
-    },
-    {
-      "title": "Nature: пострадавший от ИИ математик стал одним из главных ньюсмейкеров года",
-      "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28392705",
-      "published": "2026-12-07T16:47:09"
-    },
-    {
-      "title": "Сотрудница ИИ-стартапа заменила нейросетью работу 10 человек и уволилась",
-      "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28392601",
-      "published": "2026-12-07T16:45:40"
-    },
-    {
-      "title": "Moore Threads поставила 20 000 GPU для одного ИИ-кластера - ForkLog",
+      "title": "Стандартизация ESG — повышение конкурентоспособности компаний, акции которых котируются на бирже. - Vietnam.vn",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1J4dTlwbUF2TnU5STZHeDhSUllPUVVsaDN4czg4Nzh3LTVsZDVMeG5jajZfR1ZuZ3pNZ3NVMlVLNjFhTldKeWJjd3hWQUNyTlZzWDNlX3BGb3pKSExDUzgyMUExS1dFM2xRbHpIOXFDblNRNVJ0Y3hudEtaNkIyWm9uenQ?oc=5",
-      "published": "2026-12-07T16:45:00"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXo2dEViNFN0dVhTVkpFMV9vNGItT2lEWWpEa0hDak9Ka1BsOF9rSXlPVGNCc3ZaUjUza25aUFBvNDJFUFhaVm8wc2dlaVd1ZEswV0xXRGxHbk9HNkd3U0ItWmpoRDJmbENIMzg3Vy0zWnlpdG12NzJDa2xNLU1Wd0FJZzF0WXc4OW1zVnZiWGhPM2dCenlkVWZ3?oc=5",
+      "published": "2026-12-07T21:40:45"
     },
     {
-      "title": "Президент Google по EMEA оценил потенциал ИИ для Европы в €1,2 трлн - Euronews.com",
+      "title": "Около 40% молодых людей рассказали о сложностях самостоятельно мыслить без ИИ - Ведомости",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlYzTDV1Wkp4WUpYODFwS1lQcUtwN3hNdnhOVXJVZUtJN1MwbTBoTW8xZHFyaXE2T2xTQUUxeWNLQTZJZUdtRzhyWENVY0IwRDdvWkVLWlk1YWJSMktuR3JrSUhkbWk2Q0w0OWhqSjduXzJMTW5oY1VXQWlobHFiUXA1VXhjQ05aTFVKSmlScEF4OHZYdXFjMGhlTVdJaHZXSUZiVlk0ckE4dHpaQkR6UWhWQ2k?oc=5",
-      "published": "2026-12-07T16:43:02"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTnkzRFpQRkppaUpfNlAzMC1qYndsQTBPWVQ4cy1YVDNsc2FfLVNRczB3d1Baal9rdnlIM1ROVFBFblh2ZS1teVpXM1lMeWFic241N3d1bnc4NUFYMjlkVFUxVEx2WS1OaVhzNlZ0ME9KLXZ3cXNwN25nNFlTUENsclhZRm5NTk1kbUV2YlVIM1F5RUE?oc=5",
+      "published": "2026-12-07T21:25:04"
     },
     {
-      "title": "Крупные ИИ-разработчики приостановили исследования по шифрованию по согласованию со спецслужбой США - DW.com",
+      "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152311",
+      "published": "2026-12-07T20:37:00"
+    },
+    {
+      "title": "Глава OpenAI – о развитии ИИ: привело человечество к сингулярности - БИЗНЕС Online — Новости Казани",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2tKTU9udExZM0xRX01hNFdaWEtFeEdCT1VpRkdseGRUSUxTMGdZR2NJLTRKS3cxaklUdGFRODhDTTduYXZnNGhBQkx3ckFXbVpWVGpJQ1o4cG80dGRYdmFPZ3JuTXY5TWtEcjVQZ3NXU0xzUHI1VkF5X0dpbnE1UkdwSkhxZjk4WW9Sa2t3akVrcTBpOVJZcXVBYUx2TDBQ0gGgAUFVX3lxTFBWMUNYeU5ZOHFnWUFORlV1TFRuaHVyVkIxa1ktSWtSM3VXS1FhVzY2T1NocVZWN0M4RjJQZllWVlF1ekRpTEZVTmtuVm5GNVNSaTJHQ0JuaHE0U05WU1dYT2pOOWVNU0lBa0RGUTZhTmhyUnVVM21BMVBGZUw2X19yNlA5S1JLT0Jqenk5Y1BwM2tMbldscDVSNG1qVTc1T3U?oc=5",
-      "published": "2026-12-07T16:30:04"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMmJvQ3lUQ1NtSTBTLUExbHV5cEJOdXpoaTN4Wi1henhoQjV6WUI2c05uRnEtWXJpQ2w3MzlBY0NPdWlsMkdyXzFaWFBvTGVrckNoMtIBU0FVX3lxTE5ZTkd0WGFEUTlST19sbHV4aDJFZ3Zpc0RDamk0X21FQndhODBUMm9sc3VJT1pmM2RIU1R1OER2SzQwVW5JbE14SFRqbGRnVDZyVjNR?oc=5",
+      "published": "2026-12-07T20:18:00"
     },
     {
-      "title": "Дал Claude Code руки в своём Safari и повесил на них замки",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1117064/?utm_campaign=1117064&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-07T16:13:19"
+      "title": "ИИ поможет взломать программные ограничения Nvidia — энтузиасты создают альтернативный Windows-драйвер GeForce",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152305",
+      "published": "2026-12-07T19:36:00"
     }
   ]
 }
