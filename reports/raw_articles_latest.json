@@ -1,13 +1,37 @@
 {
-  "timestamp": "2026-12-08_05-01",
-  "total_articles": 71,
+  "timestamp": "2026-12-08_09-14",
+  "total_articles": 79,
   "articles": [
     {
-      "title": "\"Ведомости\": около 40% опрошенных молодых людей стало сложнее думать без ИИ",
-      "url": "https://tass.ru/obschestvo/28393251",
+      "title": "Крыжовников допустил, что ИИ со временем сможет заменить сценаристов",
+      "url": "https://tass.ru/kultura/28393857",
       "source": "ТАСС",
-      "published": "2026-12-08T00:33:29",
-      "description": "Осваивая новую тему, 23% респондентов предпочитают краткие объяснения нейросетей, пишет газета",
+      "published": "2026-12-08T05:47:53",
+      "description": "Сложнее заменить режиссера, пока в кадре будут живые люди, считает он",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Названа доля опрошенных россиян, отказавшихся от покупки подарка из-за ИИ",
+      "url": "https://tass.ru/obschestvo/28393591",
+      "source": "ТАСС",
+      "published": "2026-12-08T05:36:53",
+      "description": "Из-за негативных комментариев нейросети такое решение приняли 24% респондентов, сообщили в коммуникационном агентстве FAVES Communications",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "В РФ задействовали ИИ для ускоренного определения свойств полимерных композитов",
+      "url": "https://tass.ru/nauka/28393575",
+      "source": "ТАСС",
+      "published": "2026-12-08T05:26:36",
+      "description": "Созданная на основе искусственного интеллекта программа направлена на улучшение свойств деталей и конструкций, используемых в условиях Арктики",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -105,6 +129,21 @@
       "category": "tech_news",
       "matched_keywords": [
         "Минцифры",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Про соотношение цены ПО/железа",
+      "url": "https://habr.com/ru/articles/1117174/?utm_campaign=1117174&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-08T03:17:42",
+      "description": "<p>Я помню, как в какой-то старой ещё наверное советской книжке про историю вычислительной техники вычитал интересную статистику: с течением времени, начиная с появления первых компьютеров, стоимость железа неуклонно снижалась, стоимость же ПО наоборот (с ростом его сложности) неуклонно падала, и для средней вычислительной системы затраты на SW превысили цену HW примерно в середине 70-х.</p><p>И это несмотря на то, что написание программ тоже постепенно упрощалось, первые программы писали на ассемблере очень высокого уровня разработчики, как правило научные работники. Затем появлялись всё более простые языки программирования. Оборудование же усложнялось логически, но в физическом представлении уменьшалось в основных параметрах (размеры и энергопотребление), начиная с машин, занимавших целые здания, но мощностью меньше любого калькулятора до современных смартфонов и мельче.</p><p>При этом зарплаты разработчиков вроде тоже подрастали, как минимум вплоть до краха доткомов в 2000-м.</p><p>Кстати, закон Мура, описывавший такое экспоненциальное уменьшение  в ~2005 году перестал работать.</p><p>Сейчас мы видим обратную тенденцию - все устремились вкладываться в железо, в построение гигантских вычислительных фабрик, жрущих невероятное количество ресурсов, несмотря на явно замедлившийся рост вычислительной мощности на единицу массы.</p><p>Когда люди увидели, что можно делать какие-то относительно нетривиальные задачи, ничему не обучаясь и не имея навыков (того же программирования или рисования/стихосложения/музицирования), все решили, что можно не создавать гигатонны умного кода тратя много денег, а лучше потратить их на гигатонны железа, которое будет просто выполнять всего 2 арифметические операции, но очень много раз, соотношение цена ПО к цене железа сразу стало возвращаться к росту. При этом ещё и стоимость разработки ПО с помощью ИИ стала стремительно падать: то что раньше делали целые команды за минимум полгода, сейчас с помощью ИИ может сделать один достаточно квалифицированный человек за какие-то недели две.</p> <a href=\"https://habr.com/ru/articles/1117174/?utm_campaign=1117174&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
         "ИИ"
       ]
     },
@@ -503,14 +542,14 @@
       ]
     },
     {
-      "title": "Как SpaceX строит сеть из миллиона ИИ-спутников для вычислений в космосе",
-      "url": "https://habr.com/ru/companies/selectel/articles/1116726/?utm_campaign=1116726&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-07T08:00:46",
-      "description": "<img src=\"https://habrastorage.org/extt/7f/3b/ae/7f3baedf96d5b2cfcc80c144ec23438b.jpg\" /><p>Пока весь мир обсуждает, что из-за повсеместного спроса на инфраструктуру для ИИ мировые гиганты породили дефицит памяти, сами гиганты столкнулись с другой проблемой — дефицитом воды и электроэнергии для своих дата-центров.&nbsp;</p><p>На этом фоне SpaceX предлагает часть оборудования вообще не подключать к земной сети. Его хотят разместить на спутниках, которые будут получать электричество от собственных солнечных батарей. На удачно выбранной орбите панели могут почти все время оставаться на свету. Проект называется Starmind. Согласно нему, в космос планируется вывести около миллиона аппаратов.</p><p>Давайте посмотрим, что там с реализацией планов и как вообще все это будет работать. Поехали!</p> <a href=\"https://habr.com/ru/articles/1116726/?utm_campaign=1116726&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "title": "Исследовательский центр Смольникова открыл веса русскоязычных агентных ИИ-моделей Ameli v0.6 и CPU-маршрутизатора «Кивок» 0.3B",
+      "url": "https://www.cnews.ru/news/line/2026-12-08_issledovatelskij_tsentr",
+      "source": "CNews",
+      "published": "2026-12-08T04:59:00",
+      "description": "Исследовательский центр Смольникова опубликовал в открытом доступе под лицензией Apache-2.0 семейство мультимодальных...",
       "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "business"
       ],
       "category": "tech_news",
       "matched_keywords": [
@@ -518,14 +557,14 @@
       ]
     },
     {
-      "title": "«Готово» — не значит «сделано». Зачем мы построили полигон для Агента Коворк/Код",
-      "url": "https://habr.com/ru/companies/bitrix/articles/1116730/?utm_campaign=1116730&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-07T08:00:46",
-      "description": "<img src=\"https://habrastorage.org/extt/6d/ff/db/6dffdb54a911307cae5be957c5a03f7a.png\" /><p>Представьте бизнес-портал с CRM и ИИ-агентом (все совпадения случайны). Пользователь просит агента перенести срок задачи с 3 на 5 июня, подразумевая “сохранить время выполнения — 16:50”. Агент отвечает: «Окей, готово».</p><p>А теперь вопрос — ИИ точно всё сделал правильно? Вдруг он изменил дату, но сбросил время? Или перепутал задачи, или создал новую вместо обновления существующей? По реплике в чате ничего этого не видно.</p><p>Чтобы оценить качество работы агента, нужно проверить все изменения, которые он внёс на портал. Что за систему мы сделали для таких проверок и как в ней участвует почти тысяча вымышленных людей — сегодня в статье.</p> <a href=\"https://habr.com/ru/articles/1116730/?utm_campaign=1116730&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "title": "ТГУ разработает метод переноса ИИ-моделей с зарубежных ускорители нейросетей на отечественные",
+      "url": "https://www.cnews.ru/news/line/2026-12-08_tgu_razrabotaet_metod_perenosa",
+      "source": "CNews",
+      "published": "2026-12-08T04:53:00",
+      "description": "Институт анализа больших данных и искусственного интеллекта Томского государственного университета (ТГУ) получит...",
       "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "business"
       ],
       "category": "tech_news",
       "matched_keywords": [
@@ -698,21 +737,6 @@
       ]
     },
     {
-      "title": "Язык, который можно увидеть: Сбербанк, «Футурусс» и «Ангел Надежды» создадут ИИ-платформу для изучения русского жестового языка",
-      "url": "https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
-      "source": "CNews",
-      "published": "2026-12-07T05:47:00",
-      "description": "Сбербанк, компания «Футурусс» и благотворительный фонд «Ангел Надежды» начали совместную разработку цифровой...",
-      "tags": [
-        "tech",
-        "business"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "ИИ поможет взломать программные ограничения Nvidia — энтузиасты создают альтернативный Windows-драйвер GeForce",
       "url": "https://3dnews.ru/1152305",
       "source": "3DNews",
@@ -758,36 +782,6 @@
       ]
     },
     {
-      "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
-      "url": "https://3dnews.ru/1152311",
-      "source": "3DNews",
-      "published": "2026-12-07T20:37:00",
-      "description": "Китайская компания MiniMax ограничила доступ к возможностям своей новейшей ИИ-модели M4 в области криптоанализа и отложила публикацию ее весов в открытом доступе. Разработчики опасаются, что дальнейшее развитие подобных систем позволит находить уязвимости в криптографических алгоритмах и создаст угрозу для безопасности цифровой инфраструктуры. Источник изображения: MiniMax",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Кибератака остановила производство аккумуляторов LG Energy — пока удалось перезапустить меньше половины предприятий",
-      "url": "https://3dnews.ru/1152277",
-      "source": "3DNews",
-      "published": "2026-12-07T10:21:00",
-      "description": "Южнокорейский производитель аккумуляторных батарей LG Energy Solution нормализовал работу примерно половины своих предприятий по всему миру после остановки из-за кибератаки. Эта атака вызвала обеспокоенность в отрасли на фоне волны недавних инцидентов в сфере безопасности с использованием ИИ, которые затронули и производственный сектор. Источник изображения: Boitumelo / unsplash.com",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "ИИ-серверы Nvidia тайно везут в Китай через третьи страны — Тайвань и США запустили расследование",
       "url": "https://3dnews.ru/1152297",
       "source": "3DNews",
@@ -818,6 +812,51 @@
       ]
     },
     {
+      "title": "Мозг вместо геймпада: учёные научили людей играть силой мысли",
+      "url": "https://3dnews.ru/1152280",
+      "source": "3DNews",
+      "published": "2026-12-07T12:01:00",
+      "description": "В США учёные провели эксперимент по обучению людей играть в компьютерную игру силой мысли. Важнейшей особенностью эксперимента стала подстройка компьютера под индивидуальные нейронные сети мозга участников. Помимо возвращения контроля парализованных пациентов над гаджетами, это открывает возможность ускоренной тренировки мозга здоровых людей. Источник изображения: ИИ-генерация ChatGPT/3DNews",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
+      "url": "https://3dnews.ru/1152311",
+      "source": "3DNews",
+      "published": "2026-12-07T20:37:00",
+      "description": "Китайская компания MiniMax ограничила доступ к возможностям своей новейшей ИИ-модели M4 в области криптоанализа и отложила публикацию ее весов в открытом доступе. Разработчики опасаются, что дальнейшее развитие подобных систем позволит находить уязвимости в криптографических алгоритмах и создаст угрозу для безопасности цифровой инфраструктуры. Источник изображения: MiniMax",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Кибератака остановила производство аккумуляторов LG Energy — пока удалось перезапустить меньше половины предприятий",
+      "url": "https://3dnews.ru/1152277",
+      "source": "3DNews",
+      "published": "2026-12-07T10:21:00",
+      "description": "Южнокорейский производитель аккумуляторных батарей LG Energy Solution нормализовал работу примерно половины своих предприятий по всему миру после остановки из-за кибератаки. Эта атака вызвала обеспокоенность в отрасли на фоне волны недавних инцидентов в сфере безопасности с использованием ИИ, которые затронули и производственный сектор. Источник изображения: Boitumelo / unsplash.com",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "[Media] 🇨🇦 Правительство Канады расследует кибератаки на государственные сайты с использованием ИИ",
       "url": "https://t.me/ai_and_law_rus/1221",
       "source": "ИИ комплаенс и этика",
@@ -837,18 +876,49 @@
       ]
     },
     {
-      "title": "Лучший ESG-отчет ☑️ - Smart-Lab",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVmpOU3BGVHZ2Wm54TmVpSGFTZDBKWnRhYWRQTDhzT3FhaUViZzl5Wi1POWFSa3pGLVF0ZklqUldXclVYZ1pTUEFwb3k4QQ?oc=5",
+      "title": "Меры поддержки банков в 2027 году: временное продление, интеграция в регулирование - Центральный Банк России",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43ek4wanFZekVtZ204cy1pODhTMEprUl9Nbm9YWUxiMDBnZ0JGd0IzOERlUW9kQXJIU1ZFcUpWZFE2UV95dlZKRUI4YzV1MzN3RUV6U3dSdDdmejJUczdiZGFDbUJ3UENEYmUyRW9adWpXSTRx?oc=5",
       "source": "Google News",
-      "published": "2026-12-07T15:05:36",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVmpOU3BGVHZ2Wm54TmVpSGFTZDBKWnRhYWRQTDhzT3FhaUViZzl5Wi1POWFSa3pGLVF0ZklqUldXclVYZ1pTUEFwb3k4QQ?oc=5\" target=\"_blank\">Лучший ESG-отчет ☑️</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smart-Lab</font>",
+      "published": "2026-12-07T09:03:02",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE43ek4wanFZekVtZ204cy1pODhTMEprUl9Nbm9YWUxiMDBnZ0JGd0IzOERlUW9kQXJIU1ZFcUpWZFE2UV95dlZKRUI4YzV1MzN3RUV6U3dSdDdmejJUczdiZGFDbUJ3UENEYmUyRW9adWpXSTRx?oc=5\" target=\"_blank\">Меры поддержки банков в 2027 году: временное продление, интеграция в регулирование</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Центральный Банк России</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "ESG",
+      "search_topic": "регулирование",
       "matched_keywords": [
-        "ESG"
+        "регулирование"
+      ]
+    },
+    {
+      "title": "Запрос на тарифное регулирование стоимости транспортных услуг на подъездных путях в Томской области - Томская интернет-газета",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjlkWDRPakZWU2IyV0ZDUWZiOGxBb0RkNm95OS1CT0JXN3RDTjBZOWR0blg2UHdoQ29WSjJUY2hjMW45NE9PR0RYa2lUZy0yM1RJekRtY3BReGVqWnNLNXFPWVh5QmlTOEF2azB2UWlWUjdmdlhES2lZakZ2ZmJxY0N6VmxkX3hmc1g1QUJRbHBhZTJZU3B3NURzbDF0clA5LW9wUGpzMlAzQlZzY3JHZjczWjc1Zw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-07T07:26:09",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjlkWDRPakZWU2IyV0ZDUWZiOGxBb0RkNm95OS1CT0JXN3RDTjBZOWR0blg2UHdoQ29WSjJUY2hjMW45NE9PR0RYa2lUZy0yM1RJekRtY3BReGVqWnNLNXFPWVh5QmlTOEF2azB2UWlWUjdmdlhES2lZakZ2ZmJxY0N6VmxkX3hmc1g1QUJRbHBhZTJZU3B3NURzbDF0clA5LW9wUGpzMlAzQlZzY3JHZjczWjc1Zw?oc=5\" target=\"_blank\">Запрос на тарифное регулирование стоимости транспортных услуг на подъездных путях в Томской области</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Томская интернет-газета</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование"
+      ]
+    },
+    {
+      "title": "Softline сравнила регулирование ИИ в России, ЕС, США и Китае - Runet.news",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBOTmRUNWl0dW9TazFjRHo5eTZadWtJVk9RTzlqaThSSHdBUXl0eUJSR19MOTdieHJMRTBVdkFSaVZIQTQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-07T09:50:09",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBOTmRUNWl0dW9TazFjRHo5eTZadWtJVk9RTzlqaThSSHdBUXl0eUJSR19MOTdieHJMRTBVdkFSaVZIQTQ?oc=5\" target=\"_blank\">Softline сравнила регулирование ИИ в России, ЕС, США и Китае</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Runet.news</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование",
+        "ИИ"
       ]
     },
     {
@@ -882,11 +952,26 @@
       ]
     },
     {
-      "title": "ИИ-музыка на стримингах: что показывают цифры и что делают Deezer, Spotify и Яндекс Музыка - Sostav.ru",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WR1lfU2Z5X0FDREZqeHVPQjdFczhidlRtS0NDcTN6TzdxMFZLRDA0eDZqTk1pbF9PSmVZQTZZUVhaNUpJLTNsTGdhdEJoaWZvNHlV?oc=5",
+      "title": "«Страхуются и немножечко хайпуют»: как ИИ-гиганты уронили биткоин, пытаясь «спасти» интернет - БИЗНЕС Online — Новости Казани",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zclE4a2tNRkdXRC1UNjlmZ09VSFBKd1dqM3pLZG44S0RoN2NZeHNld1E0WFRoZS1XdHpkZFlCbUw4TTNtTm8zSUpvSi15T0hwUFpvTm9fY0tZQdIBU0FVX3lxTE42MnktdDlhV1VXSkEzS052clB2YVJPeEg5TlkyRndoN2ViVlNrV0xULVVKcmhyaWxuWlBpLUZfRHduRERkWjdQX3lnUUo0S1ktUDFZ?oc=5",
       "source": "Google News",
-      "published": "2026-12-08T01:34:23",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WR1lfU2Z5X0FDREZqeHVPQjdFczhidlRtS0NDcTN6TzdxMFZLRDA0eDZqTk1pbF9PSmVZQTZZUVhaNUpJLTNsTGdhdEJoaWZvNHlV?oc=5\" target=\"_blank\">ИИ-музыка на стримингах: что показывают цифры и что делают Deezer, Spotify и Яндекс Музыка</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sostav.ru</font>",
+      "published": "2026-12-08T04:40:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zclE4a2tNRkdXRC1UNjlmZ09VSFBKd1dqM3pLZG44S0RoN2NZeHNld1E0WFRoZS1XdHpkZFlCbUw4TTNtTm8zSUpvSi15T0hwUFpvTm9fY0tZQdIBU0FVX3lxTE42MnktdDlhV1VXSkEzS052clB2YVJPeEg5TlkyRndoN2ViVlNrV0xULVVKcmhyaWxuWlBpLUZfRHduRERkWjdQX3lnUUo0S1ktUDFZ?oc=5\" target=\"_blank\">«Страхуются и немножечко хайпуют»: как ИИ-гиганты уронили биткоин, пытаясь «спасти» интернет</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">БИЗНЕС Online — Новости Казани</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Около 40% зумеров не могут думать без ИИ - Sostav.ru",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYW5wZGJJMGY5MlpOSDJ1Tnc5bFdEOHV4aHJCUjdpMFEwNkpBNTRWVU9DQXhzd1ZhUW5PdVRENWY4cmxFU1Y3ellMMy02VUVxY1VRWTF5eTl4ODNKRlFtamF2UE1xaHlBM2IySG44M0FNdThrSmU1ZEdIOG1nT1VrSnBOanB5S1BfNmZJeFotcHRSSnY5ejVLYW5wS0hubVNUdk5UeFp6UlYxWWF1Wmt2UXQ1dmxQY2REYzFYOHh2V1RPZw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-08T04:02:28",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYW5wZGJJMGY5MlpOSDJ1Tnc5bFdEOHV4aHJCUjdpMFEwNkpBNTRWVU9DQXhzd1ZhUW5PdVRENWY4cmxFU1Y3ellMMy02VUVxY1VRWTF5eTl4ODNKRlFtamF2UE1xaHlBM2IySG44M0FNdThrSmU1ZEdIOG1nT1VrSnBOanB5S1BfNmZJeFotcHRSSnY5ejVLYW5wS0hubVNUdk5UeFp6UlYxWWF1Wmt2UXQ1dmxQY2REYzFYOHh2V1RPZw?oc=5\" target=\"_blank\">Около 40% зумеров не могут думать без ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sostav.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -912,6 +997,21 @@
       ]
     },
     {
+      "title": "Расширение ИИ-инфраструктуры в Европе упирается в нехватку инвестиций в воду - Euronews",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjh3aF83MUt3dDd2UzIyX3lfWlZsQVNrTjRqbU1zQkVXdFdIX3ZZcVVEMWtmRWZVUW1iQllaTEg5U1FBY3V1Z1FyTVNjQW55dlViMzRBWVJ0NVBkRkgyMHppR3E3dlRpYWpmeDdJc3NXSDFjMDkyN0RieWhJN1hXdFBIU0xNb1hqdzF3cllFTDRabU8yWUY5eVM0Zl9WTnpHckotYzVSa09KQWEzODdv?oc=5",
+      "source": "Google News",
+      "published": "2026-12-08T06:10:23",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjh3aF83MUt3dDd2UzIyX3lfWlZsQVNrTjRqbU1zQkVXdFdIX3ZZcVVEMWtmRWZVUW1iQllaTEg5U1FBY3V1Z1FyTVNjQW55dlViMzRBWVJ0NVBkRkgyMHppR3E3dlRpYWpmeDdJc3NXSDFjMDkyN0RieWhJN1hXdFBIU0xNb1hqdzF3cllFTDRabU8yWUY5eVM0Zl9WTnpHckotYzVSa09KQWEzODdv?oc=5\" target=\"_blank\">Расширение ИИ-инфраструктуры в Европе упирается в нехватку инвестиций в воду</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "Google, OpenAI и Anthropic по просьбе властей США остановили исследования в области криптографии с помощью ИИ - Meduza",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbjdTaVkwVU9fU0cwanp5bzJSckFpbEt2ajRlcWZoNEptZ18zeHR5TjRNSE9YbGV5d0t2cHdNaUZ5QjU4dzBFcGk5cUd5ZkxHMldUSHlaSXV3V3FZbHg3bjlsRGtqZkszMjJMUEo1VDktRWdleklycEdwZnBTeVo3VTVCNTFXRjA0c1JRVmZNbHNVR3ZOYnVZLVNadU5QZXE5eEpoNjgxVXdZd1RIZjl4dW1fcVNZZ1RVWGRUZHpXZkRyU2pjd29KcGZmY2EzeUJSVHJiUlFCajBXTlJ40gHiAUFVX3lxTE1yS2U1VkRxVDYxQWZLTkNWT1JwU1ZpUE5EeUljcVJTMGRNWlFkNk8xRGFNZDBsUkVuRGhnallCSVh2bjZLSTFfTzVTbHZGRm5pRG04cGVTeWZEN1V0NFRTWUNTVnNUdUY4UDBBNWRlbmd2aFU5bVlvNTBFRldqSlJhMDFvaTRaby1WQnhsVE9GMHd0Q185Vk04RDlkOGFSTlJqcVN1eW94VXdnc0ZzSEowcVBjbWlPUTlTYmtNeGppTFVKRlV1SHlsNUVJZHVkYVhST1VKZkpJTGdXam13akF0WlE?oc=5",
       "source": "Google News",
@@ -927,11 +1027,11 @@
       ]
     },
     {
-      "title": "ИИ взломал шифрование: под угрозой даже счета в банках - Эксперт",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnFBeE1RUTU1dFZHUU1CUl9ZbmxQV2l0OWJoalEzYWtBR1VXM3llVWloSmtfT2NrbUpGNWFZWno4ZUh1Mnl5MlE2bzZKUlJhXzVpT1czZ25lTGI3ZDdzdGtuRVE0U2RsRmxEb18xT0VHMERnUEpnTkcxRUdPanhCZGRB?oc=5",
+      "title": "OpenAI и Anthropic приостановили исследования в области криптографии с ИИ - Ведомости",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYmp3NUZtMVZaNnhfc0hXemZDRW96VXhXcnRScDhCQ25CSmJBbnYydkx6MEJtVUdzcG9sOU1oejVsR0FMVFFzcWVCWUtlcUdfV0I1aW1PUW1QNDdOZWY1UnBoZGV6M3U2YlFERDFad0diMHhwUktpQ2lCMlIwTU5zMHE0ZjQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-07T14:35:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnFBeE1RUTU1dFZHUU1CUl9ZbmxQV2l0OWJoalEzYWtBR1VXM3llVWloSmtfT2NrbUpGNWFZWno4ZUh1Mnl5MlE2bzZKUlJhXzVpT1czZ25lTGI3ZDdzdGtuRVE0U2RsRmxEb18xT0VHMERnUEpnTkcxRUdPanhCZGRB?oc=5\" target=\"_blank\">ИИ взломал шифрование: под угрозой даже счета в банках</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Эксперт</font>",
+      "published": "2026-12-07T08:56:47",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQYmp3NUZtMVZaNnhfc0hXemZDRW96VXhXcnRScDhCQ25CSmJBbnYydkx6MEJtVUdzcG9sOU1oejVsR0FMVFFzcWVCWUtlcUdfV0I1aW1PUW1QNDdOZWY1UnBoZGV6M3U2YlFERDFad0diMHhwUktpQ2lCMlIwTU5zMHE0ZjQ?oc=5\" target=\"_blank\">OpenAI и Anthropic приостановили исследования в области криптографии с ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
       "tags": [
         "google_news"
       ],
@@ -972,6 +1072,21 @@
       ]
     },
     {
+      "title": "Россияне доверяют ИИ, а не врачам - ComNews.ru",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRTg5ZGptcTNxdmxXMm00el93TmdEbG5nOTZLa253dTNycWltRTcwSER2bWlLTTBxaXlDdGNlWk5XZktoVWc1NGxWQmVaTlJvdkwzMEl0VDJiMDB5TDVCVGxlMGFVVlVxVHRQcnB2VXVkY3VZQ2lkT3VEV1ZCRFZFWmx2VmZqRkx6RHdnZExrR0lSa094eVlILWw4enUzUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-07T23:33:55",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRTg5ZGptcTNxdmxXMm00el93TmdEbG5nOTZLa253dTNycWltRTcwSER2bWlLTTBxaXlDdGNlWk5XZktoVWc1NGxWQmVaTlJvdkwzMEl0VDJiMDB5TDVCVGxlMGFVVlVxVHRQcnB2VXVkY3VZQ2lkT3VEV1ZCRFZFWmx2VmZqRkx6RHdnZExrR0lSa094eVlILWw4enUzUQ?oc=5\" target=\"_blank\">Россияне доверяют ИИ, а не врачам</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ComNews.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "Все ненавидят ИИ - Хабр",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mOHFEWnZGZGFXSE1aMDhhY1dHaW9YX3U3eXdKeW1nSFROQUxFckEtbFlWX1V6ZG9QTUNKSW1qaTVkYmNOUzVVcFg3bHJhd9IBWEFVX3lxTE5WdlM1dkZrMTFvUWUyaUJPN3JVaW95TThZbjd1d0hiS3RRaFlsRU9qcVpwbThrN1FhdW5UWkdhZWh1bnNtU1FFRnlxcFBZTXJaOUJHWG9oY3g?oc=5",
       "source": "Google News",
@@ -1002,6 +1117,21 @@
       ]
     },
     {
+      "title": "Начинающие ИТ-специалисты разработают решения на основе ИИ для органов власти и науки в Красноярском крае - НИА-Красноярск",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsbVlVcnRSWVcxWEVUSjZZS2hFNk5ueC05YkJsZGxiTU54VlVNM0tHeXZHNWhmUEZIYTI3NF9pdUJ4NTJtd3FIZ2tRSUxBamx5YWdv?oc=5",
+      "source": "Google News",
+      "published": "2026-12-07T23:06:08",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsbVlVcnRSWVcxWEVUSjZZS2hFNk5ueC05YkJsZGxiTU54VlVNM0tHeXZHNWhmUEZIYTI3NF9pdUJ4NTJtd3FIZ2tRSUxBamx5YWdv?oc=5\" target=\"_blank\">Начинающие ИТ-специалисты разработают решения на основе ИИ для органов власти и науки в Красноярском крае</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">НИА-Красноярск</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "Крупные ИИ-разработчики приостановили исследования по шифрованию по согласованию со спецслужбой США - DW.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjFDWHlOWThxZ1lBTkZVdUxUbmh1clZCMWtZLUlrUjN1V0tRYVc2Nk9TaHFWVjdDOEYyUGZZVlZRdXpEaUxGVU5rblZuRjVTUmkyR0NCbmhxNFNOVlNXWE9qTjllTVNJQWtERlE2YU5oclJ1VTNtQTFQRmVMNl9fcjZQOUtSS09Canp5OWNQcDNrTG5XbHA1UjRtalU3NU910gGgAUFVX3lxTFBWMUNYeU5ZOHFnWUFORlV1TFRuaHVyVkIxa1ktSWtSM3VXS1FhVzY2T1NocVZWN0M4RjJQZllWVlF1ekRpTEZVTmtuVm5GNVNSaTJHQ0JuaHE0U05WU1dYT2pOOWVNU0lBa0RGUTZhTmhyUnVVM21BMVBGZUw2X19yNlA5S1JLT0Jqenk5Y1BwM2tMbldscDVSNG1qVTc1T3U?oc=5",
       "source": "Google News",
@@ -1017,11 +1147,11 @@
       ]
     },
     {
-      "title": "Разработчики больших фундаментальных моделей ИИ получат доступ к данным ГИС - ГАРАНТ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PdmMta0pPay10QTNhZEdfdUdyQ095SUh6eFRySUlHbmlPaFcwSHRBLWw4V0ZmZW9uWm5wdHk1SjBrOW52NHpfTjgzbw?oc=5",
+      "title": "ИИ взломал шифрование: под угрозой даже счета в банках - Эксперт",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnFBeE1RUTU1dFZHUU1CUl9ZbmxQV2l0OWJoalEzYWtBR1VXM3llVWloSmtfT2NrbUpGNWFZWno4ZUh1Mnl5MlE2bzZKUlJhXzVpT1czZ25lTGI3ZDdzdGtuRVE0U2RsRmxEb18xT0VHMERnUEpnTkcxRUdPanhCZGRB?oc=5",
       "source": "Google News",
-      "published": "2026-12-07T08:44:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PdmMta0pPay10QTNhZEdfdUdyQ095SUh6eFRySUlHbmlPaFcwSHRBLWw4V0ZmZW9uWm5wdHk1SjBrOW52NHpfTjgzbw?oc=5\" target=\"_blank\">Разработчики больших фундаментальных моделей ИИ получат доступ к данным ГИС</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ГАРАНТ</font>",
+      "published": "2026-12-07T14:35:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnFBeE1RUTU1dFZHUU1CUl9ZbmxQV2l0OWJoalEzYWtBR1VXM3llVWloSmtfT2NrbUpGNWFZWno4ZUh1Mnl5MlE2bzZKUlJhXzVpT1czZ25lTGI3ZDdzdGtuRVE0U2RsRmxEb18xT0VHMERnUEpnTkcxRUdPanhCZGRB?oc=5\" target=\"_blank\">ИИ взломал шифрование: под угрозой даже счета в банках</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Эксперт</font>",
       "tags": [
         "google_news"
       ],
@@ -1032,26 +1162,11 @@
       ]
     },
     {
-      "title": "Глава OpenAI – о развитии ИИ: привело человечество к сингулярности - БИЗНЕС Online — Новости Казани",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMmJvQ3lUQ1NtSTBTLUExbHV5cEJOdXpoaTN4Wi1henhoQjV6WUI2c05uRnEtWXJpQ2w3MzlBY0NPdWlsMkdyXzFaWFBvTGVrckNoMtIBU0FVX3lxTE5ZTkd0WGFEUTlST19sbHV4aDJFZ3Zpc0RDamk0X21FQndhODBUMm9sc3VJT1pmM2RIU1R1OER2SzQwVW5JbE14SFRqbGRnVDZyVjNR?oc=5",
+      "title": "Хакеры использовали ИИ для кражи данных сотен миллионов клиентов сервиса доставки - Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWhsTWlFMmx6WG9NaUNwbnJ4YlVueURrcVVsU1JXWEd6NXYzenNUMm5UMnJlVll2dC0xaVFFajdsQXd5OS1XRjhXazljd2RvaU5pWE1jNE1iMkxXWmFyNUc5a3dMeWhSZWdWc2lMMWVjY01MWE9NX1l6WEcyRF9mUXFXUXByQXpfYkVVZTJmSjVBQWlpYVpwUWRnc3A4NzRLSlI4UEZuYkVheWEyWjBicmw1MmxOTDQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-07T20:18:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMmJvQ3lUQ1NtSTBTLUExbHV5cEJOdXpoaTN4Wi1henhoQjV6WUI2c05uRnEtWXJpQ2w3MzlBY0NPdWlsMkdyXzFaWFBvTGVrckNoMtIBU0FVX3lxTE5ZTkd0WGFEUTlST19sbHV4aDJFZ3Zpc0RDamk0X21FQndhODBUMm9sc3VJT1pmM2RIU1R1OER2SzQwVW5JbE14SFRqbGRnVDZyVjNR?oc=5\" target=\"_blank\">Глава OpenAI – о развитии ИИ: привело человечество к сингулярности</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">БИЗНЕС Online — Новости Казани</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Больше четверти пользователей ИИ сталкивались с расхождением ответов нейросети и мнения врача - Medvestnik",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRFVjSnl4eExOald6N0hjaC1NaVZja1FOcGJqMWdkX2F5N0wzbTBkdHdfMXVFSWVGNTNvWm9SQ3NwbEUtZW91a19NVzdhVVVUWDEtZzlzOTMtbE80aDR3TnhoMnd5b0VHUnJrQzIwclFGLVlyLV8yREdKRGk5cjhoNndvQkJQbVRMQVhJdy1uVm1mT0pqclZmemxiOG5abVVSbnhUSXJxWDZIM0V1SnBILWdlWEJNZ3lEdFRPSnFkWmJ6NFFyRTNobWh5SmVranc?oc=5",
-      "source": "Google News",
-      "published": "2026-12-07T13:53:55",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQRFVjSnl4eExOald6N0hjaC1NaVZja1FOcGJqMWdkX2F5N0wzbTBkdHdfMXVFSWVGNTNvWm9SQ3NwbEUtZW91a19NVzdhVVVUWDEtZzlzOTMtbE80aDR3TnhoMnd5b0VHUnJrQzIwclFGLVlyLV8yREdKRGk5cjhoNndvQkJQbVRMQVhJdy1uVm1mT0pqclZmemxiOG5abVVSbnhUSXJxWDZIM0V1SnBILWdlWEJNZ3lEdFRPSnFkWmJ6NFFyRTNobWh5SmVranc?oc=5\" target=\"_blank\">Больше четверти пользователей ИИ сталкивались с расхождением ответов нейросети и мнения врача</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medvestnik</font>",
+      "published": "2026-12-08T05:43:02",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWhsTWlFMmx6WG9NaUNwbnJ4YlVueURrcVVsU1JXWEd6NXYzenNUMm5UMnJlVll2dC0xaVFFajdsQXd5OS1XRjhXazljd2RvaU5pWE1jNE1iMkxXWmFyNUc5a3dMeWhSZWdWc2lMMWVjY01MWE9NX1l6WEcyRF9mUXFXUXByQXpfYkVVZTJmSjVBQWlpYVpwUWRnc3A4NzRLSlI4UEZuYkVheWEyWjBicmw1MmxOTDQ?oc=5\" target=\"_blank\">Хакеры использовали ИИ для кражи данных сотен миллионов клиентов сервиса доставки</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
       "tags": [
         "google_news"
       ],
@@ -1064,28 +1179,29 @@
   ],
   "groups": {
     "by_source": {
-      "ТАСС": 1,
+      "ТАСС": 3,
       "Коммерсантъ": 2,
       "Ведомости": 2,
       "Digital_Russia": 3,
-      "Habr_AI": 28,
-      "CNews": 12,
-      "3DNews": 7,
+      "Habr_AI": 27,
+      "CNews": 13,
+      "3DNews": 8,
       "ИИ комплаенс и этика": 1,
-      "Google News": 15
+      "Google News": 20
     },
     "by_category": {
-      "general_news": 5,
-      "tech_news": 50,
+      "general_news": 7,
+      "tech_news": 51,
       "telegram_channels": 1,
-      "google_news": 15
+      "google_news": 20
     },
     "by_keyword": {
-      "ИИ": 61,
+      "ИИ": 68,
       "искусственный интеллект": 2,
       "Минцифры": 2,
       "AI": 9,
-      "ESG": 3
+      "регулирование": 3,
+      "ESG": 2
     }
   }
 }
