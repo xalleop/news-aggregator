@@ -1,104 +1,108 @@
 {
-  "timestamp": "2026-12-08_20-13",
-  "total_articles": 88,
+  "timestamp": "2026-12-09_02-34",
+  "total_articles": 94,
   "sources": {
-    "ТАСС": 1,
-    "Ведомости": 1,
+    "ТАСС": 2,
+    "Ведомости": 2,
     "Digital_Russia": 3,
-    "Habr_AI": 22,
+    "Habr_AI": 21,
     "CNews": 26,
-    "3DNews": 6,
+    "3DNews": 12,
     "VC_ru_Технологии": 1,
-    "Don't Worry About the Vase": 1,
+    "Montreal AI Ethics Institute": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 26
+    "Google News": 25
   },
   "top_keywords": [
     [
       "ИИ",
-      73
+      79
     ],
     [
       "AI",
       11
     ],
     [
-      "искусственный интеллект",
-      4
-    ],
-    [
       "ESG",
-      4
+      3
     ],
     [
       "Минцифры",
       2
     ],
     [
+      "искусственный интеллект",
+      2
+    ],
+    [
       "регулирование",
       2
+    ],
+    [
+      "ethics",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "«Чистый космос», жвачка и AI-бухгалтерия: на форуме «ТехПред-2026» выбрали ТОП-10 университетских стартапов - Независимая газета",
+      "title": "Общаются на непонятном языке: в Microsoft призвали срочно ограничить ИИ - ФедералПресс",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1POTJLU3g2WlFNaU1ycnN4di1QcUdJVTR4U0RVempudG5XeVJUYjNTbW1BaVdra2hRamFLRGxQSVY2VERKMVZvamp3?oc=5",
-      "published": "2026-12-08T17:04:08"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GSnhISlB0Wk81V2Fvc1l2OS16RTVOUVlKTDVTT1c1VVQ3X1Rway1nNmN4ZkZGVzNFZVN2OGN5ZzJRekZRTG5aa2I3bDRtSlpRSXpGMDBSc0hadDJHVVJzeUw5VTlBQmtq?oc=5",
+      "published": "2026-12-08T22:45:00"
     },
     {
-      "title": "Alibaba представила ИИ-видеогенератор HappyWan — он создаёт ролики длиной до 45 секунд",
+      "title": "ESG-отчетность в Украине сократится до 330 предприятий. Кого коснутся новые требования – Александр Кава - Forbes.ua",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYk1uSDk1RkxQWXdDS1FrdXAwb0dMRmtQOFlxUzk0V2kwZk9feG5DUHBSNTFzYnNuTUVhTnB0dWZpcEdKNWdTeFlsQ3FEdEhudFRfaHRRQkhsWWI5bjllZ1ZLVGIyd3hsSzlRd0tyU1QzNEx1YzlvREY3cm5QT1FWcmN3LXpyU21JSWFBRFo1cURMZ1VVQjk5czFfRVFocVVYbHJrQklHUDNZUmxCV0YtdWh5N2xOWFl2SEhJREFLeHpGRkItWXFmZVhDNm02WWkyeU1XVWNKcWttSGUtb05yOW5oVTliamtVdGZXSzR1a2dIS0d5em4wckZsVQ?oc=5",
+      "published": "2026-12-08T22:40:03"
+    },
+    {
+      "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-08T22:38:01"
+    },
+    {
+      "title": "«Ростелеком» упрощает внедрение ИИ для компаний с высокими требованиями к защите данных - TelecomDaily",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjV2TXA1b1pkLVdGeXd6WVM5YW16cnVodTJTa2FNbGpsLXNwbTVzeVltejloWERoSDduZmR3T09pUmNELS02a09XTG5JMVJCQzdSUzBYUEd3N2llc1dEODFnT2FTdUV1ZU5IRkxOWFU2N3pfNS1NZWljRnZqd0k3LTd1ZjVQeXFoV1doeWhUNmVTM19oXzYtTUFzTWNvT21rV2gxWFNpRTdnMDNrRG5IU0o4dUlnUzJzUzFTdFVBbzJIQTZoTnhXLUdaQzFBdw?oc=5",
+      "published": "2026-12-08T22:20:23"
+    },
+    {
+      "title": "The AI Ethics Brief #205: Where We Actually Stand on AI",
+      "source": "Montreal AI Ethics Institute",
+      "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-205-where-we",
+      "published": "2026-12-08T21:45:35"
+    },
+    {
+      "title": "Зарядка электромобиля на ходу — Франция и США уже тестируют технологию, Япония на подходе",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152349",
-      "published": "2026-12-08T16:54:00"
+      "url": "https://3dnews.ru/1152367",
+      "published": "2026-12-08T21:31:00"
     },
     {
-      "title": "Microsoft призвала запретить ИИ, угрожающий защите интернета, — и взять передовые модели под государственный контроль",
+      "title": "Google научила ИИ редактировать картинки почти как Photoshop — представлена Nano Banana 3",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152348",
-      "published": "2026-12-08T16:53:00"
+      "url": "https://3dnews.ru/1152366",
+      "published": "2026-12-08T21:13:00"
     },
     {
-      "title": "Борис Титов считает регулирование искусственного интеллекта ключевым элементом мировой повестки - Журнал Компания",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOThxQ2dEM1NFWTVEa20xLUE3WEY1SlYteldlX1pJLTlPQ1dkWDVZVFEzMlhhWHpESHRDd09UdklTamYwemNrdUUwYjJnN01FUVJRbHJUZDVIcUJyN2RLcHJtU0dGRWktMWIzRy1icTNZRXV3MzUydXhEX3g4alY3YWwzWVRpa1h3blpTaEZtVU1PM0laVm5RdlYyU2Z0Xy03VmtWS25MZmFEdlAxT2xHM19jQlFoSEJzcnc?oc=5",
-      "published": "2026-12-08T16:11:42"
+      "title": "Новая статья: Диффузионный ИИ продолжает и выигрывает (кое-где)",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1151949",
+      "published": "2026-12-08T21:00:00"
     },
     {
-      "title": "Создана экспериментальная платформа для испытаний доверенной электроники и модулей ИИ. - CNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UMjl0V1I5Z0tJSXBRQ1VBazJiS0xRUE5vVUNnVEZlcmRpdUlVNHBpSUxfLUJZdF9wbFJHUTR1b1NLMnZyYUVyZXhaczYzR090NC15MlFxdV9MdnlUYUhFZ3NVN3F6RTR0VmRDM1hncVFHTDJSMEE?oc=5",
-      "published": "2026-12-08T15:49:04"
-    },
-    {
-      "title": "Создана экспериментальная платформа для испытаний доверенной электроники и модулей ИИ.",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
-      "published": "2026-12-08T15:36:00"
-    },
-    {
-      "title": "Минэкономразвития и Сбер обсуждают новый ЭПР для взаимодействия ИИ-агентов",
+      "title": "Глава Microsoft: ИИ-модели начали общаться на непонятном человеку языке",
       "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28396537",
-      "published": "2026-12-08T15:34:14"
+      "url": "https://tass.ru/ekonomika/28397007",
+      "published": "2026-12-08T20:18:24"
     },
     {
-      "title": "Минэк обозначил планы по проработке ответственности для ИИ-агентов - Ведомости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0FoeXRUSXhsZmFGcUE5VnRkX0VSdmVHaFNJYjl4QUw5RVdVQ2wwRTVCQkd6UFJiUTBPeFNCVmRuS0ZVNFo1NU9oeENHbG1OTXVNZUpLU0NtaDVlMXhtRXBKdHJxYXFMTThmb3huN1NYQmJaYkt2VjFuUUtPZWtNTG55MWVmcE40aGxqeWt3?oc=5",
-      "published": "2026-12-08T15:31:00"
-    },
-    {
-      "title": "Рост откликов кандидатов более чем в 3 раза: ИИ помогает рекрутерам «Единого ЦУПИС» справляться с растущей нагрузкой",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-08_rost_otklikov_kandidatov",
-      "published": "2026-12-08T15:24:00"
-    },
-    {
-      "title": "«РТ-Инжиниринг» стал победителем Национальной премии «Лидеры ИИ» в номинации «Агентный ИИ» - Ростех",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmF0OE9NUlZORW0tNFdPVHA1UjFBV0ZSang2Rk1OTkdzM2hvOGJhQldsV3F6UkpTRk1fMlBaWFFCQmlMNHJxd09Ga25XSGlQU2hydGwxWkFObFNBYV9hSzl3ZWpOb2VKbnY4NHF4QzdsMnhWeVRabUVaTVFxbTNnZXJMT3pRWmNtUzJ6RmVZRm5KRDhBalJCWFhKckR3REhMS0Q3a1doeGxDYVlpZ0xGNFRpZFlweU0?oc=5",
-      "published": "2026-12-08T15:15:36"
+      "title": "В работе Character AI произошел сбой",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28397005",
+      "published": "2026-12-08T20:15:52"
     }
   ]
 }
