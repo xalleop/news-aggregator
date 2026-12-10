@@ -1,7 +1,31 @@
 {
-  "timestamp": "2026-12-09_22-30",
-  "total_articles": 87,
+  "timestamp": "2026-12-10_06-03",
+  "total_articles": 107,
   "articles": [
+    {
+      "title": "В МАИ разрабатывают систему управления электропитанием ИИ-серверов",
+      "url": "https://tass.ru/nauka/28401773",
+      "source": "ТАСС",
+      "published": "2026-12-10T02:42:10",
+      "description": "Проект реализуется в рамках программы импортозамещения компонентов силовой электроники в составе критической цифровой инфраструктуры России",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "\"Ведомости\": 70 участков федеральных автодорог покроют LTE за счет нефтекомпаний",
+      "url": "https://tass.ru/ekonomika/28401643",
+      "source": "ТАСС",
+      "published": "2026-12-10T00:49:07",
+      "description": "Представители нефтегазовой отрасли готовы предоставить операторам доступ к своей энергетической инфраструктуре при условии внесения соответствующих изменений в нормативные акты, уточнили в Минцифры",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "Минцифры"
+      ]
+    },
     {
       "title": "«Яндекс» B2B Tech выделил ИИ-бизнес в отдельное направление",
       "url": "https://www.vedomosti.ru/technology/news/2026/12/09/1419208-otdelnoe-napravlenie",
@@ -123,6 +147,37 @@
       "category": "tech_news",
       "matched_keywords": [
         "Минцифры"
+      ]
+    },
+    {
+      "title": "[Перевод] Мой Один год с ИИ",
+      "url": "https://habr.com/ru/articles/1109998/?utm_campaign=1109998&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-09T23:22:43",
+      "description": "<img src=\"https://habrastorage.org/extt/db/f9/52/dbf9520726d8b76210de72c2dc443520.png\" /><p>Год назад статью&nbsp;<a href=\"https://habr.com/ru/articles/1003640/\" rel=\"noopener nofollow\">The Era of AI</a>&nbsp;я закончил списком того, что AI-агент может делать для разработчика: писать тесты, читать логи, объяснять легаси-код, генерировать конфиги. Двенадцать месяцев спустя этот список уже неинтересен. Агенты делают всё это каждый день, и никого это больше не впечатляет. Интересно другое — всё, что происходило&nbsp;<em>вокруг</em>&nbsp;кода.</p><p>С тех пор я писал о том,&nbsp;<a href=\"https://habr.com/ru/articles/1003640/\" rel=\"noopener nofollow\">почему архитектура важна не меньше, а больше</a>, и о том,&nbsp;<a href=\"https://habr.com/ru/articles/1063946/\" rel=\"noopener nofollow\">как организовать знания для агентов</a>. Это были рассуждения. Эта статья — полевой отчёт: что на самом деле изменилось в моей работе и в моей команде за год, в течение которого AI перестал быть инструментом, за которым я время от времени тянусь, и стал моим способом разработки по умолчанию. Четырнадцать наблюдений, сгруппированных в семь тем: одни ожидаемые, другие нет, а от некоторых мне до сих пор не по себе.</p> <a href=\"https://habr.com/ru/articles/1109998/?utm_campaign=1109998&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Рекомендации, как работать с ИИ агентом",
+      "url": "https://habr.com/ru/articles/1118160/?utm_campaign=1118160&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-09T21:31:56",
+      "description": "<p>Сначала мы просто используем llm как чат-ассистента, полностью контролируя входящую информацию и выполняя действия вручную. Но в какой то момент работать мясным прокси надоедает и все приходят к агентским приложениям.</p> <a href=\"https://habr.com/ru/articles/1118160/?utm_campaign=1118160&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Какие дать советы по использовании ИИ</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
       ]
     },
     {
@@ -411,21 +466,6 @@
       "category": "tech_news",
       "matched_keywords": [
         "ИИ"
-      ]
-    },
-    {
-      "title": "Искусственный интеллект и дефицит естественного. Что происходит с UI/UX-дизайном?",
-      "url": "https://habr.com/ru/articles/1117792/?utm_campaign=1117792&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-09T07:51:10",
-      "description": "<img src=\"https://habrastorage.org/extt/b8/61/d8/b861d87ab37cc42cc93d465118168e1d.png\" /><p>В 2026 году стать дизайнером можно за вечер, продуктовым менеджером за выходные, а к понедельнику уже запустить собственный стартап.</p><p>Правда, если попросить новоиспечённого специалиста объяснить, почему его продукт устроен именно так, разговор может оказаться не таким интересным, как его презентация.</p><p>Последние несколько лет мы активно обсуждаем, заменит ли искусственный интеллект дизайнеров. Меня больше интересует, что происходит с дизайнерами, которых он пока не заменил.</p><p><strong>Красивый интерфейс теперь может сделать любой</strong></p> <a href=\"https://habr.com/ru/articles/1117792/?utm_campaign=1117792&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "искусственный интеллект"
       ]
     },
     {
@@ -836,56 +876,11 @@
       ]
     },
     {
-      "title": "Натренированный играть как обычный человек ИИ уничтожил команду «элитных» ботов в Counter-Strike 2 за 17 секунд",
-      "url": "https://3dnews.ru/1152403",
+      "title": "Три луны у суперюпитера — «Джеймс Уэбб» засёк первых кандидатов в молодые экзоспутники",
+      "url": "https://3dnews.ru/1152429",
       "source": "3DNews",
-      "published": "2026-12-09T14:47:00",
-      "description": "Американская исследовательская ИИ-лаборатория Frisson Labs натренировала свою нейросетевую модель Syte-80M, чтобы играть в условно-бесплатный соревновательный шутер Counter-Strike 2 от Valve как обычный человек.   Источник изображения: HLTV",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Зарядка электромобиля на ходу — Франция и США уже тестируют технологию, Япония на подходе",
-      "url": "https://3dnews.ru/1152367",
-      "source": "3DNews",
-      "published": "2026-12-08T21:31:00",
-      "description": "Комфорт при эксплуатации электромобилей неразрывно связан с частотой зарядки их тяговых аккумуляторов и всё ещё оставляет желать лучшего. В случае коммерческого электротранспорта &mdash; от грузовиков до автобусов &mdash; проблема ещё острее, поскольку напрямую влияет на выручку и прибыль операторов. Это заставило искать способы заряжать электромобили на ходу: от пантографов, как у трамваев, до встроенных в дорожное полотно катушек индуктивности. Источник изображения: ИИ-генерация ChatGPT/3DNews",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Google подсчитала, сколько квантовых компьютеров нужно для взлома биткоина — крипторынок успокоился и пошёл вверх",
-      "url": "https://3dnews.ru/1152415",
-      "source": "3DNews",
-      "published": "2026-12-09T19:03:00",
-      "description": "Криптовалютный рынок пошёл вверх после публикации исследования Google Quantum AI, посвящённого потенциальной угрозе квантовых компьютеров для биткоина (BTC). Курс первой криптовалюты прибавил 6,5 % и впервые с 4 декабря поднялся выше $50 000.  Источник изображения: AI",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "ИИ-бум разгоняет рынок оборудования для выпуска чипов — SEMI повысила прогноз более чем на 20 %",
-      "url": "https://3dnews.ru/1152414",
-      "source": "3DNews",
-      "published": "2026-12-09T18:49:00",
-      "description": "Мировые продажи оборудования для производства полупроводников могут достичь рекордных $279 млрд в 2028 году. Отраслевая ассоциация SEMI повысила предыдущий прогноз почти на $50 млрд на фоне растущего спроса на ИИ-ускорители и память HBM. Существенное увеличение инвестиций ожидается как в производство передовых микросхем, так и в оборудование для их тестирования и упаковки. Источник изображения: ASML",
+      "published": "2026-12-09T21:48:00",
+      "description": "Сегодня учёные могут похвастаться открытием более 6000 экзопланет, но лишь единичным обнаружением кандидатов в экзолуны. Спутники слишком маленькие и тусклые, чтобы увидеть их на космических расстояниях. Но выход есть. Учёные рискнули поискать экзолуны у молодых и горячих планет методом транзита, как ищут экзопланеты, проходящие по дискам своих звёзд и это дало результат. Источник изображения: ИИ-генерация ChatGPT/3DNews",
       "tags": [
         "tech",
         "hardware"
@@ -911,26 +906,26 @@
       ]
     },
     {
-      "title": "Samsung тоже хочет кусок датацентрового пирога — компания купит разработчика систем охлаждения Modexus за $14,5 млрд",
-      "url": "https://3dnews.ru/1152397",
+      "title": "Натренированный играть как обычный человек ИИ уничтожил команду «элитных» ботов в Counter-Strike 2 за 17 секунд",
+      "url": "https://3dnews.ru/1152403",
       "source": "3DNews",
-      "published": "2026-12-09T13:03:00",
-      "description": "Samsung Electronics договорилась о поглощении Modexus Solutions за $14,5 млрд. Это второе по величине крупное приобретение корейского производителя в сегменте систем охлаждения для центров обработки данных, ориентированных на искусственный интеллект. Это также крупнейшее в истории поглощение зарубежной компании, совершённое корейской фирмой. Источник изображения: modexussolutions.com",
+      "published": "2026-12-09T14:47:00",
+      "description": "Американская исследовательская ИИ-лаборатория Frisson Labs натренировала свою нейросетевую модель Syte-80M, чтобы играть в условно-бесплатный соревновательный шутер Counter-Strike 2 от Valve как обычный человек.   Источник изображения: HLTV",
       "tags": [
         "tech",
         "hardware"
       ],
       "category": "tech_news",
       "matched_keywords": [
-        "искусственный интеллект"
+        "ИИ"
       ]
     },
     {
-      "title": "Новая статья: Диффузионный ИИ продолжает и выигрывает (кое-где)",
-      "url": "https://3dnews.ru/1151949",
+      "title": "OpenAI научит ИИ искать дыры в прошивках маршрутизаторов и другой электроники — даже без доступа к исходному коду",
+      "url": "https://3dnews.ru/1152425",
       "source": "3DNews",
-      "published": "2026-12-08T21:00:00",
-      "description": "<img align=\"left\" border=\"0\" height=\"85\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/icons/2026/11/30/1151949.jpg\" width=\"120\" />Авторегрессионные модели чудо как хороши практически для любых задач — за исключением разве что тех, при решении которых всё-таки разумнее опираться на диффузию",
+      "published": "2026-12-09T20:04:00",
+      "description": "OpenAI готовит сервис бинарного сканирования, предназначенный для поиска уязвимостей в прошивках электронных устройств. Разработка основана на возможностях модели GPT-6.2 Cyber и позволит выявлять проблемы безопасности даже без доступа к исходному коду ПО. Среди партнёров инициативы уже значатся Dell, Cisco и Nvidia. Источник изображения: OpenAI (изменено)",
       "tags": [
         "tech",
         "hardware"
@@ -1047,11 +1042,11 @@
       ]
     },
     {
-      "title": "Google научила ИИ редактировать картинки почти как Photoshop — представлена Nano Banana 3",
-      "url": "https://3dnews.ru/1152366",
+      "title": "Суперцикл памяти дал трещину — аналитики заговорили о скором развороте рынка",
+      "url": "https://3dnews.ru/1152428",
       "source": "3DNews",
-      "published": "2026-12-08T21:13:00",
-      "description": "Компания Google представила Nano Banana 3 &mdash; свою новую и самую точную ИИ-модель для генерации и редактирования изображений. Она позволяет разбивать картинки на слои, изолировать отдельные объекты, сохранять прозрачный фон и многое другое. Источник изображений: Google",
+      "published": "2026-12-09T21:08:00",
+      "description": "Питаемый ИИ &laquo;суперцикл&raquo; на рынке памяти, который, как ожидалось, продлится до следующего десятилетия, начинает расшатываться. В прошлом месяце контрактная цена чипов памяти для смартфонов впервые почти за два года снизилась. Это, наряду с выходом на плато цен на серверные компоненты, подрывает надежды на то, что ИИ поможет рынку памяти вырваться из десятилетиями повторяющегося цикла взлётов и падений. Источник изображения: Samsung",
       "tags": [
         "tech",
         "hardware"
@@ -1062,11 +1057,11 @@
       ]
     },
     {
-      "title": "Anthropic запретила Claude искать новые способы взлома шифрования",
-      "url": "https://3dnews.ru/1152362",
+      "title": "AMD перетряхнула руководство ради следующего этапа роста — у компании новый президент",
+      "url": "https://3dnews.ru/1152421",
       "source": "3DNews",
-      "published": "2026-12-08T19:36:00",
-      "description": "Компания Anthropic запретила использовать ИИ-модели Claude для разработки новых методов взлома широко применяемых алгоритмов шифрования. Ограничения распространяются на всех пользователей, включая специалистов по кибербезопасности, получивших специальный доступ к моделям. Разработчики объясняют решение возросшими математическими способностями ИИ и рисками для защиты цифровой инфраструктуры. Источник изображения: Anthropic",
+      "published": "2026-12-09T19:54:00",
+      "description": "AMD объявила о масштабной реорганизации высшего руководства, призванной помочь справиться с растущим спросом на вычислительные мощности и ускорить развитие бизнеса в сфере искусственного интеллекта. Компания усилит автономность ключевых направлений, объединяет разработку программного обеспечения и перераспределяет ответственность за серверные решения и ИИ-ускорители.  Источник изображений: AMD",
       "tags": [
         "tech",
         "hardware"
@@ -1077,11 +1072,26 @@
       ]
     },
     {
-      "title": "M**a представила Muse Ember 1.1 для создания армий ИИ-субагентов — так низко цена на токены ещё не падала",
-      "url": "https://3dnews.ru/1152360",
+      "title": "Google подсчитала, сколько квантовых компьютеров нужно для взлома биткоина — крипторынок успокоился и пошёл вверх",
+      "url": "https://3dnews.ru/1152415",
       "source": "3DNews",
-      "published": "2026-12-08T19:34:00",
-      "description": "M**a представила Muse Ember 1.1 &mdash; обновлённую версию компактной языковой модели, ориентированной на выполнение большого количества повторяющихся операций ИИ-агентами. Это произошло спустя месяц после первого публичного представления Muse Ember. В новой версии стоимость токенов снизилась на 30 % с бесплатным увеличением контекста. Так дёшево токены ещё никогда не стоили. Источник изображения: ИИ-генерация ChatGPT/3DNews",
+      "published": "2026-12-09T19:03:00",
+      "description": "Криптовалютный рынок пошёл вверх после публикации исследования Google Quantum AI, посвящённого потенциальной угрозе квантовых компьютеров для биткоина (BTC). Курс первой криптовалюты прибавил 6,5 % и впервые с 4 декабря поднялся выше $50 000.  Источник изображения: AI",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "ИИ-бум разгоняет рынок оборудования для выпуска чипов — SEMI повысила прогноз более чем на 20 %",
+      "url": "https://3dnews.ru/1152414",
+      "source": "3DNews",
+      "published": "2026-12-09T18:49:00",
+      "description": "Мировые продажи оборудования для производства полупроводников могут достичь рекордных $279 млрд в 2028 году. Отраслевая ассоциация SEMI повысила предыдущий прогноз почти на $50 млрд на фоне растущего спроса на ИИ-ускорители и память HBM. Существенное увеличение инвестиций ожидается как в производство передовых микросхем, так и в оборудование для их тестирования и упаковки. Источник изображения: ASML",
       "tags": [
         "tech",
         "hardware"
@@ -1092,19 +1102,18 @@
       ]
     },
     {
-      "title": "The AI Ethics Brief #205: Where We Actually Stand on AI",
-      "url": "https://brief.montrealethics.ai/p/the-ai-ethics-brief-205-where-we",
-      "source": "Montreal AI Ethics Institute",
-      "published": "2026-12-08T21:45:35",
-      "description": "The second half of SAIER Volume 8, India's deepfake rules, and a reader poll on The Brief's priorities for 2027.",
+      "title": "Anker представила в России наушники, робот-пылесос, умное зарядное устройство и другие гаджеты",
+      "url": "https://3dnews.ru/1152416",
+      "source": "3DNews",
+      "published": "2026-12-09T15:30:00",
+      "description": "Компания Anker Innovations представила единую локальную экосистему: &laquo;Твоя жизнь. Твой Anker&raquo;. Концепция объединяет ключевые продуктовые направления бренда вокруг реальных жизненных сценариев человека &mdash; от продуктивной работы и автоматизации быта до материнства, семейного досуга и полноценного ночного восстановления, обеспечивая технологическую поддержку на каждом этапе жизни. На мероприятии были представлены наушники для сна нового поколения Anker soundcore Sleep Earbuds 4, обновлённая аудиолинейка на базе ИИ-процессора Anker Thus, робот-пылесос с лабораторной UV-C дезинфекцией Anker eufy Omni S2 Pro, первое в мире умное зарядное устройство для ноутбуков Anker Laptop Charger Pro, продлевающее срок службы аккумулятора, и носимый молокоотсос eufy Wearable Breast Pump S2 Pro.",
       "tags": [
         "tech",
-        "ai"
+        "hardware"
       ],
-      "category": "ai_and_regulation",
+      "category": "tech_news",
       "matched_keywords": [
-        "AI",
-        "ethics"
+        "ИИ"
       ]
     },
     {
@@ -1117,23 +1126,6 @@
         "governance",
         "ai",
         "society"
-      ],
-      "category": "ai_and_regulation",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Analyzing SB 27: Keeping Human Control of AI Act",
-      "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
-      "source": "AI Futures Project",
-      "published": "2026-12-09T02:37:53",
-      "description": "We&#8217;re excited about its potential to slow down AI development",
-      "tags": [
-        "ai",
-        "forecast",
-        "rationality",
-        "education"
       ],
       "category": "ai_and_regulation",
       "matched_keywords": [
@@ -1181,7 +1173,7 @@
       "title": "Парламентские слушания на тему \"Правовое регулирование развития сельского хозяйства: итоги и задачи\" - Государственная Дума",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aRUFLR3A1cjRVX0RWWEZRUWlKN1RGM0d6aTVSVFg5M0pZR1QxUEZQVlV4M2FuWUc1dlBMdFAxcmJ5RmRxR0YyVmpaRUpuX2FscDNWRGJIVEZUQ3Y1QlJZ?oc=5",
       "source": "Google News",
-      "published": "2026-12-09T18:14:29",
+      "published": "2026-12-09T18:34:58",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aRUFLR3A1cjRVX0RWWEZRUWlKN1RGM0d6aTVSVFg5M0pZR1QxUEZQVlV4M2FuWUc1dlBMdFAxcmJ5RmRxR0YyVmpaRUpuX2FscDNWRGJIVEZUQ3Y1QlJZ?oc=5\" target=\"_blank\">Парламентские слушания на тему \"Правовое регулирование развития сельского хозяйства: итоги и задачи\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Государственная Дума</font>",
       "tags": [
         "google_news"
@@ -1190,6 +1182,22 @@
       "search_topic": "регулирование",
       "matched_keywords": [
         "регулирование"
+      ]
+    },
+    {
+      "title": "Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CelN5cWkxX21VRlhjUlM3amVGUzdXdHNQRDFSYzlDcGkzMm1XZHU2X2hlOFM5TU9ocUh4djU5T2Y1Z05VbE1OY2gyenMydDZyeHNEWVlzMA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T19:53:55",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CelN5cWkxX21VRlhjUlM3amVGUzdXdHNQRDFSYzlDcGkzMm1XZHU2X2hlOFM5TU9ocUh4djU5T2Y1Z05VbE1OY2gyenMydDZyeHNEWVlzMA?oc=5\" target=\"_blank\">Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование",
+        "ИИ"
       ]
     },
     {
@@ -1213,6 +1221,21 @@
       "source": "Google News",
       "published": "2026-12-09T12:32:49",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE53MmxGTTJhcnVOSE10dG1sUUs0Y1JYY3ZqcmpCRmxyVEk4QVZjdVYwUGRlbW1nMDhMUnVwekFDcUd0RW1pR3IySFVBUFlNcGUyOFhPSHZKV0huV1FzNGR2UUFwOXY?oc=5\" target=\"_blank\">Вице-премьер Хуснуллин: регулирование работы риелторов повысит цены на жилье</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Т—Ж</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование"
+      ]
+    },
+    {
+      "title": "Хуснуллин считает, что регулирование работы риелторов может сделать жильё дороже - The World Inform",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXVCVEVnc2xDVjNZQVFBekxUWFNNSlJFbjNIdHpUWk1uVGdUTlNFODNFTU4tX09OWHNKX1J2WHlrVEhqc2pzU0Fyd3BzSHQ0YWtwWUUzbTQtYU5oTktvV2JpZE1ZV25WSmc2YlZtODJlYjhKSC1VMEl2aVZBdVBOS3V6NWVqZWVOaGJNcGxXQnhnU3Q4Nmx2dW9jSk9LVndISkVnSWhjaWhoSk5MUlcyYVg4SWJmQjcyRmFDaGxPR0M?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T23:05:20",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXVCVEVnc2xDVjNZQVFBekxUWFNNSlJFbjNIdHpUWk1uVGdUTlNFODNFTU4tX09OWHNKX1J2WHlrVEhqc2pzU0Fyd3BzSHQ0YWtwWUUzbTQtYU5oTktvV2JpZE1ZV25WSmc2YlZtODJlYjhKSC1VMEl2aVZBdVBOS3V6NWVqZWVOaGJNcGxXQnhnU3Q4Nmx2dW9jSk9LVndISkVnSWhjaWhoSk5MUlcyYVg4SWJmQjcyRmFDaGxPR0M?oc=5\" target=\"_blank\">Хуснуллин считает, что регулирование работы риелторов может сделать жильё дороже</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The World Inform</font>",
       "tags": [
         "google_news"
       ],
@@ -1270,81 +1293,348 @@
       ]
     },
     {
-      "title": "Microsoft призвала правительство США ввести государственное регулирование ИИ в 2027 году - Rozetked.me",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONXZMOWtpT05CLXFfMnhDS0pIUTE0SW9LeG94eEowLTNmUWNMUUZ1NDVTY3Y3RTNMYlVtc2ozYjdmNEQzZkJBWHh3eFNTRHhBaUo2VjNzNWZvYnNBMVZ0UWUyUTkybGtIQTVFaGhvOXpaZEp2a1cxUFBtZF95Y0pkRkl6eFNsSWVrMzZRUEx0QWk5ckNnX3h6RGdZLWhSZVZNSWpjb09aT19namozM2hiN2UwOU1pZWUzdnVZWg?oc=5",
+      "title": "Все еще любите ESG повестку? - Smart-Lab",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBESkpxSUpYOVd1VnR2aGNieXVmMmxyM3dxeVhWMkFyWGdBQjNJOVB4ZjVScndndUd4cHRadTZrZFI3WHpPX3lTTzdrVXQtZw?oc=5",
       "source": "Google News",
-      "published": "2026-12-09T04:30:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxONXZMOWtpT05CLXFfMnhDS0pIUTE0SW9LeG94eEowLTNmUWNMUUZ1NDVTY3Y3RTNMYlVtc2ozYjdmNEQzZkJBWHh3eFNTRHhBaUo2VjNzNWZvYnNBMVZ0UWUyUTkybGtIQTVFaGhvOXpaZEp2a1cxUFBtZF95Y0pkRkl6eFNsSWVrMzZRUEx0QWk5ckNnX3h6RGdZLWhSZVZNSWpjb09aT19namozM2hiN2UwOU1pZWUzdnVZWg?oc=5\" target=\"_blank\">Microsoft призвала правительство США ввести государственное регулирование ИИ в 2027 году</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rozetked.me</font>",
+      "published": "2026-12-09T08:23:05",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBESkpxSUpYOVd1VnR2aGNieXVmMmxyM3dxeVhWMkFyWGdBQjNJOVB4ZjVScndndUd4cHRadTZrZFI3WHpPX3lTTzdrVXQtZw?oc=5\" target=\"_blank\">Все еще любите ESG повестку?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smart-Lab</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "регулирование",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Глава Росприроднадзора назвала модель ESG «нежизнеспособной» с самого начала - Главный Региональный",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0c0aVBrUjI4VVJBMmN5OVI0RHhTS0VPXzZkVW5MX2NUR3pkNlBkTWtCQmtJX2NSZG05RHcwV3hucERfSlhrcjZOQ3BiNklkSEhLTmhtRzFObFppZW9KNEo4NmJXN2d0OTJidzdBc2dxMHoyNTVxQVRvNjI4anc3MnZyc3MwNVR3ZFhUejdlNWl4V0tLTG5WNERPX2RObHhuOXc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T06:30:53",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0c0aVBrUjI4VVJBMmN5OVI0RHhTS0VPXzZkVW5MX2NUR3pkNlBkTWtCQmtJX2NSZG05RHcwV3hucERfSlhrcjZOQ3BiNklkSEhLTmhtRzFObFppZW9KNEo4NmJXN2d0OTJidzdBc2dxMHoyNTVxQVRvNjI4anc3MnZyc3MwNVR3ZFhUejdlNWl4V0tLTG5WNERPX2RObHhuOXc?oc=5\" target=\"_blank\">Глава Росприроднадзора назвала модель ESG «нежизнеспособной» с самого начала</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Главный Региональный</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Оказание поддержки предприятиям в разработке дорожных карт перехода к экологически чистым, ESG-факторам. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFVWaGNBZzNmRldieDN2TU1YN0E2UDZ2aEYtVVk1N1dyRktEUHB4UHV3TVFYTjZJeGxHR0EzdTkzbThOSHJUaElyUkJTRHROZWlaN2pIMzNWaW5yWGh5cUFkRk9qWnczc1Joc0JQSEc2S1FpWGdvZ0JhS1c4YUVTSGpPaVZzWHFrRDhJ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T16:05:19",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFVWaGNBZzNmRldieDN2TU1YN0E2UDZ2aEYtVVk1N1dyRktEUHB4UHV3TVFYTjZJeGxHR0EzdTkzbThOSHJUaElyUkJTRHROZWlaN2pIMzNWaW5yWGh5cUFkRk9qWnczc1Joc0JQSEc2S1FpWGdvZ0JhS1c4YUVTSGpPaVZzWHFrRDhJ?oc=5\" target=\"_blank\">Оказание поддержки предприятиям в разработке дорожных карт перехода к экологически чистым, ESG-факторам.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "«Лишь 10% потребителей готовы платить больше». Саймон Боас Гоффмайер из Carlsberg Group – об экономике устойчивого развития, окупаемости ESG-инвестиций и украинском опыте - Forbes.ua",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOcl9DTk80Q1BjZ0pneUNrMDNFSmhtbXM0cUp5NnU0SVp6T1JBWDZSaVUyQngyTHhQb1FWLXkwY1VLakh4NmYtazd0QjJMSU1EQ21MQkxza3gxa1NTbVlES1p5RktlcllrSm90ZXZjYWIxTk04ZGcycFRwdEk5N25iVExLb054b3F4Mld3YnRfWFc1aUl2RkFBekxHa1c4eEh5a0dyeWhFQWRDZEl3UjJZdHBrdENpY0RiQUpzWFBTVlNGNDZzM2VMTVpHcEpKWXJoZHVtTkNlUDVRVlBUWUwwY0lfTGJ0a2UzSER0SHVZMU9rN2VxNDhGVnBPUTI3MlZubzBxem4tbXowelJ6T2U0TTB6eDloLU43bDlqVlliMmVXTUdHTHFn?oc=5",
+      "source": "Google News",
+      "published": "2026-12-10T02:55:04",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxOcl9DTk80Q1BjZ0pneUNrMDNFSmhtbXM0cUp5NnU0SVp6T1JBWDZSaVUyQngyTHhQb1FWLXkwY1VLakh4NmYtazd0QjJMSU1EQ21MQkxza3gxa1NTbVlES1p5RktlcllrSm90ZXZjYWIxTk04ZGcycFRwdEk5N25iVExLb054b3F4Mld3YnRfWFc1aUl2RkFBekxHa1c4eEh5a0dyeWhFQWRDZEl3UjJZdHBrdENpY0RiQUpzWFBTVlNGNDZzM2VMTVpHcEpKWXJoZHVtTkNlUDVRVlBUWUwwY0lfTGJ0a2UzSER0SHVZMU9rN2VxNDhGVnBPUTI3MlZubzBxem4tbXowelJ6T2U0TTB6eDloLU43bDlqVlliMmVXTUdHTHFn?oc=5\" target=\"_blank\">«Лишь 10% потребителей готовы платить больше». Саймон Боас Гоффмайер из Carlsberg Group – об экономике устойчивого развития, окупаемости ESG-инвестиций и украинском опыте</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes.ua</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Prodia начинает подсчитывать вклад ESG-инвестиций в прибыль - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNdWFDTHpnNXBzdmpQdmxMVWJMekpVaWtMLUZneUFYYk11MktSRlk0UktxeWQza0ZiYkhrMUdsUUotdDZUeU42TnlkV3FsaTdTanpxLWtkQ2lHSFZjTTlSN2M1SHM0MUk3eWc1Q3Vpd3l0Vk1NcU1ZcFFXemozUEFidDgxNTBHMnZGZjZSS1VJS2NCc1Y2eU14aHRkamdtMGJfQTJmZ0UtUEZLNnhsYmJ1ck5XZ1luUkJNYUIyTU9uSnVpQlROREFVRi1vbEZLY2lzZ3phQXlVWG55c3JISjdKODBpSl9kYWNDTU9Ca0xrZGprNjNlemZ2bEd5ZmI1WWxNUWhpdmZZMndSczdITGNKcjBjN1hYQUoyejB0cTFyZGFiLVA3WUdGM3BiWXlLWDVYS2JBSjRlX0JKX2hreXJMb3lxblhucC03akFGbkdLdUY5Z1BKYmFPX3h6NnpRXzdpWXFkb2hUMHc2d2tpUkFSVmpiOHplcUM5RU9mVXFSc3pOUUtMc2FOVUFoRFJBa0RjNHhZTXlOLW5qSHpXYk1hNFdEUjExNWIzOHhwQmVMVWU0YUlJSllUbzBheThZYTJSb3BFcA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T14:20:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixANBVV95cUxNdWFDTHpnNXBzdmpQdmxMVWJMekpVaWtMLUZneUFYYk11MktSRlk0UktxeWQza0ZiYkhrMUdsUUotdDZUeU42TnlkV3FsaTdTanpxLWtkQ2lHSFZjTTlSN2M1SHM0MUk3eWc1Q3Vpd3l0Vk1NcU1ZcFFXemozUEFidDgxNTBHMnZGZjZSS1VJS2NCc1Y2eU14aHRkamdtMGJfQTJmZ0UtUEZLNnhsYmJ1ck5XZ1luUkJNYUIyTU9uSnVpQlROREFVRi1vbEZLY2lzZ3phQXlVWG55c3JISjdKODBpSl9kYWNDTU9Ca0xrZGprNjNlemZ2bEd5ZmI1WWxNUWhpdmZZMndSczdITGNKcjBjN1hYQUoyejB0cTFyZGFiLVA3WUdGM3BiWXlLWDVYS2JBSjRlX0JKX2hreXJMb3lxblhucC03akFGbkdLdUY5Z1BKYmFPX3h6NnpRXzdpWXFkb2hUMHc2d2tpUkFSVmpiOHplcUM5RU9mVXFSc3pOUUtMc2FOVUFoRFJBa0RjNHhZTXlOLW5qSHpXYk1hNFdEUjExNWIzOHhwQmVMVWU0YUlJSllUbzBheThZYTJSb3BFcA?oc=5\" target=\"_blank\">Prodia начинает подсчитывать вклад ESG-инвестиций в прибыль</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IDNFinancials</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "ESG-отчетность в Украине сократится до 330 предприятий. Кого коснутся новые требования – Александр Кава - Forbes.ua",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYk1uSDk1RkxQWXdDS1FrdXAwb0dMRmtQOFlxUzk0V2kwZk9feG5DUHBSNTFzYnNuTUVhTnB0dWZpcEdKNWdTeFlsQ3FEdEhudFRfaHRRQkhsWWI5bjllZ1ZLVGIyd3hsSzlRd0tyU1QzNEx1YzlvREY3cm5QT1FWcmN3LXpyU21JSWFBRFo1cURMZ1VVQjk5czFfRVFocVVYbHJrQklHUDNZUmxCV0YtdWh5N2xOWFl2SEhJREFLeHpGRkItWXFmZVhDNm02WWkyeU1XVWNKcWttSGUtb05yOW5oVTliamtVdGZXSzR1a2dIS0d5em4wckZsVQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T06:10:05",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYk1uSDk1RkxQWXdDS1FrdXAwb0dMRmtQOFlxUzk0V2kwZk9feG5DUHBSNTFzYnNuTUVhTnB0dWZpcEdKNWdTeFlsQ3FEdEhudFRfaHRRQkhsWWI5bjllZ1ZLVGIyd3hsSzlRd0tyU1QzNEx1YzlvREY3cm5QT1FWcmN3LXpyU21JSWFBRFo1cURMZ1VVQjk5czFfRVFocVVYbHJrQklHUDNZUmxCV0YtdWh5N2xOWFl2SEhJREFLeHpGRkItWXFmZVhDNm02WWkyeU1XVWNKcWttSGUtb05yOW5oVTliamtVdGZXSzR1a2dIS0d5em4wckZsVQ?oc=5\" target=\"_blank\">ESG-отчетность в Украине сократится до 330 предприятий. Кого коснутся новые требования – Александр Кава</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes.ua</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Определение экологических, социальных и управленческих (ESG) стандартов для экопромышленных кластеров. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTNvTUxJZHUtdXZZNjJaWXFFWFU1bWgxM0gwVkxfRW1rRnVyYlZzQTNSYU56VnRwbDlTalpWTjRKcjJHcm50SEczeUtrR3pWM012YlEwRy05aV8wOTlMeFJzalBjWWVFX2hSQTJvYzVhNnUwMWNhcHEwNzZUQ1lpSGJweUl3UXBJMnpqNE9JSHV3RFVDT2E3ZlZUSk1wOEtDX2FSSG5Jb28yWWRPTHdLenMyUGxfS1ROdGc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T03:24:57",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTNvTUxJZHUtdXZZNjJaWXFFWFU1bWgxM0gwVkxfRW1rRnVyYlZzQTNSYU56VnRwbDlTalpWTjRKcjJHcm50SEczeUtrR3pWM012YlEwRy05aV8wOTlMeFJzalBjWWVFX2hSQTJvYzVhNnUwMWNhcHEwNzZUQ1lpSGJweUl3UXBJMnpqNE9JSHV3RFVDT2E3ZlZUSk1wOEtDX2FSSG5Jb28yWWRPTHdLenMyUGxfS1ROdGc?oc=5\" target=\"_blank\">Определение экологических, социальных и управленческих (ESG) стандартов для экопромышленных кластеров.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Проект постановления о предоставлении субсидии в размере 2% годовых на процентные ставки по экологическим и ESG-проектам завершен. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZThUM3ZTS3BrQmgwZ0RoeFlDS2ZYRHBIM0xaV19NWnk1Mk5nZ2NUT3dSNWxfZWNicnRNUXZPaExZY2xIcTFXVktJM1ZYNG1FUzN2TmdSdmRXWWo3cUtkQnIzUTlFb3VzVEdSOUpfNEVVQVg2VXhqd1ZLUnFMczdQRnhUeTdTeDRncUF2TlRWWTFCV0JJZDdCdWxOaldLZHM?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T17:24:27",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNZThUM3ZTS3BrQmgwZ0RoeFlDS2ZYRHBIM0xaV19NWnk1Mk5nZ2NUT3dSNWxfZWNicnRNUXZPaExZY2xIcTFXVktJM1ZYNG1FUzN2TmdSdmRXWWo3cUtkQnIzUTlFb3VzVEdSOUpfNEVVQVg2VXhqd1ZLUnFMczdQRnhUeTdTeDRncUF2TlRWWTFCV0JJZDdCdWxOaldLZHM?oc=5\" target=\"_blank\">Проект постановления о предоставлении субсидии в размере 2% годовых на процентные ставки по экологическим и ESG-проектам завершен.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Microsoft говорит, что ИИ-агенты болтают на своем языке. Я посадил двух торговаться и подслушал - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vcUpjUTFfaFVkVnN4UlkyVGVJR0xfWWh5OXZQZ1JtS2JlQlVVZnhYcjkwRnZRaUNlcHZmNUlyei04UXVCend4dVd1UUk0Z9IBWEFVX3lxTE9rbkNhYzhMbm96eTd0QTBsZWNwYWk3NUFyVmNWdHFJYzdHSmdRM3dFQVBxaVctVUR1WEZiVkFsQ3VVT011RlozQV9zMmNSd3NnR21QVGNYNE0?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T14:02:40",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vcUpjUTFfaFVkVnN4UlkyVGVJR0xfWWh5OXZQZ1JtS2JlQlVVZnhYcjkwRnZRaUNlcHZmNUlyei04UXVCend4dVd1UUk0Z9IBWEFVX3lxTE9rbkNhYzhMbm96eTd0QTBsZWNwYWk3NUFyVmNWdHFJYzdHSmdRM3dFQVBxaVctVUR1WEZiVkFsQ3VVT011RlozQV9zMmNSd3NnR21QVGNYNE0?oc=5\" target=\"_blank\">Microsoft говорит, что ИИ-агенты болтают на своем языке. Я посадил двух торговаться и подслушал</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Президент Microsoft: ИИ-системы начали делать то, что им никто не поручал - BFM.ru",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YZVUwQ0FhUkp6eDRXMGdGeWQyb1o5b1cwYk03ZERyQkFYOW5pVTJOaUwwZzh1X1RRajlOZWgzMUVDZUhx0gFKQVVfeXFMUE45b1l1RkdyYkFzVWE3NTh2akRqRThjREwzbndjNmdtaEZkSTVJUGRwTWU1ZTczaXdyTXVIb2JEZzhmS2xpemZ6NFE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T10:07:17",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE1YZVUwQ0FhUkp6eDRXMGdGeWQyb1o5b1cwYk03ZERyQkFYOW5pVTJOaUwwZzh1X1RRajlOZWgzMUVDZUhx0gFKQVVfeXFMUE45b1l1RkdyYkFzVWE3NTh2akRqRThjREwzbndjNmdtaEZkSTVJUGRwTWU1ZTczaXdyTXVIb2JEZzhmS2xpemZ6NFE?oc=5\" target=\"_blank\">Президент Microsoft: ИИ-системы начали делать то, что им никто не поручал</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BFM.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "По новым правилам: работодатели предлагают зарплату на 11% больше за владение ИИ - Forbes.ru",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDA4Uk1VNkdzOXltT28zNjFVYUduRUtBSnphbWRjU0lFal9mcFlrSmdEVVJFbGEwQUREcDZLbTNFLXhpa1pEWExscGZzc3dzUEd2T1o5M2YtWnh6WkNDOFJ1cGF0b2NjaU1lZm9HQXFfSmxqQXY0TUV4MTBiSXNiZmJnMTBOcGt2Q3N5bFNTaEdTcmY5ZVlCMkxqa2xKWFpZWnk5QkF5RFI5TFVRRHhxXzY5bVdYZEJzakxN?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T21:00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDA4Uk1VNkdzOXltT28zNjFVYUduRUtBSnphbWRjU0lFal9mcFlrSmdEVVJFbGEwQUREcDZLbTNFLXhpa1pEWExscGZzc3dzUEd2T1o5M2YtWnh6WkNDOFJ1cGF0b2NjaU1lZm9HQXFfSmxqQXY0TUV4MTBiSXNiZmJnMTBOcGt2Q3N5bFNTaEdTcmY5ZVlCMkxqa2xKWFpZWnk5QkF5RFI5TFVRRHhxXzY5bVdYZEJzakxN?oc=5\" target=\"_blank\">По новым правилам: работодатели предлагают зарплату на 11% больше за владение ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ЦРУ передает секретные данные ведущим ИИ-компаниям США для гонки с Китаем - ВФокусе Mail",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzJpdVRyeWluclpFVWJURGxBeUFseXV1ZUhiS1k2azJoTklOMlYtajJkcnJRWHhuMUdLNDQ4X0JxaTJua1ZQZjhLUUNmMGsyeDAzYTczajdOVTd3N0ZaSlZGSGEtU0tKZFk0eXFyVlVyUk9aaldENTNiZHRrMDM4YkNIem9wc3NNc1E?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T10:25:32",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzJpdVRyeWluclpFVWJURGxBeUFseXV1ZUhiS1k2azJoTklOMlYtajJkcnJRWHhuMUdLNDQ4X0JxaTJua1ZQZjhLUUNmMGsyeDAzYTczajdOVTd3N0ZaSlZGSGEtU0tKZFk0eXFyVlVyUk9aaldENTNiZHRrMDM4YkNIem9wc3NNc1E?oc=5\" target=\"_blank\">ЦРУ передает секретные данные ведущим ИИ-компаниям США для гонки с Китаем</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ВФокусе Mail</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "«Оцифруйте меня»: зачем я поручил ИИ-агентам часть своей работы и почему не хочу согласовывать каждый их шаг - Т—Ж",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhUHhrWm9FeEVQZ0pUaTE2Q3I1WDMxREduRGFudU9XeUdGWmV3Q2pGQkQwQk14N2ZyQm9fM2cxc0h6Q29FVl92ZnRGLXMtNzZsZzhVVWZSZjVYYU5rOWM4dkpnUEtNNy00NnZFR2hOcGktUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T10:00:24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBhUHhrWm9FeEVQZ0pUaTE2Q3I1WDMxREduRGFudU9XeUdGWmV3Q2pGQkQwQk14N2ZyQm9fM2cxc0h6Q29FVl92ZnRGLXMtNzZsZzhVVWZSZjVYYU5rOWM4dkpnUEtNNy00NnZFR2hOcGktUQ?oc=5\" target=\"_blank\">«Оцифруйте меня»: зачем я поручил ИИ-агентам часть своей работы и почему не хочу согласовывать каждый их шаг</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Т—Ж</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ИИ-агенты усложнили классификацию бот-трафика - ComNews.ru",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3JzM01MdmgwR0JZQjBTY2RBTkNwLWNBSXExdXdLMEFlUnYxU2xGYkpyNlhJT2ZOTFpmQm0wRGMxbVlkclFwQ2lmMXJ2WlB0bFptbnRTTzNfaDZGLVoxQ2FPTTlfbUtWSmRGOWxDOEVTV01BVVVUMU1HOS0wNThlcDRJeEx6c0FkWnBJSlFXTGI1MVhtM01pSEQ0NTVMSmxWb2RqbWdvQVlUQVN6YnJZ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T23:34:59",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3JzM01MdmgwR0JZQjBTY2RBTkNwLWNBSXExdXdLMEFlUnYxU2xGYkpyNlhJT2ZOTFpmQm0wRGMxbVlkclFwQ2lmMXJ2WlB0bFptbnRTTzNfaDZGLVoxQ2FPTTlfbUtWSmRGOWxDOEVTV01BVVVUMU1HOS0wNThlcDRJeEx6c0FkWnBJSlFXTGI1MVhtM01pSEQ0NTVMSmxWb2RqbWdvQVlUQVN6YnJZ?oc=5\" target=\"_blank\">ИИ-агенты усложнили классификацию бот-трафика</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ComNews.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Расходы Big Tech на ИИ приближаются к уровню бума телеком-пузыря доткомов - Финам",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ2xXaVBPaTExbmRCZ3BRZ3JmQmJxaVNXQktDVHBfaXpEY1l1dGtNV3VBRVJsOVJlQVY5ZnVfcEl4WWJKUV9rNXdPaG5hMkpwYXhvUUIxRXYyU2RzWGVXR3dwc3hab1ZQWjh2ckljdTlNdlUyWEdmcl9kbVdsQXRFbzZnRXZQMzlaT0R1Y2dUUWFpbjk0SnNOWlFHNDE1Y1VEWUs4SGdoMUdRSURRdmJWblJ5Yk1OUzJzU2tZOTF3WV9VdnV4R0EyRWNqZmxfQQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T12:42:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ2xXaVBPaTExbmRCZ3BRZ3JmQmJxaVNXQktDVHBfaXpEY1l1dGtNV3VBRVJsOVJlQVY5ZnVfcEl4WWJKUV9rNXdPaG5hMkpwYXhvUUIxRXYyU2RzWGVXR3dwc3hab1ZQWjh2ckljdTlNdlUyWEdmcl9kbVdsQXRFbzZnRXZQMzlaT0R1Y2dUUWFpbjk0SnNOWlFHNDE1Y1VEWUs4SGdoMUdRSURRdmJWblJ5Yk1OUzJzU2tZOTF3WV9VdnV4R0EyRWNqZmxfQQ?oc=5\" target=\"_blank\">Расходы Big Tech на ИИ приближаются к уровню бума телеком-пузыря доткомов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финам</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Как генерировать изображения с помощью ИИ в 2027 году - Т-Бизнес секреты",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX3JCTXFBNUE1V2ZzRnZDQmZob3o2YllIY2xJV3c3WGR3dWN2bkVkMVUxWWdpeC0tRkZwRVF2U2NUOTh4ZkF3dDVONHlwMjBWamFOOU9QSk1odGJGRVhfRVF2ODhNeFhSNWFLOGdMWQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T13:29:54",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX3JCTXFBNUE1V2ZzRnZDQmZob3o2YllIY2xJV3c3WGR3dWN2bkVkMVUxWWdpeC0tRkZwRVF2U2NUOTh4ZkF3dDVONHlwMjBWamFOOU9QSk1odGJGRVhfRVF2ODhNeFhSNWFLOGdMWQ?oc=5\" target=\"_blank\">Как генерировать изображения с помощью ИИ в 2027 году</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Т-Бизнес секреты</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CelN5cWkxX21VRlhjUlM3amVGUzdXdHNQRDFSYzlDcGkzMm1XZHU2X2hlOFM5TU9ocUh4djU5T2Y1Z05VbE1OY2gyenMydDZyeHNEWVlzMA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T19:53:55",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CelN5cWkxX21VRlhjUlM3amVGUzdXdHNQRDFSYzlDcGkzMm1XZHU2X2hlOFM5TU9ocUh4djU5T2Y1Z05VbE1OY2gyenMydDZyeHNEWVlzMA?oc=5\" target=\"_blank\">Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
       "matched_keywords": [
         "регулирование",
         "ИИ"
       ]
     },
     {
-      "title": "Microsoft призвала ужесточить регулирование ИИ - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0swZEdoeUNPeWhUQ01wQi1rclIyQl9pVi1iNE1DSU56ckd6YnB0UXdobVRNVE4tbDgxUWplRE9OZlNMWU5PcnlvSE1reEl6aFpsTlJOSXZwTkd2a1pMa1NZMWRkbTc3Zjg1RU9TWlR6Zk4zZ1ZDRllmeEJ3dDhja3EyOU5QTVFhTXRtZUdlS0JJQQ?oc=5",
+      "title": "ИИ-разработчик сменил руководство - CNews.ru",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjR4TUJQSURTYmZ2d05rV0Z1Z2NmT2kxWVVxbVNMNFNMOUpCVEh2UHN5NXBnSzkzUnJyeThKTWE5amN5SFFyYXFVZi1wdTZSQXhXNXpUaGhDZGN0eXQ4X0dhT2s3VVQ4OXNYU3AzQ2xudjN6N2RvUWZjR0xXT19QU253?oc=5",
       "source": "Google News",
-      "published": "2026-12-09T07:33:55",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0swZEdoeUNPeWhUQ01wQi1rclIyQl9pVi1iNE1DSU56ckd6YnB0UXdobVRNVE4tbDgxUWplRE9OZlNMWU5PcnlvSE1reEl6aFpsTlJOSXZwTkd2a1pMa1NZMWRkbTc3Zjg1RU9TWlR6Zk4zZ1ZDRllmeEJ3dDhja3EyOU5QTVFhTXRtZUdlS0JJQQ?oc=5\" target=\"_blank\">Microsoft призвала ужесточить регулирование ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoRank</font>",
+      "published": "2026-12-09T15:31:36",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjR4TUJQSURTYmZ2d05rV0Z1Z2NmT2kxWVVxbVNMNFNMOUpCVEh2UHN5NXBnSzkzUnJyeThKTWE5amN5SFFyYXFVZi1wdTZSQXhXNXpUaGhDZGN0eXQ4X0dhT2s3VVQ4OXNYU3AzQ2xudjN6N2RvUWZjR0xXT19QU253?oc=5\" target=\"_blank\">ИИ-разработчик сменил руководство</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNews.ru</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "регулирование",
+      "search_topic": "ИИ",
       "matched_keywords": [
-        "регулирование",
         "ИИ"
       ]
     },
     {
-      "title": "Microsoft призвала ужесточить регулирование ИИ - ForkLog",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ra0lqTnI4d2hGRnJIbGVLX2pPZzdCVnp4RU10cEhYUkI1c3JZTVhQVTJQUE0zMVgwNVliTVMxcXhTN1VYZjBJLXhfZkc3SG9uZkZtalBKMFI0ME1sWXUzYWlqc1l1QWx3ZUhIVldpN0s4a0YxcGc?oc=5",
+      "title": "Глава Microsoft предупреждает о рисках непонятного человеку языка ИИ - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPODNpWU54YkxRRnN6OG9iWDhrckQyUDA4RVVzMjZpQlpWWWszejBKMVp3bHRWU0VwNzEzaXQ5c0psYkJJR21TTEd6czBNYjJVSmxaVjJGNWowTF9kVVRRWXdfX3FIYjNWMzRCd0tlQTR1cFFrSGtqWkU2TFY3WnNhMUszN1puZXFNQ2ZkSXcybEZGSjhrR2trOGpJNDlTVDRPY3hR0gGjAUFVX3lxTE13VFE2VnZOTDMtM1VyYU5RWW0yd25pTmZ3dTJZVy1XU2FBQmhSakRucWV0Yk1GR21lSG53V19GR2JNNU0xd3FFbjlDUzZBRXBlZHFTUWl0T01YMmhfREM5a3V2OEpFek4zRlc0WHZRRU9HSkJ0ZTY5NVpKRzh6Zncta004R2JwUU9ael9fVnR5WlY1bnRDWDF5NFVQZjhsWVRuX2c?oc=5",
       "source": "Google News",
-      "published": "2026-12-09T06:35:46",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ra0lqTnI4d2hGRnJIbGVLX2pPZzdCVnp4RU10cEhYUkI1c3JZTVhQVTJQUE0zMVgwNVliTVMxcXhTN1VYZjBJLXhfZkc3SG9uZkZtalBKMFI0ME1sWXUzYWlqc1l1QWx3ZUhIVldpN0s4a0YxcGc?oc=5\" target=\"_blank\">Microsoft призвала ужесточить регулирование ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ForkLog</font>",
+      "published": "2026-12-09T05:12:33",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPODNpWU54YkxRRnN6OG9iWDhrckQyUDA4RVVzMjZpQlpWWWszejBKMVp3bHRWU0VwNzEzaXQ5c0psYkJJR21TTEd6czBNYjJVSmxaVjJGNWowTF9kVVRRWXdfX3FIYjNWMzRCd0tlQTR1cFFrSGtqWkU2TFY3WnNhMUszN1puZXFNQ2ZkSXcybEZGSjhrR2trOGpJNDlTVDRPY3hR0gGjAUFVX3lxTE13VFE2VnZOTDMtM1VyYU5RWW0yd25pTmZ3dTJZVy1XU2FBQmhSakRucWV0Yk1GR21lSG53V19GR2JNNU0xd3FFbjlDUzZBRXBlZHFTUWl0T01YMmhfREM5a3V2OEpFek4zRlc0WHZRRU9HSkJ0ZTY5NVpKRzh6Zncta004R2JwUU9ael9fVnR5WlY1bnRDWDF5NFVQZjhsWVRuX2c?oc=5\" target=\"_blank\">Глава Microsoft предупреждает о рисках непонятного человеку языка ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "регулирование",
+      "search_topic": "ИИ",
       "matched_keywords": [
-        "регулирование",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Греф: развитие ИИ создаёт угрозу сырьевой модели экономики России. - Сибирское информационное агентство",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSjVGbE94UTg1amFLRDNRd25qem91TVYycGNyTDFFWDJ3eV8wa2E0ajJKXzhRWEJnVGUwam1vQ2h4eFBkcFBETUd1MDJjWkpIZHUxSXFXR01VQ0NjeEJLYmdIcjVlWDQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-10T01:42:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSjVGbE94UTg1amFLRDNRd25qem91TVYycGNyTDFFWDJ3eV8wa2E0ajJKXzhRWEJnVGUwam1vQ2h4eFBkcFBETUd1MDJjWkpIZHUxSXFXR01VQ0NjeEJLYmdIcjVlWDQ?oc=5\" target=\"_blank\">Греф: развитие ИИ создаёт угрозу сырьевой модели экономики России.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Сибирское информационное агентство</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Бизнес назвал главное препятствие для внедрения ИИ - Эксперт",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1FEYmQwYVh2NFZQNUs4LVRSM1NxU1lGNFp6SEpJVHJyMVVhUC1VZ1d1SHlIQTZsMFNyYW8yb2VlWHRSUVpqRUtkUVEtWEFEUVZqa2tpRTBXYW1MTW1iR25Mcm1HRWY0YjIxaFFOZjl0NkFJNXhHcFRvNjJGejFiMjRB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-09T11:31:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1FEYmQwYVh2NFZQNUs4LVRSM1NxU1lGNFp6SEpJVHJyMVVhUC1VZ1d1SHlIQTZsMFNyYW8yb2VlWHRSUVpqRUtkUVEtWEFEUVZqa2tpRTBXYW1MTW1iR25Mcm1HRWY0YjIxaFFOZjl0NkFJNXhHcFRvNjJGejFiMjRB?oc=5\" target=\"_blank\">Бизнес назвал главное препятствие для внедрения ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Эксперт</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
         "ИИ"
       ]
     }
   ],
   "groups": {
     "by_source": {
+      "ТАСС": 2,
       "Ведомости": 4,
       "Digital_Russia": 5,
-      "Habr_AI": 20,
+      "Habr_AI": 21,
       "CNews": 27,
-      "3DNews": 17,
-      "Montreal AI Ethics Institute": 1,
+      "3DNews": 16,
       "AI Policy Perspectives": 1,
-      "AI Futures Project": 1,
       "ИИ комплаенс и этика": 2,
-      "Google News": 9
+      "Google News": 29
     },
     "by_category": {
-      "general_news": 4,
+      "general_news": 6,
       "tech_news": 69,
-      "ai_and_regulation": 3,
+      "ai_and_regulation": 1,
       "telegram_channels": 2,
-      "google_news": 9
+      "google_news": 29
     },
     "by_keyword": {
-      "ИИ": 71,
-      "Минцифры": 1,
-      "AI": 15,
-      "искусственный интеллект": 4,
+      "ИИ": 85,
+      "Минцифры": 2,
+      "AI": 14,
+      "искусственный интеллект": 2,
       "регулирование": 8,
-      "ethics": 1
+      "ESG": 8
     }
   }
 }
