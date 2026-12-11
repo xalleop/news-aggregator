@@ -1,100 +1,104 @@
 {
-  "timestamp": "2026-12-11_12-24",
-  "total_articles": 81,
+  "timestamp": "2026-12-12_01-27",
+  "total_articles": 73,
   "sources": {
-    "ТАСС": 5,
-    "Интерфакс": 3,
-    "Ведомости": 3,
-    "Digital_Russia": 1,
-    "Habr_AI": 24,
-    "CNews": 14,
-    "3DNews": 10,
-    "VC_ru_Технологии": 3,
+    "Интерфакс": 1,
+    "Ведомости": 2,
+    "Digital_Russia": 2,
+    "Habr_AI": 19,
+    "CNews": 17,
+    "3DNews": 9,
+    "VC_ru_Технологии": 2,
+    "Вокруг ИИ": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 17
+    "Google News": 19
   },
   "top_keywords": [
     [
       "ИИ",
-      68
+      56
     ],
     [
       "AI",
-      15
+      14
     ],
     [
       "регулирование",
-      4
+      5
     ],
     [
-      "искусственный интеллект",
-      2
+      "ESG",
+      5
     ],
     [
       "Минцифры",
+      2
+    ],
+    [
+      "искусственный интеллект",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Курганцы в три раза чаще внедряют ИИ-инструменты в деловое общение - CNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EVzBSMjhBSDdYLVVEOUNKYnU3UXVZUjdLQjRPbk5BaFZZako3ZGdWM0cwbjhSeDlEZTYtLUdyQ3RwUmV5R3doUzBrOUd3MHRacmVRTGxBNnlmVXdic3FIWGp0Q2hycDl3OTA0el9wMl9rZXB5Q29FQm1MSQ?oc=5",
-      "published": "2026-12-11T09:11:47"
+      "title": "IBM впервые заговорила о прибыльных квантовых вычислениях — $30 млрд в год уже через десять лет",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152537",
+      "published": "2026-12-11T22:02:00"
     },
     {
-      "title": "Курганцы в три раза чаще внедряют ИИ-инструменты в деловое общение",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-11_kurgantsy_v_tri_raza_chashche",
-      "published": "2026-12-11T09:11:00"
+      "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152535",
+      "published": "2026-12-11T21:24:00"
     },
     {
-      "title": "ИИ помог врачам Подмосковья поставить почти 6,2 млн диагнозов с начала года - Официальный сайт Правительства и Губернатора Московской области",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcTR5Ni1sOW1LN2tGNGJkcmRZQkd0cTdrVVBtRFVfUlBRa1FIbXo4U3V6LVVVM1lNUG5seWJmNDNFZC01TzZtRXBpZFN1LVROc1NPZndEOUptVm1PNE1rRWVTQ19jRHVNbXE5WUQ2SlFhZDJxcFJYVjNobXhjTXB2a3kzSTQ4TjZTeHk5eDV2WmlBOUl4M2g1ZkttYW5POHRmXy14d3RLeWNsS0ppbm1YUFhXSmVBZldBLTZVQVkyWGVKRXFVeXc?oc=5",
-      "published": "2026-12-11T09:10:00"
+      "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152534",
+      "published": "2026-12-11T21:06:00"
     },
     {
-      "title": "«Яндекс» представил интеграцию интернет-магазинов с Алисой AI",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/11/1420009-integratsiyu-s-alisoi",
-      "published": "2026-12-11T09:04:50"
+      "title": "Вышел Unreal Engine 5.9: движок напичкали ИИ и добавили запуск игр в браузере",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152532",
+      "published": "2026-12-11T21:02:00"
     },
     {
-      "title": "Исследование: к 2028 году ИИ может стать гораздо способнее людей - Euronews.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRmdTWGdXSWFwUS1lMXZWQTZqQko4UW5PYkQwUy0wODh4NHRZWmc3RU9YcWtaVUpReFJ0QkFLbVBnVzhzdl9aUERwT2kwSS1OczFLOV9Wd2VZWGZib3pCVjlJU1ZiOHdvOVhGVjNIWjRYTVl3TU1wNURaMUt1V2pNVEhhM3Z6bDhRLWNNV1NUalpHRGxNVExUckllcWZCVkFJU0NyUw?oc=5",
-      "published": "2026-12-11T09:02:33"
+      "title": "Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152529",
+      "published": "2026-12-11T20:51:00"
     },
     {
-      "title": "Планировщики задач с ИИ: как подключить их к нейросетям через MCP и API",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1117184/?utm_campaign=1117184&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-11T09:00:52"
+      "title": "«Я не думаю, что они разбираются в ИИ» — глава Anthropic усомнился в адекватности Хуанга и Цукерберга",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152505",
+      "published": "2026-12-11T19:41:00"
     },
     {
-      "title": "VK Tech добавил в VK Data Platform сервисы для корпоративных ИИ-приложений",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-11_vk_tech_dobavil_v_vk_data_platform_servisy",
-      "published": "2026-12-11T09:00:00"
+      "title": "ИИ-брелок M**a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошибки",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152528",
+      "published": "2026-12-11T18:57:00"
     },
     {
-      "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
-      "source": "VC_ru_Технологии",
-      "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss",
-      "published": "2026-12-11T08:56:45"
-    },
-    {
-      "title": "Claude Code и Telegram: как подключить официальный плагин Channels, MCP и ограничить права ИИ-агента",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1118796/?utm_campaign=1118796&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-11T08:54:15"
-    },
-    {
-      "title": "Хуанг представил новые меры по борьбе с перенаправлением ИИ-чипов Nvidia в КНР",
+      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре",
       "source": "Интерфакс",
-      "url": "https://www.interfax.ru/business/1134957",
-      "published": "2026-12-11T08:47:00"
+      "url": "https://www.interfax.ru/russia/1135113",
+      "published": "2026-12-11T18:19:00"
+    },
+    {
+      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре - Интерфакс",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVZ1p4ZVFYckliaFd5MEYtemRMOHR1a0pJTlYwZU1SaldaVms0Yk1WZVVoM1RPWDFVdmdUMDU5Z0RPcHZFWV9FbTkwOWlBc1HSAUtBVV95cUxPZ1Y1WmlRaU9iQlFQanluQm5yU1VlMUY3Y09KMmZPZTdCWFBkelRDSDJScHQyYzV3OFctMll1RjljS0VBX2VpZEl2Zjg?oc=5",
+      "published": "2026-12-11T18:19:00"
+    },
+    {
+      "title": "Опыты с AI Halo — часть 2",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1100320/?utm_campaign=1100320&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-11T18:09:56"
     }
   ]
 }
