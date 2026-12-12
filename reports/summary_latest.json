@@ -1,37 +1,25 @@
 {
-  "timestamp": "2026-12-12_12-54",
-  "total_articles": 69,
+  "timestamp": "2026-12-13_00-05",
+  "total_articles": 49,
   "sources": {
     "ТАСС": 1,
     "Ведомости": 2,
-    "Digital_Russia": 2,
-    "Habr_AI": 23,
-    "CNews": 4,
+    "Habr_AI": 17,
     "3DNews": 11,
-    "VC_ru_Технологии": 1,
-    "Вокруг ИИ": 1,
-    "Google News": 24
+    "Google News": 18
   },
   "top_keywords": [
     [
       "ИИ",
-      54
+      41
     ],
     [
       "AI",
-      11
+      5
     ],
     [
       "ESG",
-      6
-    ],
-    [
-      "регулирование",
       4
-    ],
-    [
-      "Минцифры",
-      1
     ],
     [
       "искусственный интеллект",
@@ -40,64 +28,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Медведев опубликовал ИИ-ролик из «Криминального чтива» с собой в главной роли",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420298-medvedev-ii-rolik",
-      "published": "2026-12-12T09:34:48"
+      "title": "В SK Group считают, что дефицит памяти дополнительно подстегнут ИИ-агенты и человекоподобные роботы",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152564",
+      "published": "2026-12-12T20:36:00"
     },
     {
-      "title": "Медведев опубликовал ИИ-ролик из «Криминального чтива» с собой в главной роли - Ведомости",
+      "title": "Глава Anthropic допустил объединение крупнейших ИИ-компаний - БИЗНЕС Online — Новости Казани",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHBpWmJiMVYwaUJQc1I5bUZoNHJ6NzdfSnNjcDNBZ2RIUFBkZXJUS0ZyeFNzcHRQMk42MEdsaXNJUjQ3aldVNVpOa01wOGk0ODd4SUtyWTQwR2Q2Z285Zl9pWEFYd1YxVnhZQUdjVkFDTlktN1ljbzVXZ0lnLS1lMA?oc=5",
-      "published": "2026-12-12T09:34:48"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCWmFudnkxZnhNd1Azc0VkXzFVYmVtS1hiWGhReDdsSWlMUUszc0p2V2pwSG16QWdtZEE0TDlQSWZMUkVqX1BMQTdhZTZpTHd6NG5UZQ?oc=5",
+      "published": "2026-12-12T19:25:00"
     },
     {
-      "title": "Компания Vietjet продолжает получать признание за соблюдение принципов ESG в Тайване. - Vietnam.vn",
+      "title": "«Пусть лошадь думает, у ней башка большая» — пока весь мир советуется с ИИ, глава Anthropic советуется с лошадью",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152561",
+      "published": "2026-12-12T19:16:00"
+    },
+    {
+      "title": "Учителя Татарстана смогут сэкономить до 30% времени на ИИ-проверке тетрадей - evening-kazan",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXliOW9XN1pLMVZ4UTZMenp5VDcxM1Mta195TGo5NGlyejV4SVp4ZGhDR1NKMllraGhQblY5Qk00R25PbmFUWGZFeU82MUVOWnJOcU5tdTlrWnB6OTZFU3psVHFCVEhfNVlBVEtFS0pva0JLaE8wRlRpNWpQMjM2cE1tRQ?oc=5",
-      "published": "2026-12-12T09:33:51"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjJ2MHlpbTdWUVVwcWhNcW1zREpRMmhhdUdaX05QRGVtblNraXB5VUlmQmxmWEh5VHl5T3JyNmZjcVhPdlNVU2U1QnlZOWUzYW82SEh6cWJUa0lqZm9MQjFMWXpudDMtMHI0QVc1N2VkRE9IR3h2ZXBpa1NVQnVDV3c0RHVGMGpxemhERTUxbEhNMGpHREVvMXYyMDNqaDlrM2dWOGdIRUFZUWNYQW1xT2F5WkphSVpTN0Q0dEh30gHDAUFVX3lxTFBIOFZwSlFGQmJRdnNFaUp0el84RzEyVmVuOTR3SUM2THlKdzNNM1pkQk1kRVBGMkxkYUIxbWp6TkFJZGZaUGp5MlBDYXpvVTdKWEtnWVAzVVRPYndEeTRPdkYtRnA2d2x2cHh6NFhjdHBLQnZxbGdXb1dTcTM1OHBXZEFvVXJsZFBfSDRZelNGdkh4N2FmMkNBRmtBMEtwX05MYmcyVzdKZDlXSk43VFhpSzFQek1Gc0J6cjJ1SU1BcEVvZw?oc=5",
+      "published": "2026-12-12T19:00:00"
     },
     {
-      "title": "Как дешевле оплачивать ChatGPT, Antigravity и Claude",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119106/?utm_campaign=1119106&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-12T09:31:26"
-    },
-    {
-      "title": "Медведев опубликовал ИИ-видео в стиле \"Криминального чтива\" с Макроном и Мерцем",
+      "title": "Захарова рассказала, как ИИ-Марию учили отвечать на вопрос о Крыме",
       "source": "ТАСС",
-      "url": "https://tass.ru/politika/28411185",
-      "published": "2026-12-12T09:26:35"
+      "url": "https://tass.ru/obschestvo/28411889",
+      "published": "2026-12-12T18:37:53"
     },
     {
-      "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
+      "title": "Кремний проектирует кремний – ИИ взялся за создание чипа по образу человеческого мозга - SecurityLab.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhV1JjeDBuNHNBU18xanNNSkpaWGFJSzIxdUU0TWF0OGlycWUtLWVCYkZOaFVTRTNueUFobDRablZnRnQ3cmVCTGZGU3phUU9uQlJ5Qg?oc=5",
+      "published": "2026-12-12T17:05:53"
+    },
+    {
+      "title": "Книги-клоны, созданные ИИ, заполонили Amazon - BeInCrypto",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMDY4VWtDZ3B4VW9ON09pOFNEZklCX05oVy1NNWZTQUVwM2RITVpSVm8wanF0d3pJMTVpcjJaQ0E0OGtmWG9UQi1uVkRDV2xQZ1N0Mk1HRTQ0YUFf?oc=5",
+      "published": "2026-12-12T17:00:00"
+    },
+    {
+      "title": "Не Neuralese, не Humanese, не Modelese, а MAIHese",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-12T09:25:38"
+      "url": "https://habr.com/ru/articles/1119266/?utm_campaign=1119266&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-12T16:42:46"
     },
     {
-      "title": "Медведев опубликовал ИИ-видео, в котором застрелил Зеленского и Макрона - URA.RU",
+      "title": "Глава Antropic прокомментировал идею о слиянии ИИ-компаний в одну - ВФокусе Mail",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAydW5uV3VnNGNKY0pQQWhXZTlQZEcxM2NudWRnUjF5WFN5R2dnOUZhWjA2Rl9naGRVbm9XdlptOVlUQ3JjOHNF?oc=5",
-      "published": "2026-12-12T09:03:00"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGU4a2ZHaXl5QXJrbjdpS2hjNWlKcTRLdFdzSUZLemxUZXhWVUJ2elBLblhfX2M4QlVqaEVDc3JMU29JUzlJU2ZnTjR4TGNiTGFLWHlwZ0hQaU9iUTZzNHNqQU05NVhaYVNtb1pzdldYR0xVQmxsc1ZMcmNtNndmdUtaYnRnN3VybkZWcE5ZWnl3NHhieXdRVG85bGc4VUNoM2c?oc=5",
+      "published": "2026-12-12T16:33:24"
     },
     {
-      "title": "Сбер: более четверти россиян хотят в 2027 году попробовать ИИ в личных финансах - Финансы Mail",
+      "title": "ИИ ускорит разработку Российской орбитальной станции — её развёртывание начнётся в 2028 году - RB.RU",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjVkcTV6ZUg5clJGVy1sZ3JIYmNTLVptbUxmbXR3eEhxdnFQb01ELVhJc0JqTVNqVUxZU0phWWFiQjQweENqOUtZS1h3aHdPQ2VyRTk1VFpKOElmWDZ2SEw0RTd2WG1kRDZTNDAyQ3dRNmNmZzh4SjVlTlhteDNqQ21DR3RTc2lHVlVEdTVkOTVJNDZqX19MUE45Q2VjeWdPdFBZcndDZUtuTTE3QzBEbndnMXVIQkFsUm5qUk1pTk5HZw?oc=5",
-      "published": "2026-12-12T09:02:28"
-    },
-    {
-      "title": "ИИ взломал шифрование? Всё не так, как пишут",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119048/?utm_campaign=1119048&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-12T09:01:35"
-    },
-    {
-      "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций? - BBC",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZWxQVnd2NVdMS0p2QXVINllYUEZKeVpXNDNPOFQ3bFlJZk9GTV9KbVJkVVhDMG5qSkJ5ZzljUGpuY2gtTktPRExscENpQ1ROaWFNcDdjY3BReU9LbnU00gFkQVVfeXFMT1N6VnBweXoxQkRUbG5OZEJZNzk3WG9QTVVteVBXMVgxWTBKejFzX0VfRlBaazRVV3Mzdzk3QUtiUURRbjM5ZDlnMzVmWGtsWVloemRuTjBjMVROd3Y3MXBxSzhZSw?oc=5",
-      "published": "2026-12-12T08:41:07"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkZIVTMwVmNIOTBXZTRkaUwxSjVZOTAyUmdfZmFPcHVDZmtldVFZdTFKWmNVODJwUnRydUFjWmllUTEzZnlUUE1kbk5mYzI2ejJ6Ty1GaXBKYXk1dVFGV2Y1RVg0cmJESTVod3JmUnN5czBIbHpWeEhxTEtWZ2xJZnBoWjBMaVFodVhmSUdBQlRjd3RCWXRXZUhVWGtKdXRJdjVBbnlGSlVoX0w3dmQ2MXRCcEM?oc=5",
+      "published": "2026-12-12T16:00:00"
     }
   ]
 }
