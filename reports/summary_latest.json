@@ -1,104 +1,103 @@
 {
-  "timestamp": "2026-12-12_08-53",
-  "total_articles": 75,
+  "timestamp": "2026-12-12_12-54",
+  "total_articles": 69,
   "sources": {
-    "ТАСС": 3,
+    "ТАСС": 1,
     "Ведомости": 2,
     "Digital_Russia": 2,
-    "Habr_AI": 19,
-    "CNews": 15,
-    "3DNews": 9,
-    "VC_ru_Технологии": 2,
+    "Habr_AI": 23,
+    "CNews": 4,
+    "3DNews": 11,
+    "VC_ru_Технологии": 1,
     "Вокруг ИИ": 1,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 21
+    "Google News": 24
   },
   "top_keywords": [
     [
       "ИИ",
-      56
+      54
     ],
     [
       "AI",
-      16
+      11
     ],
     [
       "ESG",
-      5
+      6
     ],
     [
       "регулирование",
       4
     ],
     [
-      "искусственный интеллект",
-      3
+      "Минцифры",
+      1
     ],
     [
-      "Минцифры",
+      "искусственный интеллект",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Эксперт Храмов рассказал о рисках для врачей при работе с ИИ",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28410739",
-      "published": "2026-12-12T05:11:52"
+      "title": "Медведев опубликовал ИИ-ролик из «Криминального чтива» с собой в главной роли",
+      "source": "Ведомости",
+      "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420298-medvedev-ii-rolik",
+      "published": "2026-12-12T09:34:48"
     },
     {
-      "title": "Моди заявил о завершении работы Индии и Канады над торговым соглашением",
-      "source": "ТАСС",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28410763",
-      "published": "2026-12-12T05:10:52"
-    },
-    {
-      "title": "Сбер: более четверти россиян хотят в 2027 году попробовать ИИ в личных финансах",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28410751",
-      "published": "2026-12-12T05:07:16"
-    },
-    {
-      "title": "Отечественные компании решают проблему снижения затрат в сфере ESG на фоне давления со стороны крупных игроков. - Vietnam.vn",
+      "title": "Медведев опубликовал ИИ-ролик из «Криминального чтива» с собой в главной роли - Ведомости",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWNsU21CcDUxa3RZVGhCNUNjQnpqb0s1akRuYTU3Ql82R2NSZENLWV9FVThzOEpzUnpieXZINHp5RWYySS1fc2pIazY0UFc4dFRrRWY2WjBpNHZ5UDRnVnJMNm1XUURjR2QwTDQ2ZjJIZ3AtTjdpZ0NTd19OblVMd2VtUU85MlEtUGExcmZ5dThldmF6LVRFOGZDWmM3dw?oc=5",
-      "published": "2026-12-12T02:54:08"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHBpWmJiMVYwaUJQc1I5bUZoNHJ6NzdfSnNjcDNBZ2RIUFBkZXJUS0ZyeFNzcHRQMk42MEdsaXNJUjQ3aldVNVpOa01wOGk0ODd4SUtyWTQwR2Q2Z285Zl9pWEFYd1YxVnhZQUdjVkFDTlktN1ljbzVXZ0lnLS1lMA?oc=5",
+      "published": "2026-12-12T09:34:48"
     },
     {
-      "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+      "title": "Компания Vietjet продолжает получать признание за соблюдение принципов ESG в Тайване. - Vietnam.vn",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXliOW9XN1pLMVZ4UTZMenp5VDcxM1Mta195TGo5NGlyejV4SVp4ZGhDR1NKMllraGhQblY5Qk00R25PbmFUWGZFeU82MUVOWnJOcU5tdTlrWnB6OTZFU3psVHFCVEhfNVlBVEtFS0pva0JLaE8wRlRpNWpQMjM2cE1tRQ?oc=5",
+      "published": "2026-12-12T09:33:51"
+    },
+    {
+      "title": "Как дешевле оплачивать ChatGPT, Antigravity и Claude",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119058/?utm_campaign=1119058&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-12T02:26:05"
+      "url": "https://habr.com/ru/articles/1119106/?utm_campaign=1119106&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-12T09:31:26"
     },
     {
-      "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+      "title": "Медведев опубликовал ИИ-видео в стиле \"Криминального чтива\" с Макроном и Мерцем",
+      "source": "ТАСС",
+      "url": "https://tass.ru/politika/28411185",
+      "published": "2026-12-12T09:26:35"
+    },
+    {
+      "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119148/?utm_campaign=1119148&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-11T23:33:40"
+      "url": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-12T09:25:38"
     },
     {
-      "title": "web-search-mcp на основе DeepSeek Search API",
+      "title": "Медведев опубликовал ИИ-видео, в котором застрелил Зеленского и Макрона - URA.RU",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAydW5uV3VnNGNKY0pQQWhXZTlQZEcxM2NudWRnUjF5WFN5R2dnOUZhWjA2Rl9naGRVbm9XdlptOVlUQ3JjOHNF?oc=5",
+      "published": "2026-12-12T09:03:00"
+    },
+    {
+      "title": "Сбер: более четверти россиян хотят в 2027 году попробовать ИИ в личных финансах - Финансы Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjVkcTV6ZUg5clJGVy1sZ3JIYmNTLVptbUxmbXR3eEhxdnFQb01ELVhJc0JqTVNqVUxZU0phWWFiQjQweENqOUtZS1h3aHdPQ2VyRTk1VFpKOElmWDZ2SEw0RTd2WG1kRDZTNDAyQ3dRNmNmZzh4SjVlTlhteDNqQ21DR3RTc2lHVlVEdTVkOTVJNDZqX19MUE45Q2VjeWdPdFBZcndDZUtuTTE3QzBEbndnMXVIQkFsUm5qUk1pTk5HZw?oc=5",
+      "published": "2026-12-12T09:02:28"
+    },
+    {
+      "title": "ИИ взломал шифрование? Всё не так, как пишут",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-11T22:55:12"
+      "url": "https://habr.com/ru/articles/1119048/?utm_campaign=1119048&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-12T09:01:35"
     },
     {
-      "title": "IBM впервые заговорила о прибыльных квантовых вычислениях — $30 млрд в год уже через десять лет",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152537",
-      "published": "2026-12-11T22:02:00"
-    },
-    {
-      "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152535",
-      "published": "2026-12-11T21:24:00"
-    },
-    {
-      "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152534",
-      "published": "2026-12-11T21:06:00"
+      "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций? - BBC",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZWxQVnd2NVdMS0p2QXVINllYUEZKeVpXNDNPOFQ3bFlJZk9GTV9KbVJkVVhDMG5qSkJ5ZzljUGpuY2gtTktPRExscENpQ1ROaWFNcDdjY3BReU9LbnU00gFkQVVfeXFMT1N6VnBweXoxQkRUbG5OZEJZNzk3WG9QTVVteVBXMVgxWTBKejFzX0VfRlBaazRVV3Mzdzk3QUtiUURRbjM5ZDlnMzVmWGtsWVloemRuTjBjMVROd3Y3MXBxSzhZSw?oc=5",
+      "published": "2026-12-12T08:41:07"
     }
   ]
 }
