@@ -1,13 +1,37 @@
 {
-  "timestamp": "2026-12-12_01-27",
-  "total_articles": 73,
+  "timestamp": "2026-12-12_08-53",
+  "total_articles": 75,
   "articles": [
     {
-      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре",
-      "url": "https://www.interfax.ru/russia/1135113",
-      "source": "Интерфакс",
-      "published": "2026-12-11T18:19:00",
-      "description": "Сборные российских вузов стали призерами первой Международной студенческой олимпиады по искусственному интеллекту (ICAIC), которая прошла в Сингапуре, сообщили \"Интерфаксу\" в пресс-службе Минобрнауки РФ.\"Сборные российских вузов завоевали золотые и серебряные медали на первой Международной студенческой олимпиаде по искусственному интеллекту (ICAIC) в Сингапуре\", - говорится в сообщении.",
+      "title": "Эксперт Храмов рассказал о рисках для врачей при работе с ИИ",
+      "url": "https://tass.ru/obschestvo/28410739",
+      "source": "ТАСС",
+      "published": "2026-12-12T05:11:52",
+      "description": "Медики при использовании искусственного интеллекта могут потерять диагностические навыки из-за привыкания к алгоритмам, считает директор Научно-исследовательского института прикладного искусственного интеллекта и цифровых решений РЭУ имени Г. В. Плеханова",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Моди заявил о завершении работы Индии и Канады над торговым соглашением",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28410763",
+      "source": "ТАСС",
+      "published": "2026-12-12T05:10:52",
+      "description": "Соглашение \"откроет новые рынки для бизнеса обеих стран и расширит партнерство в таких сферах, как энергетика, критически важные минералы, искусственный интеллект и сельское хозяйство\", отметил индийский премьер-министр",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "искусственный интеллект"
+      ]
+    },
+    {
+      "title": "Сбер: более четверти россиян хотят в 2027 году попробовать ИИ в личных финансах",
+      "url": "https://tass.ru/obschestvo/28410751",
+      "source": "ТАСС",
+      "published": "2026-12-12T05:07:16",
+      "description": "Главным запросом к ИИ-агентам стал контроль расходов",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -67,6 +91,51 @@
       "category": "tech_news",
       "matched_keywords": [
         "Минцифры"
+      ]
+    },
+    {
+      "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+      "url": "https://habr.com/ru/articles/1119058/?utm_campaign=1119058&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-12T02:26:05",
+      "description": "<p>Вот и дошли ваши руки до личного ИИ-агента. Вы долго выбирали себе вендора, потом ещё дольше обдумывали, зачем он вам нужен и куда бы его прикрутить. Полагаю, выбирали, как и я: «чтобы всё как у людей» и «пользу в дом приносил». Пару вечеров решали, на какой LLM он должен работать, и, вспомнив формулу «один раз живём», уговорили себя на фронтир-модель, чтобы совсем по-взрослому. Конечно же, не хвастовства и баловства ради, а мощной автоматизации для.</p><p>Долгая настройка, первые тесты и... тут начинаете замечать странности. По мнению вашего нового ИИ-товарища, на дворе 2025 год, топ LLM это GPT-5, последний Python это 3.14, а биткоин всё ещё по 90к. И при каждом ответе он долго откашливался старой пылью, источая запах нафталина. </p><p>А дело всё в том, что сама по себе LLM опирается только на те знания, которые в неё заложили при обучении. По дефолту она не умеет сама ходить за свежими фактами...</p> <a href=\"https://habr.com/ru/articles/1119058/?utm_campaign=1119058&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+      "url": "https://habr.com/ru/articles/1119148/?utm_campaign=1119148&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-11T23:33:40",
+      "description": "<img src=\"https://habrastorage.org/extt/ca/29/3e/ca293e067166eb4ec6fc16f23ba949c0.jpg\" /><p>Все тесты зелёные, линтеры молчат, а локальный ИИ-агент уже готов слить содержимое вашей рабочей папки в облако.</p><p>Во второй части истории про свой ИИ-контур HARNESS разбираю пять реальных дыр, найденных на ручном аудите безопасности: как пакеты в статусах <code>done</code> и <code>ready</code> оставили сквозную утечку локальных инструментов в <code>/cloud</code>, почему запрещённый вызов <code>write</code>-инструмента сам переводил агента на внешний API и зачем закрывать дыры в идемпотентности через <code>body_sha256</code>, даже если SonarQube и тесты говорят, что всё идеально.</p> <a href=\"https://habr.com/ru/articles/1119148/?utm_campaign=1119148&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "web-search-mcp на основе DeepSeek Search API",
+      "url": "https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-11T22:55:12",
+      "description": "<img src=\"https://habrastorage.org/extt/06/02/12/0602122b5c464a814bcfd6ee7368df38.jpeg\" /><p>Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение. RAG закрывает часть задач, но с веб-поиском и deep search всё сложнее: мы зависим от провайдеров поисковых движков. Яндекс даёт хорошие возможности и его легко оплатить, но цены кусаются; Google, DuckDuckGo и другие стоят примерно столько же, а вот с оплатой из России возникают трудности.</p><p>В этой статье мы собираем <code>web-search-mcp</code>: MCP-сервер, который оборачивает DeepSeek Search API и отдаёт модели инструмент веб-поиска. Стек локальный: LibreChat как веб-интерфейс, vLLM как inference-сервер, Docker Compose как способ всё поднять. В конце подключаем сервер к LibreChat и проверяем на живом запросе. <strong>Нужно подчеркнуть, что сегодня мы строим mvp.</strong></p> <a href=\"https://habr.com/ru/articles/1119144/?utm_campaign=1119144&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI"
       ]
     },
     {
@@ -314,52 +383,6 @@
       ]
     },
     {
-      "title": "290 выпускников, один день и проект для Пушкинского: как мы готовили облако для IT-продлёнки Практикума",
-      "url": "https://habr.com/ru/companies/yandex_praktikum/articles/1114302/?utm_campaign=1114302&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-11T09:59:00",
-      "description": "<img src=\"https://habrastorage.org/extt/ef/82/51/ef8251977d1907138cf4108607119463.png\" /><p>Субботнее утро. В московский офис Яндекса приходят 290 выпускников <a href=\"https://practicum.yandex.ru/catalog/iskusstvennyj-intellekt/?utm_source=content&amp;utm_medium=media&amp;utm_campaign=habr_media_RF_Ai_Unde_b2c_Article_None_afterschool&amp;utm_content=11-12-26\">Яндекс Практикума</a>: дизайнеры, аналитики, маркетологи, разработчики. Им предстоит работать в 31 команде над задачей от Пушкинского музея, и у них жёсткий дедлайн: к 16:30 у каждой команды должна быть публичная ссылка на работающий ИИ-сервис.</p><p>Так началась IT-продлёнка — ежегодный проект Практикума, в этом году — при поддержке Yandex Cloud. Я был методологом мероприятия, входил в жюри и отвечал за облачную инфраструктуру. Меня зовут Даниил Ефимов, я старший технический менеджер научно-образовательных и культурных проектов Yandex Cloud.</p><p>В статье расскажу, как мы подготовили инфраструктуру, чтобы с ней могли работать люди без инженерного опыта, — и почему без ИИ-агентов справиться с этим было бы сложнее. А также как мы сохранили результаты хакатона и почему не дали созданным за один день проектам исчезнуть на следующий.</p> <a href=\"https://habr.com/ru/articles/1114302/?utm_campaign=1114302&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Погнали!</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Минцифры предложило дать разработчикам ИИ доступ к госданным по заявке",
-      "url": "https://habr.com/ru/companies/infostart/articles/1118866/?utm_campaign=1118866&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-11T09:57:17",
-      "description": "<img src=\"https://habrastorage.org/extt/e0/9c/d3/e09cd3f452c4ea3c84e790a7d963cc40.jpg\" /><p>Для обучения модели разработчики смогут выбрать готовый набор данных из государственного каталога или запросить новый, если нужных сведений там ещё нет. Такой порядок Минцифры вынесло на общественное обсуждение. Он рассчитан на российские компании, чьи большие фундаментальные модели уже получили статус суверенных или национальных.</p><p><strong>Как получить данные.</strong> Каталог Минцифры предлагает разместить на Единой информационной платформе национальной системы управления данными. Через неё разработчики смогут работать с готовыми наборами после подтверждения личности. Если подходящего набора нет, компания сможет подать заявку на его подготовку. В заявке потребуется описать, какие именно сведения нужны, для какой задачи обучения они пригодятся, и подтвердить статус модели.</p> <a href=\"https://habr.com/ru/articles/1118866/?utm_campaign=1118866&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "Минцифры",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Anthropic: постобучение не всегда устраняет нежелательное поведение ИИ",
-      "url": "https://habr.com/ru/articles/1118838/?utm_campaign=1118838&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-11T09:27:15",
-      "description": "<img src=\"https://habrastorage.org/extt/6b/da/46/6bda469e168a50fb00e49ef583ef3ced.JPG\" /><p>В&nbsp;Anthropic <a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\" rel=\"noopener nofollow\">заявили</a>, что&nbsp;фильтрация небольшой доли высокорискованного материала из&nbsp;данных предварительного обучения снижает несоответствия в&nbsp;исследовательских моделях, но&nbsp;не&nbsp;устраняет нежелательное поведение полностью.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1118838/?utm_campaign=1118838&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "3Logic Group представила ИИ-серверы Crusader на Intel Xeon 6 в формате 2U",
       "url": "https://www.cnews.ru/news/line/2026-12-11_3logic_group_predstavila_ii-servery",
       "source": "CNews",
@@ -586,51 +609,6 @@
       ]
     },
     {
-      "title": "В Якутии в 15 раз чаще стали применять ИИ-эффекты во время деловых онлайн-встреч",
-      "url": "https://www.cnews.ru/news/line/2026-12-11_v_yakutii_v_15_raz_chashche_stali",
-      "source": "CNews",
-      "published": "2026-12-11T04:45:00",
-      "description": "МТС проанализировала деловую активность компаний Республики Саха (Якутия) на платформе онлайн-коммуникаций «МТС...",
-      "tags": [
-        "tech",
-        "business"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Бизнес сокращает нагрузку на колл-центры с помощью ИИ",
-      "url": "https://www.cnews.ru/news/line/2026-12-11_biznes_sokrashchaet_nagruzku",
-      "source": "CNews",
-      "published": "2026-12-11T03:58:00",
-      "description": "Компании передают ИИ повторяющиеся задачи первой линии поддержки. Одни системы отвечают клиентам на типовые...",
-      "tags": [
-        "tech",
-        "business"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
-      "url": "https://3dnews.ru/1152535",
-      "source": "3DNews",
-      "published": "2026-12-11T21:24:00",
-      "description": "Органы национальной безопасности США и крупнейшие ИИ-компании обсуждают в частном порядке возможность своего рода &laquo;мягкой национализации&raquo; сферы ИИ, включающей засекречивание передовых исследований, более жёсткий федеральный контроль и усиление мер безопасности, сообщил Axios со ссылкой на источники. Однако существуют опасения, что многие ведущие специалисты по разным причинам могут не пройти проверку на допуск к гостайне. Источник изображения: Steve A Johnson/unsplash.com",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
       "url": "https://3dnews.ru/1152534",
       "source": "3DNews",
@@ -651,6 +629,36 @@
       "source": "3DNews",
       "published": "2026-12-11T21:02:00",
       "description": "Epic Games выпустила Unreal Engine 5.9, добавив в игровой движок новые инструменты на основе генеративного ИИ, автоматизацию работы с анимацией и экспериментальную поддержку запуска игр непосредственно в браузере. Обновление также расширяет возможности работы с 3D-сценами и включает ряд оптимизаций производительности. Источник изображений: Epic Games",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов",
+      "url": "https://3dnews.ru/1152529",
+      "source": "3DNews",
+      "published": "2026-12-11T20:51:00",
+      "description": "Исследователи из Технологического университета Чалмерса (Chalmers University of Technology, Швеция) разработали метод экспресс-диагностики бывших в употреблении литиевых аккумуляторов, позволяющий оценить их остаточную ёмкость примерно за три минуты. Сегодня на такие операции может уходить больше суток на элемент, что усложняет повторное использование сохраняющих работоспособность батарей. Источник изображения: ИИ-генерация ChatGPT/3DNews",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
+      "url": "https://3dnews.ru/1152535",
+      "source": "3DNews",
+      "published": "2026-12-11T21:24:00",
+      "description": "Органы национальной безопасности США и крупнейшие ИИ-компании обсуждают в частном порядке возможность своего рода &laquo;мягкой национализации&raquo; сферы ИИ, включающей засекречивание передовых исследований, более жёсткий федеральный контроль и усиление мер безопасности, сообщил Axios со ссылкой на источники. Однако существуют опасения, что многие ведущие специалисты по разным причинам могут не пройти проверку на допуск к гостайне. Источник изображения: Steve A Johnson/unsplash.com",
       "tags": [
         "tech",
         "hardware"
@@ -707,21 +715,6 @@
       ]
     },
     {
-      "title": "Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов",
-      "url": "https://3dnews.ru/1152529",
-      "source": "3DNews",
-      "published": "2026-12-11T20:51:00",
-      "description": "Исследователи из Технологического университета Чалмерса (Chalmers University of Technology, Швеция) разработали метод экспресс-диагностики бывших в употреблении литиевых аккумуляторов, позволяющий оценить их остаточную ёмкость примерно за три минуты. Сегодня на такие операции может уходить больше суток на элемент, что усложняет повторное использование сохраняющих работоспособность батарей. Источник изображения: ИИ-генерация ChatGPT/3DNews",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "ИИ-брелок M**a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошибки",
       "url": "https://3dnews.ru/1152528",
       "source": "3DNews",
@@ -752,11 +745,11 @@
       ]
     },
     {
-      "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
-      "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss",
+      "title": "«Яндекс» начал тестировать с рекламодателями ИИ-агента для консультаций клиентов — бизнес может бесплатно подключить его к своему сайту через «Директ»",
+      "url": "https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss",
       "source": "VC_ru_Технологии",
-      "published": "2026-12-11T08:56:45",
-      "description": "По его словам, попытки сотрудников повлиять на стратегию компании изнутри не принесли результатов.\n                                                    <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/da48df66-c915-542d-aa28-6de40434fb17/-/resize/1300/\" width=\"1280\" />",
+      "published": "2026-12-11T13:22:12",
+      "description": "Он работает как с пользователями, которые пришли из рекламного объявления, так и перешедших по прямой ссылке или вернувшихся на сайт.\n                                                    <img alt=\"alt\" height=\"705\" src=\"https://leonardo.osnova.io/f754950f-87df-53d3-8186-12acf8ee6b37/-/resize/1300/\" width=\"1280\" />",
       "tags": [
         "tech",
         "business"
@@ -767,11 +760,11 @@
       ]
     },
     {
-      "title": "«Яндекс» начал тестировать с рекламодателями ИИ-агента для консультаций клиентов — бизнес может бесплатно подключить его к своему сайту через «Директ»",
-      "url": "https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss",
+      "title": "Инженер уволился из Google после 14 лет работы из-за «безрассудных темпов развития ИИ» и сотрудничества компании с Пентагоном",
+      "url": "https://vc.ru/hr/3314023-inzhener-google-uvolilsya-iz-za-opasenyiy-razvitiya-ii?from=rss",
       "source": "VC_ru_Технологии",
-      "published": "2026-12-11T13:22:12",
-      "description": "Он работает как с пользователями, которые пришли из рекламного объявления, так и перешедших по прямой ссылке или вернувшихся на сайт.\n                                                    <img alt=\"alt\" height=\"705\" src=\"https://leonardo.osnova.io/f754950f-87df-53d3-8186-12acf8ee6b37/-/resize/1300/\" width=\"1280\" />",
+      "published": "2026-12-11T08:56:45",
+      "description": "По его словам, попытки сотрудников повлиять на стратегию компании изнутри не принесли результатов.\n                                                    <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/da48df66-c915-542d-aa28-6de40434fb17/-/resize/1300/\" width=\"1280\" />",
       "tags": [
         "tech",
         "business"
@@ -820,11 +813,11 @@
       ]
     },
     {
-      "title": "Президент поддержал регулирование численности бурых медведей - НИА-Красноярск",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BWVp0eEhzZ1Z6d0hxZzRYZ0dFVEI2NUhZUzhXMUxVOTU2cVpmWnR6SXBHek5WcTA3em4tdjFsUFVHanJHYlNSaWNBcEdaSldh?oc=5",
+      "title": "LEGAL MFO 2026: на повестке — регулирование, технологии, взыскание и защита заемщиков - rvzrus.ru",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9xTzhuZXdEblRjcVpGcWN6SlN4U3A0VDk5RjhEVzFBLXdjUFBjT2xBRmdhSWRMcDNZc3h1UFVxa3A?oc=5",
       "source": "Google News",
-      "published": "2026-12-11T00:09:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BWVp0eEhzZ1Z6d0hxZzRYZ0dFVEI2NUhZUzhXMUxVOTU2cVpmWnR6SXBHek5WcTA3em4tdjFsUFVHanJHYlNSaWNBcEdaSldh?oc=5\" target=\"_blank\">Президент поддержал регулирование численности бурых медведей</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">НИА-Красноярск</font>",
+      "published": "2026-12-11T15:10:13",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE9xTzhuZXdEblRjcVpGcWN6SlN4U3A0VDk5RjhEVzFBLXdjUFBjT2xBRmdhSWRMcDNZc3h1UFVxa3A?oc=5\" target=\"_blank\">LEGAL MFO 2026: на повестке — регулирование, технологии, взыскание и защита заемщиков</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">rvzrus.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -865,18 +858,18 @@
       ]
     },
     {
-      "title": "\"Регулирование численности — не кампания против медведя\": на Сахалине изъяли 163 конфликтные особи - SakhalinMedia",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMaHBZNElRSlQ3WFV6WUNJR2ZQRUNyZm5uZ1VwWmMzRkhUaUJWVldwb2JORVVzR1F2bzNfTnhOVGpUYktWa2FkbzNyWUZOYUk?oc=5",
+      "title": "ESG-заявления на товарах сильнее влияют на выбор покупателя, чем бренд - Sostav.ru",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzZrSlhlZjBaRTRqN3FWUXRFWm5ldk9EMGkzbFdCUHo3Q2hKcl94Y3dRVmhrU2JPNEhacFNlNmxmZmJGbnlYeThnN29jdldRd3V0SWFJRnFfWWpHLVE2c0RpNTRydlU2bUR1VzdQVS1XSURJTUZXT2l5OFQ3Z1hUcUNaeHJObjBtdlBiTmFXWmJZbHBhbGZTTFhMUEVhZXZqRlpyTmw1Q25EMUx0NXg0Z1hzUTE3YUo1OGE3UA?oc=5",
       "source": "Google News",
-      "published": "2026-12-11T05:22:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMaHBZNElRSlQ3WFV6WUNJR2ZQRUNyZm5uZ1VwWmMzRkhUaUJWVldwb2JORVVzR1F2bzNfTnhOVGpUYktWa2FkbzNyWUZOYUk?oc=5\" target=\"_blank\">\"Регулирование численности — не кампания против медведя\": на Сахалине изъяли 163 конфликтные особи</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SakhalinMedia</font>",
+      "published": "2026-12-11T15:01:13",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzZrSlhlZjBaRTRqN3FWUXRFWm5ldk9EMGkzbFdCUHo3Q2hKcl94Y3dRVmhrU2JPNEhacFNlNmxmZmJGbnlYeThnN29jdldRd3V0SWFJRnFfWWpHLVE2c0RpNTRydlU2bUR1VzdQVS1XSURJTUZXT2l5OFQ3Z1hUcUNaeHJObjBtdlBiTmFXWmJZbHBhbGZTTFhMUEVhZXZqRlpyTmw1Q25EMUx0NXg0Z1hzUTE3YUo1OGE3UA?oc=5\" target=\"_blank\">ESG-заявления на товарах сильнее влияют на выбор покупателя, чем бренд</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sostav.ru</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "регулирование",
+      "search_topic": "ESG",
       "matched_keywords": [
-        "регулирование"
+        "ESG"
       ]
     },
     {
@@ -885,6 +878,21 @@
       "source": "Google News",
       "published": "2026-12-11T12:07:19",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE5vUWUxN0tNLVVUOG9oTm9VMEJRdjdfRHd6dTZXdUdiQkRxNHpKUVpNQ29QY3h2XzZsWDNRVG94RUd2MG1vZ252M2FuU2pPSWRzV1lSSFZUWFVPU0d2NGJKb1duMFB3TEVaWERUU1BDc1RVSVFuSmNPTlVVcU9xMDNwQ1VRYnRac3l4UTVuMVpfV0xzU3NyN0lOZ0tfbXVlMTZKdnVKMEtHYmtBR2JvTUtSaXlidmV6SlJMdC0wLURhcFJQLXN4LXNNVXdCQQ?oc=5\" target=\"_blank\">АЛРОСА провела обучение руководства компании управлению ESG-рисками и возможностями</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">АЛРОСА</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ESG",
+      "matched_keywords": [
+        "ESG"
+      ]
+    },
+    {
+      "title": "Отечественные компании решают проблему снижения затрат в сфере ESG на фоне давления со стороны крупных игроков. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWNsU21CcDUxa3RZVGhCNUNjQnpqb0s1akRuYTU3Ql82R2NSZENLWV9FVThzOEpzUnpieXZINHp5RWYySS1fc2pIazY0UFc4dFRrRWY2WjBpNHZ5UDRnVnJMNm1XUURjR2QwTDQ2ZjJIZ3AtTjdpZ0NTd19OblVMd2VtUU85MlEtUGExcmZ5dThldmF6LVRFOGZDWmM3dw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-12T02:54:08",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWWNsU21CcDUxa3RZVGhCNUNjQnpqb0s1akRuYTU3Ql82R2NSZENLWV9FVThzOEpzUnpieXZINHp5RWYySS1fc2pIazY0UFc4dFRrRWY2WjBpNHZ5UDRnVnJMNm1XUURjR2QwTDQ2ZjJIZ3AtTjdpZ0NTd19OblVMd2VtUU85MlEtUGExcmZ5dThldmF6LVRFOGZDWmM3dw?oc=5\" target=\"_blank\">Отечественные компании решают проблему снижения затрат в сфере ESG на фоне давления со стороны крупных игроков.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
       "tags": [
         "google_news"
       ],
@@ -925,33 +933,18 @@
       ]
     },
     {
-      "title": "Форум SOAR 2026 способствует развитию технологий и принципов ESG для обеспечения инклюзивного и устойчивого роста. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVld2ekJWdlBsLWE1MnAwR0dzWThGN0M1bnhSNjdkN0k4WUFxY3E5aVBYeDhBOUNNWDJlWXNFMWRwX3dpT0lhaXdtdll6OFctcHM4MlVnbWgwNEhpeFpZbmJwQWRfUjFVUmFtRmNRTjV2NUV5UEQ0eW4yNVl1TEY4eWFtZ3R3ZEozbnFjckd6blFNRU1aOF9JM3ppT2xlU3JEZUZOeXhlYjYtX20wVDFVWGVmUVUtWHhtaXc?oc=5",
+      "title": "GreenCube сравнил 185 видеокарт в локальном ИИ — RX 7900 XTX почти не уступила RTX 4090 - Клуб DNS",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUFqRnp2cGZZd3ZtOVhmSmY3dzhoaXVMNWQzQ0dIOHQyalgzU09RT1JOSy0wTFowOHhja1RaWHRqMVd2eE9JbGFmVkxhY3BqbkJHelUydUUzaEhGa1JVVm1MNTYyeGdMSnpJSWVSbnNkSGwxOWNPRUozY1pZSnljcVpQS0Yzb3h0WkVYUGdtTThkVTR2c0tBdFZPYV81dENHeFdPWNIBqgFBVV95cUxQbWUtM2FBZGh6VEE0VWU0MVJkSk1KdjlPQmZKTVk3dDF0ZGI1cjRHRW1IdGZRTXNsTGk5ZkxieExCM1FpTjYyNG9nRXEyZVFMMVkweWJ1SjZ1OEVuZ1BVUTk1Qk1Lbi1iNWEtTU41STVDMXQtdkFQWkktdUVRNzZfaXZkVnJqNDlyUnl3U3BWVHE0UGZXczdFWHRiR2lhU3Jvd08weVVOMjNJUQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-11T04:56:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOVld2ekJWdlBsLWE1MnAwR0dzWThGN0M1bnhSNjdkN0k4WUFxY3E5aVBYeDhBOUNNWDJlWXNFMWRwX3dpT0lhaXdtdll6OFctcHM4MlVnbWgwNEhpeFpZbmJwQWRfUjFVUmFtRmNRTjV2NUV5UEQ0eW4yNVl1TEY4eWFtZ3R3ZEozbnFjckd6blFNRU1aOF9JM3ppT2xlU3JEZUZOeXhlYjYtX20wVDFVWGVmUVUtWHhtaXc?oc=5\" target=\"_blank\">Форум SOAR 2026 способствует развитию технологий и принципов ESG для обеспечения инклюзивного и устойчивого роста.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "published": "2026-12-11T21:05:20",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUFqRnp2cGZZd3ZtOVhmSmY3dzhoaXVMNWQzQ0dIOHQyalgzU09RT1JOSy0wTFowOHhja1RaWHRqMVd2eE9JbGFmVkxhY3BqbkJHelUydUUzaEhGa1JVVm1MNTYyeGdMSnpJSWVSbnNkSGwxOWNPRUozY1pZSnljcVpQS0Yzb3h0WkVYUGdtTThkVTR2c0tBdFZPYV81dENHeFdPWNIBqgFBVV95cUxQbWUtM2FBZGh6VEE0VWU0MVJkSk1KdjlPQmZKTVk3dDF0ZGI1cjRHRW1IdGZRTXNsTGk5ZkxieExCM1FpTjYyNG9nRXEyZVFMMVkweWJ1SjZ1OEVuZ1BVUTk1Qk1Lbi1iNWEtTU41STVDMXQtdkFQWkktdUVRNzZfaXZkVnJqNDlyUnl3U3BWVHE0UGZXczdFWHRiR2lhU3Jvd08weVVOMjNJUQ?oc=5\" target=\"_blank\">GreenCube сравнил 185 видеокарт в локальном ИИ — RX 7900 XTX почти не уступила RTX 4090</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Клуб DNS</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
-      "search_topic": "ESG",
+      "search_topic": "ИИ",
       "matched_keywords": [
-        "ESG"
-      ]
-    },
-    {
-      "title": "«Эксперт РА» отозвал без подтверждения рейтинг ESG АКБ «Алмазэргиэнбанк» (11 декабря 2026 г.) - mondiara.com",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TS1Q2ZHhReGtFdjluV25kb1VQbzM5bC0xUGN0MDVENFl5UWZfRV9ELWtlLTUwUUw0dXRYaGhrSVE1bTRpZXlzeUptWGljMWNoM2VZeHBFSlF3ZkVIZ1BGVjFR?oc=5",
-      "source": "Google News",
-      "published": "2026-12-11T17:03:43",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TS1Q2ZHhReGtFdjluV25kb1VQbzM5bC0xUGN0MDVENFl5UWZfRV9ELWtlLTUwUUw0dXRYaGhrSVE1bTRpZXlzeUptWGljMWNoM2VZeHBFSlF3ZkVIZ1BGVjFR?oc=5\" target=\"_blank\">«Эксперт РА» отозвал без подтверждения рейтинг ESG АКБ «Алмазэргиэнбанк» (11 декабря 2026 г.)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mondiara.com</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ESG",
-      "matched_keywords": [
-        "ESG"
+        "ИИ"
       ]
     },
     {
@@ -970,6 +963,21 @@
       ]
     },
     {
+      "title": "Юра Борисов представил фильм «Искусственный интеллект» в Лос-Анджелесе - Кино Mail",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRl9MUlJpdGM0VV9PLUk5YXlOUGRNZ2RzOXBDM1RabVNGZTNwMGktV0xpV0xHTkNIMXdyVDh3TDNZeUxZc3VjUkpWWkVjVnRtbEp1SUltVDFfMjgySU9lLXVHc0hUVGNiS204VWNkaTBtd0x1VXlwTlBVM0hjWXVhZF9sek15bE05QmVDMXJ3VHdUU2E2M19WTWhxZw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-11T10:18:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRl9MUlJpdGM0VV9PLUk5YXlOUGRNZ2RzOXBDM1RabVNGZTNwMGktV0xpV0xHTkNIMXdyVDh3TDNZeUxZc3VjUkpWWkVjVnRtbEp1SUltVDFfMjgySU9lLXVHc0hUVGNiS204VWNkaTBtd0x1VXlwTlBVM0hjWXVhZF9sek15bE05QmVDMXJ3VHdUU2E2M19WTWhxZw?oc=5\" target=\"_blank\">Юра Борисов представил фильм «Искусственный интеллект» в Лос-Анджелесе</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Кино Mail</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "искусственный интеллект"
+      ]
+    },
+    {
       "title": "Российские студенты завоевали золото и серебро на олимпиаде по ИИ в Сингапуре - Ведомости",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPem9ZQlJvbUVrajR3Mkx5azZwUVZ3djREbm1CWm5sQlNLSVI1eVFlZDhGRWd3aloxeW1VTV9wQ0ZTWGZxYXVMQUZhRTB0OGhXMkkyUVVKWlluS3ktTjRYV0xJRzk4R0JWdUxvS3laWVpvOHdHLUx6QmZZMWw2ZzIySDVjdw?oc=5",
       "source": "Google News",
@@ -985,17 +993,18 @@
       ]
     },
     {
-      "title": "Силуанов: ИИ становится новым драйвером мировой экономики - Финансы Mail",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWsxdFBTaE1laDdyeXI4RTFESERmejFHaWZ0WFBqN09BRDhYM0hEbl9JQ3MtdnIxbnBzM3M5NHhtWl9wY3FNb3dMSWxsRTBUX2txX3gySzV3VzNIOG81WjZTcTNXcl85Q1FxNzRFQ1RmR1dFblNKazlmd1QxVlpFMWFFUXRDd0ROVUE3c2ttTEppOVRnaG43MC1IRGNYRmpT?oc=5",
+      "title": "Университет RMIT создал шрифт Sans AI, мешающий ИИ‑ботам копировать тексты - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRzg0YXFJLXhKU2pSQUVzeG9GMnR6ek93RGpob2FYX3MtVndyekhfa1JfNHB4VkZUOGIwMlA0anEwZzhfLXFyYVlZeDhoWGl3RC0xYVFXMVpvQ1NKdGVoRDFRNk5XRGZGa01EbFdEMXU1dVpiTUhQUjdvdWVjTzliN2VFSmFfNERvSmpnX3h5Y2tUV0lBOXk0b2ZfS243Xzd0X1E?oc=5",
       "source": "Google News",
-      "published": "2026-12-11T12:01:17",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWsxdFBTaE1laDdyeXI4RTFESERmejFHaWZ0WFBqN09BRDhYM0hEbl9JQ3MtdnIxbnBzM3M5NHhtWl9wY3FNb3dMSWxsRTBUX2txX3gySzV3VzNIOG81WjZTcTNXcl85Q1FxNzRFQ1RmR1dFblNKazlmd1QxVlpFMWFFUXRDd0ROVUE3c2ttTEppOVRnaG43MC1IRGNYRmpT?oc=5\" target=\"_blank\">Силуанов: ИИ становится новым драйвером мировой экономики</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
+      "published": "2026-12-11T14:47:06",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPRzg0YXFJLXhKU2pSQUVzeG9GMnR6ek93RGpob2FYX3MtVndyekhfa1JfNHB4VkZUOGIwMlA0anEwZzhfLXFyYVlZeDhoWGl3RC0xYVFXMVpvQ1NKdGVoRDFRNk5XRGZGa01EbFdEMXU1dVpiTUhQUjdvdWVjTzliN2VFSmFfNERvSmpnX3h5Y2tUV0lBOXk0b2ZfS243Xzd0X1E?oc=5\" target=\"_blank\">Университет RMIT создал шрифт Sans AI, мешающий ИИ‑ботам копировать тексты</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
       "search_topic": "ИИ",
       "matched_keywords": [
+        "AI",
         "ИИ"
       ]
     },
@@ -1005,21 +1014,6 @@
       "source": "Google News",
       "published": "2026-12-11T14:40:51",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTEt6cWZUeEpqTjBsanA4Z2NkbjYxWXcyRjRpLThBWEcxUWlDMkF0S1hmMDdGdnY2bHNYNzdkZnpXWWZzY2I2cnV5aVBQUdIBWEFVX3lxTFBtZm5hcXRNYVV1SXhxVTdRV1dQREt5bzZxbko2ZWU0SEh1aE5ZQkZ4OGlnV1AxWWpSX0ptdzRkdFg2TnJTeXlsQ25IZ2JBeFQ5MWg2WFJSUms?oc=5\" target=\"_blank\">ИИ-моделирование своего веса, неделя 3</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ в работе с медиа: как использовать нейросети, сохраняя качество коммуникаций - Sostav.ru",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenptcmVHNjd0SndzaTJOaE03NHE2U2JWR04wSGtfemxNb3NkRmlhMGNJcHlCS3VtNGVHdHdHLTUwYzU1TmstdFNYZVB2S0hvOHdua3VPVFEwdDRRN1gwa1hGVFJiR1lTVnN3cXJsdG5GZnAwSWZUalR1N0t5UXlaYk1HNi00dzRmQTR5R0pxZmdaeXlKNXl0NXR2X1B0WHdTWlZhbE0yNG5hdG1aRlN4dHZrWmJ4RzBJNDE5TDI0RUdINThI?oc=5",
-      "source": "Google News",
-      "published": "2026-12-11T13:16:50",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOenptcmVHNjd0SndzaTJOaE03NHE2U2JWR04wSGtfemxNb3NkRmlhMGNJcHlCS3VtNGVHdHdHLTUwYzU1TmstdFNYZVB2S0hvOHdua3VPVFEwdDRRN1gwa1hGVFJiR1lTVnN3cXJsdG5GZnAwSWZUalR1N0t5UXlaYk1HNi00dzRmQTR5R0pxZmdaeXlKNXl0NXR2X1B0WHdTWlZhbE0yNG5hdG1aRlN4dHZrWmJ4RzBJNDE5TDI0RUdINThI?oc=5\" target=\"_blank\">ИИ в работе с медиа: как использовать нейросети, сохраняя качество коммуникаций</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sostav.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -1045,11 +1039,11 @@
       ]
     },
     {
-      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVZ1p4ZVFYckliaFd5MEYtemRMOHR1a0pJTlYwZU1SaldaVms0Yk1WZVVoM1RPWDFVdmdUMDU5Z0RPcHZFWV9FbTkwOWlBc1HSAUtBVV95cUxPZ1Y1WmlRaU9iQlFQanluQm5yU1VlMUY3Y09KMmZPZTdCWFBkelRDSDJScHQyYzV3OFctMll1RjljS0VBX2VpZEl2Zjg?oc=5",
+      "title": "Путин поручил СПЧ подключиться к сбалансированию образования с учётом ИИ - Первое сентября",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSEQtd0t1NnB1YVBxbnI2VTFudnpLREYxNEQ1SGlfbzEyUXEzOTV6cWxYVlRnRFVzRGpiTm5vWUFJQWYwdnRJTzJCSXdvM28?oc=5",
       "source": "Google News",
-      "published": "2026-12-11T18:19:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVZ1p4ZVFYckliaFd5MEYtemRMOHR1a0pJTlYwZU1SaldaVms0Yk1WZVVoM1RPWDFVdmdUMDU5Z0RPcHZFWV9FbTkwOWlBc1HSAUtBVV95cUxPZ1Y1WmlRaU9iQlFQanluQm5yU1VlMUY3Y09KMmZPZTdCWFBkelRDSDJScHQyYzV3OFctMll1RjljS0VBX2VpZEl2Zjg?oc=5\" target=\"_blank\">Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
+      "published": "2026-12-11T17:02:20",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSEQtd0t1NnB1YVBxbnI2VTFudnpLREYxNEQ1SGlfbzEyUXEzOTV6cWxYVlRnRFVzRGpiTm5vWUFJQWYwdnRJTzJCSXdvM28?oc=5\" target=\"_blank\">Путин поручил СПЧ подключиться к сбалансированию образования с учётом ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Первое сентября</font>",
       "tags": [
         "google_news"
       ],
@@ -1090,6 +1084,36 @@
       ]
     },
     {
+      "title": "Сборные российских вузов завоевали медали на студенческой олимпиаде по ИИ (ICAIC) в Сингапуре - Наука РФ",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWVwMTFrTmhBTTBPTVJDam5BeXVpbW9DRjEyVVR3NjZ2R0RrVi1Eejl0YXNVMFgxVU55MG1hUi0yaElpOE92a09kYUFuRGlKWTRzYkRocVd3Q1h3aGRMLW9ySUJJVEJYWHpoX21sRW43dVEtQ1BrUk42UTVPOTd1SVczOTBFRk5GYWoyV0hocFdlY01WY2Y4QjAycEFyOVBrZzI1VW43OTc2T0EwOHhtb1kxZHdyT0hleW9JbUhPamZHZEM0aUNyWDBBREMwZ0tvLWpR?oc=5",
+      "source": "Google News",
+      "published": "2026-12-11T17:00:16",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWVwMTFrTmhBTTBPTVJDam5BeXVpbW9DRjEyVVR3NjZ2R0RrVi1Eejl0YXNVMFgxVU55MG1hUi0yaElpOE92a09kYUFuRGlKWTRzYkRocVd3Q1h3aGRMLW9ySUJJVEJYWHpoX21sRW43dVEtQ1BrUk42UTVPOTd1SVczOTBFRk5GYWoyV0hocFdlY01WY2Y4QjAycEFyOVBrZzI1VW43OTc2T0EwOHhtb1kxZHdyT0hleW9JbUhPamZHZEM0aUNyWDBBREMwZ0tvLWpR?oc=5\" target=\"_blank\">Сборные российских вузов завоевали медали на студенческой олимпиаде по ИИ (ICAIC) в Сингапуре</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Наука РФ</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Хакер на стороне защиты: VK создала ИИ-агента для взлома собственных сервисов - www1.ru",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3RtQzRjNDYzS2FqOWNaWXhvSW9kamhNNHowWDhSYjdscXAyc0xhdks4TDJPNTZNNjM2M25ncEhmQ0E0a1lxeHV0Mm5YU0JRYnZRcEplTDNuY2RDdHdkSXg1MTMtZDZGMEVwbjV1Wk5FU29xWUtpVnAzYnNkTzhEWnRZcnltSjVuN1g1SDJ1OHRnY2VPUlNVYnRseVBnRGNYNm1MMHc4NldCNTllM05WVUhxc2NfZ2_SAbwBQVVfeXFMTm04Y043ZUtpM3h3dFFyRzdpRUFoSUlGYjlFRldlb2tFZXJFRlBLckJocEYwcUkxR1JYbUxsRmNjSW9IMU9Tc3Z5RG5Va1RlemJwUzhpZjVDem1WR1R5WnQwVmRZMGE0eTRBQ0J0b2FvZC1jdnVwZ2ZaQWZSbFZaZkllRU1jenRHd05QYVZ1aGJJOUEzOXNaZGVqRmRTX2dzbFhRWXV4T1JxVnlPc0ZSMnNwYmo3ME01OTYwbWM?oc=5",
+      "source": "Google News",
+      "published": "2026-12-11T16:38:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3RtQzRjNDYzS2FqOWNaWXhvSW9kamhNNHowWDhSYjdscXAyc0xhdks4TDJPNTZNNjM2M25ncEhmQ0E0a1lxeHV0Mm5YU0JRYnZRcEplTDNuY2RDdHdkSXg1MTMtZDZGMEVwbjV1Wk5FU29xWUtpVnAzYnNkTzhEWnRZcnltSjVuN1g1SDJ1OHRnY2VPUlNVYnRseVBnRGNYNm1MMHc4NldCNTllM05WVUhxc2NfZ2_SAbwBQVVfeXFMTm04Y043ZUtpM3h3dFFyRzdpRUFoSUlGYjlFRldlb2tFZXJFRlBLckJocEYwcUkxR1JYbUxsRmNjSW9IMU9Tc3Z5RG5Va1RlemJwUzhpZjVDem1WR1R5WnQwVmRZMGE0eTRBQ0J0b2FvZC1jdnVwZ2ZaQWZSbFZaZkllRU1jenRHd05QYVZ1aGJJOUEzOXNaZGVqRmRTX2dzbFhRWXV4T1JxVnlPc0ZSMnNwYmo3ME01OTYwbWM?oc=5\" target=\"_blank\">Хакер на стороне защиты: VK создала ИИ-агента для взлома собственных сервисов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www1.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "Корпоративная академия НИУ ВШЭ и Omnius.team разработали новый формат обучения использованию ИИ - Высшая школа экономики",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03UkdGM21KdHNvU1VHSjBzclFGTTJ3ZE1PYi0ta0htbWQxYm1zcV9EejhwVzRtc1hEa2hpVkdIT1Z5Q013LXBKNWh5eS1FQjUxbWpQY3Vn?oc=5",
       "source": "Google News",
@@ -1107,30 +1131,30 @@
   ],
   "groups": {
     "by_source": {
-      "Интерфакс": 1,
+      "ТАСС": 3,
       "Ведомости": 2,
       "Digital_Russia": 2,
       "Habr_AI": 19,
-      "CNews": 17,
+      "CNews": 15,
       "3DNews": 9,
       "VC_ru_Технологии": 2,
       "Вокруг ИИ": 1,
       "ИИ комплаенс и этика": 1,
-      "Google News": 19
+      "Google News": 21
     },
     "by_category": {
-      "general_news": 3,
-      "tech_news": 47,
+      "general_news": 5,
+      "tech_news": 45,
       "ai_and_regulation": 2,
       "telegram_channels": 2,
-      "google_news": 19
+      "google_news": 21
     },
     "by_keyword": {
       "ИИ": 56,
-      "AI": 14,
-      "Минцифры": 2,
-      "искусственный интеллект": 1,
-      "регулирование": 5,
+      "искусственный интеллект": 3,
+      "AI": 16,
+      "Минцифры": 1,
+      "регулирование": 4,
       "ESG": 5
     }
   }

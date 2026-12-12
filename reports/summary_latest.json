@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-12_01-27",
-  "total_articles": 73,
+  "timestamp": "2026-12-12_08-53",
+  "total_articles": 75,
   "sources": {
-    "Интерфакс": 1,
+    "ТАСС": 3,
     "Ведомости": 2,
     "Digital_Russia": 2,
     "Habr_AI": 19,
-    "CNews": 17,
+    "CNews": 15,
     "3DNews": 9,
     "VC_ru_Технологии": 2,
     "Вокруг ИИ": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 19
+    "Google News": 21
   },
   "top_keywords": [
     [
@@ -20,26 +20,68 @@
     ],
     [
       "AI",
-      14
-    ],
-    [
-      "регулирование",
-      5
+      16
     ],
     [
       "ESG",
       5
     ],
     [
-      "Минцифры",
-      2
+      "регулирование",
+      4
     ],
     [
       "искусственный интеллект",
+      3
+    ],
+    [
+      "Минцифры",
       1
     ]
   ],
   "recent_headlines": [
+    {
+      "title": "Эксперт Храмов рассказал о рисках для врачей при работе с ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28410739",
+      "published": "2026-12-12T05:11:52"
+    },
+    {
+      "title": "Моди заявил о завершении работы Индии и Канады над торговым соглашением",
+      "source": "ТАСС",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28410763",
+      "published": "2026-12-12T05:10:52"
+    },
+    {
+      "title": "Сбер: более четверти россиян хотят в 2027 году попробовать ИИ в личных финансах",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28410751",
+      "published": "2026-12-12T05:07:16"
+    },
+    {
+      "title": "Отечественные компании решают проблему снижения затрат в сфере ESG на фоне давления со стороны крупных игроков. - Vietnam.vn",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWNsU21CcDUxa3RZVGhCNUNjQnpqb0s1akRuYTU3Ql82R2NSZENLWV9FVThzOEpzUnpieXZINHp5RWYySS1fc2pIazY0UFc4dFRrRWY2WjBpNHZ5UDRnVnJMNm1XUURjR2QwTDQ2ZjJIZ3AtTjdpZ0NTd19OblVMd2VtUU85MlEtUGExcmZ5dThldmF6LVRFOGZDWmM3dw?oc=5",
+      "published": "2026-12-12T02:54:08"
+    },
+    {
+      "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1119058/?utm_campaign=1119058&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-12T02:26:05"
+    },
+    {
+      "title": "Сказ о том, как дыра жила между done и ready, или как я устроил аудит безопасности своему ИИ-раннеру",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1119148/?utm_campaign=1119148&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-11T23:33:40"
+    },
+    {
+      "title": "web-search-mcp на основе DeepSeek Search API",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-11T22:55:12"
+    },
     {
       "title": "IBM впервые заговорила о прибыльных квантовых вычислениях — $30 млрд в год уже через десять лет",
       "source": "3DNews",
@@ -57,48 +99,6 @@
       "source": "3DNews",
       "url": "https://3dnews.ru/1152534",
       "published": "2026-12-11T21:06:00"
-    },
-    {
-      "title": "Вышел Unreal Engine 5.9: движок напичкали ИИ и добавили запуск игр в браузере",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152532",
-      "published": "2026-12-11T21:02:00"
-    },
-    {
-      "title": "Три минуты вместо суток: учёные придумали, как быстро проверять настоящую ёмкость б/у аккумуляторов",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152529",
-      "published": "2026-12-11T20:51:00"
-    },
-    {
-      "title": "«Я не думаю, что они разбираются в ИИ» — глава Anthropic усомнился в адекватности Хуанга и Цукерберга",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152505",
-      "published": "2026-12-11T19:41:00"
-    },
-    {
-      "title": "ИИ-брелок M**a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошибки",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152528",
-      "published": "2026-12-11T18:57:00"
-    },
-    {
-      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/russia/1135113",
-      "published": "2026-12-11T18:19:00"
-    },
-    {
-      "title": "Команды российских вузов завоевали золото и серебро на студенческой олимпиаде по ИИ в Сингапуре - Интерфакс",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVZ1p4ZVFYckliaFd5MEYtemRMOHR1a0pJTlYwZU1SaldaVms0Yk1WZVVoM1RPWDFVdmdUMDU5Z0RPcHZFWV9FbTkwOWlBc1HSAUtBVV95cUxPZ1Y1WmlRaU9iQlFQanluQm5yU1VlMUY3Y09KMmZPZTdCWFBkelRDSDJScHQyYzV3OFctMll1RjljS0VBX2VpZEl2Zjg?oc=5",
-      "published": "2026-12-11T18:19:00"
-    },
-    {
-      "title": "Опыты с AI Halo — часть 2",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1100320/?utm_campaign=1100320&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-11T18:09:56"
     }
   ]
 }
