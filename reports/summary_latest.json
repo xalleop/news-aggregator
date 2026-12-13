@@ -1,32 +1,68 @@
 {
-  "timestamp": "2026-12-13_00-05",
-  "total_articles": 49,
+  "timestamp": "2026-12-13_07-28",
+  "total_articles": 42,
   "sources": {
-    "ТАСС": 1,
+    "ТАСС": 3,
     "Ведомости": 2,
-    "Habr_AI": 17,
-    "3DNews": 11,
-    "Google News": 18
+    "Habr_AI": 14,
+    "3DNews": 8,
+    "Google News": 15
   },
   "top_keywords": [
     [
       "ИИ",
-      41
+      36
     ],
     [
       "AI",
-      5
-    ],
-    [
-      "ESG",
       4
     ],
     [
       "искусственный интеллект",
-      1
+      3
+    ],
+    [
+      "ESG",
+      3
     ]
   ],
   "recent_headlines": [
+    {
+      "title": "Решение принимает человек: что можно делегировать ИИ в учебном процессе - Омск Здесь",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DX2hmY0U2YnhyVHJreENpcmtpeEpKUENWRjNfN1NGUERjMG5oWUdpazhtVFJodmZIcFVJTzZxMlZkcThSQ2ZQOGg1TlJwZ1nSAVRBVV95cUxPc1hUVmZVRmk0LW5fNGpCSVI1UVY2MG5MQzhGVjdGLW9SeU54YlRUWGZoczRCY09yZ3hfLXBYOThlMUdLRDJ0dUFzU1MyMlhhQjZWdVg?oc=5",
+      "published": "2026-12-13T04:17:00"
+    },
+    {
+      "title": "Глава Anthropic Амодеи предложил объединить все ИИ-компании в одну структуру - BFM.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HOWNoZDRfekZUOHlpNnhocU8waDlDRGZCZzdEbHh1ZjJUb3JmRUVWR3FFckFraWdSY2cteHhWeThLWkJx0gFKQVVfeXFMT0tnZkRCLUI4cjhpSjZDdUVSc3hQY1VvMU9HYWV1QjZLYmsxX1FoWDRRTmQ5X3p6X0FXcFA2RTRYODhZdDduQ3BRdUE?oc=5",
+      "published": "2026-12-13T03:34:42"
+    },
+    {
+      "title": "В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт - iXBT.com",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOURIZU83cG5EVjZCZlJpRXYzQ3RjQ1pZN1d1dVF5SGZjd1VxbFRnLXdDdkN5dE94czMzMll1YWota2dPZzBZRU5VNGFUVHVSX3F5b0VlZmdxc0l3Ym5ack05NzU1clZPVkp1OHJ4Z0R3eHpIYmwyOTJxSE94M3B1eWtPT25qa3VxU0dLLWw5OFpMNzduN005QjdzdWxWdzVkUjFj0gGoAUFVX3lxTE5EYkFqMEJEU2tRdV9hTXZ0bkQ0c2VId2pwc3hNejJIWVpaOWJPbDRNN3I1am4wVHBJS0F1RXJjVVdpN2dGSmxPWUZUMzRhNDYwWlhlQVhmNWlaLUoxMG1qVFZBTGFxb1FxdkRDelFycTRuLXByR3NHMTdCaFl0WnBTZlZvbFIyUUZZelQyUklGR2VEUFNiSnN1R3pZOTRGVGRhQVNidmY0cw?oc=5",
+      "published": "2026-12-13T01:40:00"
+    },
+    {
+      "title": "В Якутии начали готовить технико-экономическое обоснование будущего ИИ-дата-центра",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28412123",
+      "published": "2026-12-13T00:59:34"
+    },
+    {
+      "title": "В МВД рассказали о роли ИИ в мошеннических схемах",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28412097",
+      "published": "2026-12-13T00:02:05"
+    },
+    {
+      "title": "Вэнс предупредил об угрозе роста общественного недовольства из-за внедрения ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28412083",
+      "published": "2026-12-12T23:14:18"
+    },
     {
       "title": "В SK Group считают, что дефицит памяти дополнительно подстегнут ИИ-агенты и человекоподобные роботы",
       "source": "3DNews",
@@ -46,46 +82,10 @@
       "published": "2026-12-12T19:16:00"
     },
     {
-      "title": "Учителя Татарстана смогут сэкономить до 30% времени на ИИ-проверке тетрадей - evening-kazan",
+      "title": "ИИ-агенты и гуманоидные роботы усугубят дефицит чипов памяти — SK Hynix - Клуб DNS",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjJ2MHlpbTdWUVVwcWhNcW1zREpRMmhhdUdaX05QRGVtblNraXB5VUlmQmxmWEh5VHl5T3JyNmZjcVhPdlNVU2U1QnlZOWUzYW82SEh6cWJUa0lqZm9MQjFMWXpudDMtMHI0QVc1N2VkRE9IR3h2ZXBpa1NVQnVDV3c0RHVGMGpxemhERTUxbEhNMGpHREVvMXYyMDNqaDlrM2dWOGdIRUFZUWNYQW1xT2F5WkphSVpTN0Q0dEh30gHDAUFVX3lxTFBIOFZwSlFGQmJRdnNFaUp0el84RzEyVmVuOTR3SUM2THlKdzNNM1pkQk1kRVBGMkxkYUIxbWp6TkFJZGZaUGp5MlBDYXpvVTdKWEtnWVAzVVRPYndEeTRPdkYtRnA2d2x2cHh6NFhjdHBLQnZxbGdXb1dTcTM1OHBXZEFvVXJsZFBfSDRZelNGdkh4N2FmMkNBRmtBMEtwX05MYmcyVzdKZDlXSk43VFhpSzFQek1Gc0J6cjJ1SU1BcEVvZw?oc=5",
-      "published": "2026-12-12T19:00:00"
-    },
-    {
-      "title": "Захарова рассказала, как ИИ-Марию учили отвечать на вопрос о Крыме",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28411889",
-      "published": "2026-12-12T18:37:53"
-    },
-    {
-      "title": "Кремний проектирует кремний – ИИ взялся за создание чипа по образу человеческого мозга - SecurityLab.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhV1JjeDBuNHNBU18xanNNSkpaWGFJSzIxdUU0TWF0OGlycWUtLWVCYkZOaFVTRTNueUFobDRablZnRnQ3cmVCTGZGU3phUU9uQlJ5Qg?oc=5",
-      "published": "2026-12-12T17:05:53"
-    },
-    {
-      "title": "Книги-клоны, созданные ИИ, заполонили Amazon - BeInCrypto",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMDY4VWtDZ3B4VW9ON09pOFNEZklCX05oVy1NNWZTQUVwM2RITVpSVm8wanF0d3pJMTVpcjJaQ0E0OGtmWG9UQi1uVkRDV2xQZ1N0Mk1HRTQ0YUFf?oc=5",
-      "published": "2026-12-12T17:00:00"
-    },
-    {
-      "title": "Не Neuralese, не Humanese, не Modelese, а MAIHese",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1119266/?utm_campaign=1119266&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-12T16:42:46"
-    },
-    {
-      "title": "Глава Antropic прокомментировал идею о слиянии ИИ-компаний в одну - ВФокусе Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGU4a2ZHaXl5QXJrbjdpS2hjNWlKcTRLdFdzSUZLemxUZXhWVUJ2elBLblhfX2M4QlVqaEVDc3JMU29JUzlJU2ZnTjR4TGNiTGFLWHlwZ0hQaU9iUTZzNHNqQU05NVhaYVNtb1pzdldYR0xVQmxsc1ZMcmNtNndmdUtaYnRnN3VybkZWcE5ZWnl3NHhieXdRVG85bGc4VUNoM2c?oc=5",
-      "published": "2026-12-12T16:33:24"
-    },
-    {
-      "title": "ИИ ускорит разработку Российской орбитальной станции — её развёртывание начнётся в 2028 году - RB.RU",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkZIVTMwVmNIOTBXZTRkaUwxSjVZOTAyUmdfZmFPcHVDZmtldVFZdTFKWmNVODJwUnRydUFjWmllUTEzZnlUUE1kbk5mYzI2ejJ6Ty1GaXBKYXk1dVFGV2Y1RVg0cmJESTVod3JmUnN5czBIbHpWeEhxTEtWZ2xJZnBoWjBMaVFodVhmSUdBQlRjd3RCWXRXZUhVWGtKdXRJdjVBbnlGSlVoX0w3dmQ2MXRCcEM?oc=5",
-      "published": "2026-12-12T16:00:00"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZl8zbzFZRWlxNzFBTWJKWFJfV2J6d2lMTU1yVTJUOC1RajF5SzFTNUh6c1pLQXlId25adHF1SEwxMVduaXpSeGNrcUE3TGM1eTc4Z214ZTJ6N0JyNmpPSnJpejJKcURjXzR1OG8tekVvTzVOMUFaSVJvdDI3elZoMzRkbTh0TFFtNmFwMzlFWWwxSzFYdEg5eUQzbjNIaDdFZVQ5akdaakhNVENrT3fSAbMBQVVfeXFMUEwyUXhIYnQtQjZraUpTVWE0R2laZUYwUDRMbVU4dDhoYjZYVUlySV9uLXQxR25Yb3BhUDBSeEd6emgwRVZpRjVWUHRwSGRySnZtY0Y2NnFZbTYtUHlJSnphaDk3T1Rxb2pJZi1RV01DTF9iX1BpZkcyM0Vzak1mU05sRmM5QzdvV091cWktVDJ1N0tXdTBvbVJPOGE1bGpVY1NtLTFXa19Fa3NFQ0JoRTBjT0E?oc=5",
+      "published": "2026-12-12T18:12:05"
     }
   ]
 }
