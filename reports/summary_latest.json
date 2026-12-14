@@ -1,19 +1,20 @@
 {
-  "timestamp": "2026-12-14_06-47",
-  "total_articles": 46,
+  "timestamp": "2026-12-14_11-13",
+  "total_articles": 67,
   "sources": {
-    "ТАСС": 1,
+    "ТАСС": 3,
     "Коммерсантъ": 1,
-    "Ведомости": 1,
-    "Habr_AI": 14,
+    "Ведомости": 3,
+    "Habr_AI": 20,
     "iXBT": 1,
-    "3DNews": 7,
-    "Google News": 21
+    "CNews": 6,
+    "3DNews": 8,
+    "Google News": 25
   },
   "top_keywords": [
     [
       "ИИ",
-      39
+      58
     ],
     [
       "AI",
@@ -25,73 +26,77 @@
     ],
     [
       "Минцифры",
-      1
+      3
+    ],
+    [
+      "искусственный интеллект",
+      2
     ],
     [
       "регулирование",
-      1
+      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Анна Кулашова: «ИИ может быть опасен, но наиболее опасен — человек - oboz.info",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYS1vbGtWN21SOEQ2TW5WVm5iTHp5S3VxeFNEWUM2WXB4d1VaMURRbGYzVWpqMk1wRjV2WWZCMl9DQ3lXNG12ZzhzWXU5cVptck9COWVGbzZ1dHZQTS1XTUdlWUFObk95WEZxNW1SQmtHWW11VW1oT2VGLXNhSlV5WEFidTc2dHJtWFE?oc=5",
-      "published": "2026-12-14T03:38:18"
+      "title": "ВТБ: почти половина опрошенных пользователей применяет ИИ для поиска скидок",
+      "source": "Ведомости",
+      "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420527-poiska-skidok",
+      "published": "2026-12-14T08:10:29"
     },
     {
-      "title": "Опрошенные россияне рассказали, за какую сумму дали бы ИИ-рекламе свой голос",
+      "title": "ВТБ: почти половина опрошенных пользователей применяет ИИ для поиска скидок - Ведомости",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MYkF3cXFPSHpZRWF0Ti1BelA1Nm1IdW10Z19Id3ByU05nVzJsN3c5SW9EQnlYcXBRbV9SRkozaUF5QWpVUXN4Sy1aWndDSWlKM1BuV0ZrR2EwY2xRRDViYXItSmJocC1qODV4YXM2dVhpczdFZnlmaU1qVmthUQ?oc=5",
+      "published": "2026-12-14T08:10:29"
+    },
+    {
+      "title": "Ученые РФ впервые проследили за тем, как нейросети договариваются друг с другом",
       "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28413611",
-      "published": "2026-12-14T03:18:09"
+      "url": "https://tass.ru/nauka/28414357",
+      "published": "2026-12-14T08:04:18"
     },
     {
-      "title": "Спрос на сотрудников со знанием ИИ вырос на 63% за год - Tomsk.ru",
+      "title": "НРА подтвердило ESG-рейтинг ПАО «Сбербанк» (14 декабря 2026 г.) - mondiara.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlF1WnRfQzZpd3VlVm91YnV1enNWNzM0WVUwb3JSdkpXLUF1Z3VnWWVkWG5KYUFOck1yZ19TaTRSenhseG9RSzJGeDJ3VXUzSnl0aFRIYzR3OXhxLVdaMXVXaUo2NUxncngxVjFzTTM3dXJFcUY2UExmUkppNi0ydFFfOHdqWGhjYzFUQ0VUN1lveF8zUnc?oc=5",
-      "published": "2026-12-14T03:03:00"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kYUVPUkNTc0lESS1LZmhUNlBPa2Z4YjlCdUVWMEdzSDlFNUllZnZ5R1c4MkU2TG1MMDBRYW9Nb3QwZUhOTTUyTlF5THRRMEUyd3ZDV3psSnJSLVEzRDJJMXJn?oc=5",
+      "published": "2026-12-14T08:03:33"
     },
     {
-      "title": "Компания Home Credit входит в Топ-100 самых устойчивых компаний на протяжении 5 лет подряд: путь от приверженности принципам ESG к их внедрению. - Vietnam.vn",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFhPTUdjTU1YMGhNXzZfalhVMU93bDFBZ294ZVhtVVNQTTVnMGFxbzZzZUdLUlRfYXpla2NiWnFVQkhYbTBqUHdwel81ODRXeXRWTmQxQjBoM0h2OFNIYXMzc1BfeUE4UGpFT1JYREVGdmFDbTB5OGo2cFVydkhlSVY5OFBaSlpVcUw4NzU4c0gyZDNkTnlRczhwbDdDaDgwU2FodGhnOG5RWThrejN0d1I3M0w3UEhyM2Fzd1Jn?oc=5",
-      "published": "2026-12-14T02:52:13"
+      "title": "Полигон для ИИ-агента изнутри: изоляция, faketime, метрики и ночные прогоны",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/bitrix/articles/1119622/?utm_campaign=1119622&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-14T08:00:45"
     },
     {
-      "title": "Форум по ESG во Вьетнаме 2026: Использование возможностей – как обеспечить рост? - Vietnam.vn",
+      "title": "Дагестанец вошел в семерку лучших на мировом хакатоне по ИИ от Nvidia - РИА Дагестан",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUdoSGdqNUZma3BYNE9Fc3pLR1doSmZpTUZPQkVROFRVb00xSGpTVTU3UmJOdllaVHkyemNPRkFkQnZYckxtbnZ5LXpWd09pMXpsR05OdGtmVUJVWUxnM0RJN2pTTk1DLXNRWlZHZjRlQ1BYSDI4VERkMXI1VnBWYmV4dHQwSkppLXAwc3c5YnlxclVINmtjNG1B?oc=5",
-      "published": "2026-12-14T02:37:10"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbklBNGZ1dktyb0FSR0NhbUVQUEtJNXFNTkZOMUFPZ193dXB5VHplN2hrVEdPQXd3bXRvQTBwdkxLQmdmVTIyMTk1azd4b0ItNm8yN0Z5bzl2U0lWbDJGM0Y0NW12S2tXck1IR3lXM3hEQlNVNVUtV2pGMHU3S1hJbDFhWUFvelZZOGM1Nm1Raml1YzZEMG91aG5VT29ITXJyQWl3aTlkTG95OU00OWNRcA?oc=5",
+      "published": "2026-12-14T08:00:00"
     },
     {
-      "title": "Saba Capital продала акции BlackRock ESG Capital на $1,56 млн - Investing.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QlVncld3ell0Mm0zcUxFZXhhcHZtZldTWl9oZ2IwMzVVSEtTYWgxRE9oQ1RQRm5ZZ2JLNEtOOGdoWjlkTWg3TC1IbUVwaWVXUXpUWFlSLVZZZDd2aG9mdm0wRENiUmtzbmNvU1V5eTZYbHM2bVRyNGJDRQ?oc=5",
-      "published": "2026-12-14T00:16:00"
+      "title": "Требования к ИИ-системам, атаки на LLM и ML, теневой ИИ. Смотрите записи вебинаров",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/swordfish_security/articles/1119734/?utm_campaign=1119734&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-14T07:57:47"
     },
     {
-      "title": "ESG-заявления на товарах сильнее влияют на выбор покупателя, чем бренд - исследование Better - E-pepper",
+      "title": "Требования к ИИ-системам, атаки на LLM и ML, теневой ИИ. Смотрите записи вебинаров - Хабр",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU01GQzYyTk41Y1lhV2pUZ1VEaFVCcUx2UVBqVTNJenlpcHF6NkNwRmc5UnZlU1FzYU1PRFljNkc1LXFjTjhha3ZzUUJfbG9FeWdjcFFoU1RBYW9zTWRQaE90YmY5Y0VhV3JhT3puSGo1MnJSYVVTN1R3aWxrMkJtQ2RYdUNjM2p4b3hhU05GSnVMTGgwU25pWFZJY2NNUnFqeVVoU3AwYmNhRGlnRDdCVFdUT0JWOXgwQTREdU9yTHg3YWs?oc=5",
-      "published": "2026-12-13T23:56:44"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rcUFwS3lUSEM1U2RMT3d2UUVibi14bE9Rcm05WFEyN3lMR19ZREV4NFA2eHZ5M0ZiVW1fT0ZpX1JHZVR2TVNfWVZNaDdqUFJBLXg3T0wyVUhCSENPcTdoY1BQRV9jUFBibnFFSWJjTWNvbmlW0gFYQVVfeXFMT1lYYkNCS2JudmhwOHJPWEFNOFpqRjV5MTh3ZkNiSE5jbFd3cEYyb2RDMGRkaGlrdEx6ZFlDRGttR3FSd29nWG1TajdLUGt2dXBkRUY0THo5ZA?oc=5",
+      "published": "2026-12-14T07:57:47"
     },
     {
-      "title": "Рост онлайн-консультаций, ИИ-помощники и новые сценарии: итоги и прогнозы рынка телемедицины - ComNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY2lfRVc3TkFOcTFVMmRGRkh6Y2liRnJiTmppWVZXZHE1LVZNaVM5Q21ZNTVhZ3pkcHpnV0lhRmVVTjdmSjZIdUNIVmtnQ29oandqU1Jad3NCbHhiSTV0RllWRXFSeGhWWWFmWjdCV3lBdzh6RS1KTWYxZHA2a3hvUGpaZWc3SzJla2w4WFd1NUkxakpsSTAtTnFraGswLTg0SlpBSFlScVUzVklUSFVKZ2F4NC1BcXdTYjBDWnQzN1JNSmNWa1NHakx2U2xpSmh6VzhoQ24tSHdiUUxCSGlSSnRqNUNybl9sOEE?oc=5",
-      "published": "2026-12-13T23:33:47"
+      "title": "Южноуральский бизнес в полтора раза чаще внедряет ИИ-инструменты в деловое общение",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-14_yuzhnouralskij_biznes_v_poltora",
+      "published": "2026-12-14T07:57:00"
     },
     {
-      "title": "Минфин и ЦБ готовят постоянное регулирование партнерского финансирования - Челны-ТВ",
+      "title": "Джеффри Хинтон предупредил о риске ликвидации крупных банков из-за ИИ: кибератаки нейросетей - Финансы Mail",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0dLOUh2c1VXZ2Q4eGZhRm5WU0RBMFRQU1hvdzFpcDFyaGo2aDFNQTlVX1gyM2txV2xjTmpkYXFRNTlIRWRCb0ZCNHVjWVhyYnRrcDBlc09PTUhuSWRSOVZvOVBQYW1KYXE1NDZhaWp4ekxGeEMzQk5aNGprVXFLOE9DT2FDeExNQnN1eVJDMGpyODlSQ0E0YmcyMWNONWpNNF9hakduZ2FlTE5PeWFQaUJoeWtMM01a?oc=5",
-      "published": "2026-12-13T22:36:27"
-    },
-    {
-      "title": "Qwen4-35B-A3B сравнили с пятью модификациями в локальном ИИ — меньше рассуждений, вчетверо быстрее - Клуб DNS",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG9oM1ZjMlFkbXB5d0UyTUJjYUtjN0U1d0tEdjMwcmtGeE1GRHpMVE9vbm9LOG82MzQ2SUFZQjVqdHJGanU5VTVCNDBrS1BZWjU2ejZtdFNjYlFITm4tNGdYQlljVVhZZUZmeVlXY3dtVTNQTWZGSE5sM05ZVnA2NVMwMmxsMWYyNGJRdE0yMjBZVnhTb0IxYUVWMjNNVFhXV2x5WGZB0gGrAUFVX3lxTE1sME8tX0dBaFY0UjFWMmw3NTFzWlhsMHR6UkN3bFh6VGV6anpGV0t3ZXlFUWJsNk4tUzNwdnFhWVRfSE5lWVJRalVtS0ZReFFMRVhiWFlkbEdQM0RURjZqaUVhem5KSld5bGhqaUE1TnZqOEptTnk1UG5DZm5Eam0xN0REUFV3dTdOWm1McGlfQjRoU21rQVVQTVg4ekZBbWl5c0tGVGlTekNLaw?oc=5",
-      "published": "2026-12-13T22:00:51"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnZ6UWFLRllQLVFVX1ZKQXJMNXRMMHNsajdJaWhDM0hkd1Zwb1l2am1SRExqUE1iVWZPNVlSbU9ZdGJ3QTR4SjNocnB5cVlKTmNQSWZGREhVbnRBeU0tcG9FZGpRX1d4Qmo3UG82SEFFNUNDaUZ1TDM5VTdSWjY4QjFNbW9KTGhjS19vaGlZdlV5c2JpYURxZA?oc=5",
+      "published": "2026-12-14T07:56:08"
     }
   ]
 }
