@@ -1,102 +1,104 @@
 {
-  "timestamp": "2026-12-14_11-13",
-  "total_articles": 67,
+  "timestamp": "2026-12-15_02-31",
+  "total_articles": 101,
   "sources": {
-    "ТАСС": 3,
-    "Коммерсантъ": 1,
-    "Ведомости": 3,
-    "Habr_AI": 20,
+    "ТАСС": 2,
+    "Ведомости": 7,
+    "Digital_Russia": 3,
+    "Habr_AI": 26,
     "iXBT": 1,
-    "CNews": 6,
-    "3DNews": 8,
-    "Google News": 25
+    "CNews": 19,
+    "3DNews": 15,
+    "VC_ru_Технологии": 4,
+    "ИИ комплаенс и этика": 2,
+    "Google News": 22
   },
   "top_keywords": [
     [
       "ИИ",
-      58
+      84
+    ],
+    [
+      "Минцифры",
+      9
     ],
     [
       "AI",
-      6
+      9
     ],
     [
       "ESG",
       4
     ],
     [
-      "Минцифры",
-      3
-    ],
-    [
       "искусственный интеллект",
-      2
+      1
     ],
     [
       "регулирование",
-      2
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "ВТБ: почти половина опрошенных пользователей применяет ИИ для поиска скидок",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420527-poiska-skidok",
-      "published": "2026-12-14T08:10:29"
-    },
-    {
-      "title": "ВТБ: почти половина опрошенных пользователей применяет ИИ для поиска скидок - Ведомости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MYkF3cXFPSHpZRWF0Ti1BelA1Nm1IdW10Z19Id3ByU05nVzJsN3c5SW9EQnlYcXBRbV9SRkozaUF5QWpVUXN4Sy1aWndDSWlKM1BuV0ZrR2EwY2xRRDViYXItSmJocC1qODV4YXM2dVhpczdFZnlmaU1qVmthUQ?oc=5",
-      "published": "2026-12-14T08:10:29"
-    },
-    {
-      "title": "Ученые РФ впервые проследили за тем, как нейросети договариваются друг с другом",
+      "title": "В \"СКБ Контур\" заявили, что ИИ-агентов можно считать цифровыми инсайдерами",
       "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28414357",
-      "published": "2026-12-14T08:04:18"
+      "url": "https://tass.ru/ekonomika/28416983",
+      "published": "2026-12-14T23:02:50"
     },
     {
-      "title": "НРА подтвердило ESG-рейтинг ПАО «Сбербанк» (14 декабря 2026 г.) - mondiara.com",
+      "title": "Глава Anthropic признался, что не знает, как работают ИИ-модели — и другие лидеры индустрии тоже",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152638",
+      "published": "2026-12-14T22:47:00"
+    },
+    {
+      "title": "От самообучающегося ИИ до искусственных клеток: чем запомнится 2026 год в науке - Ведомости",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kYUVPUkNTc0lESS1LZmhUNlBPa2Z4YjlCdUVWMEdzSDlFNUllZnZ5R1c4MkU2TG1MMDBRYW9Nb3QwZUhOTTUyTlF5THRRMEUyd3ZDV3psSnJSLVEzRDJJMXJn?oc=5",
-      "published": "2026-12-14T08:03:33"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUxna3p1U2hsaFY2Y0ktTm03VDI4VDBiSjNDYmVhR1V3dGpOYVlJT19wam5IdHJ4QlBpQUFFMHNOMnFyZ2NCajcwLTJlWHFUWUxGbWpjS1Q1Wjg2RGhxbk5XaUlaTEx4cFNNV2p6MDd6QkxXRWs3THl5ZkVYMHVsckhncmRINDJXVVZoMG5ZakI1SEYyQ3NHYWVsM0Q1eEFFdWE3LUNBZl9yLXVJZTVhRlpjNTBmcVA3bW5ZeWsxRQ?oc=5",
+      "published": "2026-12-14T22:16:45"
     },
     {
-      "title": "Полигон для ИИ-агента изнутри: изоляция, faketime, метрики и ночные прогоны",
+      "title": "Бернэм заявил о риске \"опасного инцидента\" в ИИ в ближайшее время",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28416927",
+      "published": "2026-12-14T22:11:14"
+    },
+    {
+      "title": "ЦБ выбрал мягкое регулирование финансовых блогеров - InvestFuture",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWZPYjRIUVUxUXM0emtsSFhmVG9SOEZrR2E0eF9YSGs3OEktbGR3S0dDalR1Wm80N0tTc2k1dzNLY0Zzck9pc0RqNUNrNjZYdlY0aXBfd3M2NDZCMjJrYy1fOUMzVzhDbUlKbTdTVk9pTnBVRkZmRVFXdlJ6dkJNVGRqajBSbFZxT0RPUFpzcktXTXFzWE9zWmZfV2IwNWFqdnhz?oc=5",
+      "published": "2026-12-14T22:09:25"
+    },
+    {
+      "title": "Побыл техножрецом: собрал с Астрой терминал из Warhammer 40k, не заглядывая в код",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/bitrix/articles/1119622/?utm_campaign=1119622&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-14T08:00:45"
+      "url": "https://habr.com/ru/articles/1120114/?utm_campaign=1120114&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-14T21:01:06"
     },
     {
-      "title": "Дагестанец вошел в семерку лучших на мировом хакатоне по ИИ от Nvidia - РИА Дагестан",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbklBNGZ1dktyb0FSR0NhbUVQUEtJNXFNTkZOMUFPZ193dXB5VHplN2hrVEdPQXd3bXRvQTBwdkxLQmdmVTIyMTk1azd4b0ItNm8yN0Z5bzl2U0lWbDJGM0Y0NW12S2tXck1IR3lXM3hEQlNVNVUtV2pGMHU3S1hJbDFhWUFvelZZOGM1Nm1Raml1YzZEMG91aG5VT29ITXJyQWl3aTlkTG95OU00OWNRcA?oc=5",
-      "published": "2026-12-14T08:00:00"
+      "title": "NASA и десятки госучреждений США были атакованы вооружёнными ИИ хакерами через дыру в Microsoft IIS",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152633",
+      "published": "2026-12-14T20:46:00"
     },
     {
-      "title": "Требования к ИИ-системам, атаки на LLM и ML, теневой ИИ. Смотрите записи вебинаров",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/swordfish_security/articles/1119734/?utm_campaign=1119734&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-14T07:57:47"
+      "title": "OpenAI представила ИИ-агента Skydive, который управляет ПК со «скоростью мысли» — но стоит он дорого",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152634",
+      "published": "2026-12-14T20:45:00"
     },
     {
-      "title": "Требования к ИИ-системам, атаки на LLM и ML, теневой ИИ. Смотрите записи вебинаров - Хабр",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rcUFwS3lUSEM1U2RMT3d2UUVibi14bE9Rcm05WFEyN3lMR19ZREV4NFA2eHZ5M0ZiVW1fT0ZpX1JHZVR2TVNfWVZNaDdqUFJBLXg3T0wyVUhCSENPcTdoY1BQRV9jUFBibnFFSWJjTWNvbmlW0gFYQVVfeXFMT1lYYkNCS2JudmhwOHJPWEFNOFpqRjV5MTh3ZkNiSE5jbFd3cEYyb2RDMGRkaGlrdEx6ZFlDRGttR3FSd29nWG1TajdLUGt2dXBkRUY0THo5ZA?oc=5",
-      "published": "2026-12-14T07:57:47"
+      "title": "Apple испугалась скандала с прослушкой и отложила запуск ИИ-функций для Apple Watch",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152632",
+      "published": "2026-12-14T20:41:00"
     },
     {
-      "title": "Южноуральский бизнес в полтора раза чаще внедряет ИИ-инструменты в деловое общение",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-14_yuzhnouralskij_biznes_v_poltora",
-      "published": "2026-12-14T07:57:00"
-    },
-    {
-      "title": "Джеффри Хинтон предупредил о риске ликвидации крупных банков из-за ИИ: кибератаки нейросетей - Финансы Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnZ6UWFLRllQLVFVX1ZKQXJMNXRMMHNsajdJaWhDM0hkd1Zwb1l2am1SRExqUE1iVWZPNVlSbU9ZdGJ3QTR4SjNocnB5cVlKTmNQSWZGREhVbnRBeU0tcG9FZGpRX1d4Qmo3UG82SEFFNUNDaUZ1TDM5VTdSWjY4QjFNbW9KTGhjS19vaGlZdlV5c2JpYURxZA?oc=5",
-      "published": "2026-12-14T07:56:08"
+      "title": "Глава Apple признался, что постоянно пользуется не только Siri, но и чужими ИИ",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152628",
+      "published": "2026-12-14T20:25:00"
     }
   ]
 }
