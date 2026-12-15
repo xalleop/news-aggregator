@@ -1,41 +1,43 @@
 {
-  "timestamp": "2026-12-15_13-05",
+  "timestamp": "2026-12-15_17-22",
   "total_articles": 96,
   "sources": {
     "ТАСС": 2,
     "Интерфакс": 1,
-    "Ведомости": 6,
-    "Digital_Russia": 3,
-    "Habr_AI": 25,
-    "CNews": 19,
+    "Коммерсантъ": 1,
+    "Ведомости": 5,
+    "Digital_Russia": 4,
+    "Habr_Топ_День": 1,
+    "Habr_AI": 24,
+    "CNews": 17,
     "3DNews": 14,
-    "VC_ru_Технологии": 4,
+    "VC_ru_Технологии": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 21
+    "Google News": 25
   },
   "top_keywords": [
     [
       "ИИ",
-      75
+      72
     ],
     [
       "AI",
-      12
+      17
     ],
     [
       "Минцифры",
-      9
-    ],
-    [
-      "искусственный интеллект",
-      3
+      6
     ],
     [
       "регулирование",
-      2
+      3
     ],
     [
       "ESG",
+      3
+    ],
+    [
+      "искусственный интеллект",
       2
     ],
     [
@@ -49,64 +51,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Кремль: лимит на зарубежный интернет-трафик должен быть аргументирован",
+      "title": "AI-харнессы для локальных LLM: от Pi и Oh My Pi до FreeHand с субагентами",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1120422/?utm_campaign=1120422&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-15T14:09:09"
+    },
+    {
+      "title": "В Сбере назвали перспективные сферы сотрудничества РФ с Индией",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28419717",
+      "published": "2026-12-15T13:56:17"
+    },
+    {
+      "title": "Греф назвал ИИ, робототехнику и здравоохранение главными направлениями сотрудничества - Forbes.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25xLWFIV2xxVkxLeGoxaHNqSVVUbmhDZ3lwcjZfQW9nbzBvaUtqUGhjU1VYYUx5RTUzWV95YW5rZlBHSXBuTmtrWloydGZSRGRLMWROdVJfTUhHTVdqV0ZzZmhxU3pzVjI1dmwwWTBXNUNHb2RJMXBLaUpqRXFKOWZsbi1hMVhMWUZzS1htZUR1QTVRMUx0SElRMXl4d1B3QVV6NS1xVzBYc0JzS011T25kRy1CYjZhN1daSlNB?oc=5",
+      "published": "2026-12-15T13:49:25"
+    },
+    {
+      "title": "Блогеры и финансы: в России вводят регулирование с 2027 - АБН24",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ184ZHl2cG5vZGVTQnBQY3lsRnZrcUhSMU5jUDRvdTBVZkVZYTdZcU5TUkRMR05Ob05OUzFaOHFlXzZFanAyNU9YNzNuNmZPTVNRamNsTU5hNnhXczJZWkZrYjg1WnRjUUlvM09fb1FYQV9KSldXeUJ6Y25PYmp3ekRCLXptVTR5dVVGSlpCaU1rOW8?oc=5",
+      "published": "2026-12-15T13:42:46"
+    },
+    {
+      "title": "[Перевод] Когда ИИ-агентам действительно стоит общаться друг с другом",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/hexlet/articles/1120400/?utm_campaign=1120400&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-15T13:41:26"
+    },
+    {
+      "title": "Когда ИИ-агентам действительно стоит общаться друг с другом - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kLUF6UUg5M1oyR0lPV0JTWFh0N0I2YXhMamgxSngtZ1FocnVfTzBDN3FTTjNuSnpaUE9qWXdWZW93NmI5VnZFcUc0Mk41SU5DS1FrSG55SUEyalZNazRPNW5SLVLSAVhBVV95cUxQUjltMzdhbmV4dVV6MktlUzlmSTRmbk5wSUkxNVY2ZF9hZUFpR1JnUnpjdm5aTjE2LWNIXy1iQ2w2Qk5aLTVuYl9pLV9CZmNTdnBRVG0wbWpQ?oc=5",
+      "published": "2026-12-15T13:41:26"
+    },
+    {
+      "title": "В Южной Корее запустили национальную программу «ИИ для всех»",
       "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420923-limit-argumentirovan",
-      "published": "2026-12-15T09:57:54"
+      "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1421016-v-yuzhnoi-koree-ii",
+      "published": "2026-12-15T13:40:52"
     },
     {
-      "title": "В Хабаровском крае стартовал конкурс видеороликов о региональных цифровых сервисах",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/v-habarovskom-krae-startoval-konkurs-videorolikov-o-regionalnyh-tsifrovyh-servisah.html",
-      "published": "2026-12-15T09:56:04"
-    },
-    {
-      "title": "Кремль переадресовал в Минцифры вопрос об ограничении зарубежного интернет-трафика",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/russia/1135706",
-      "published": "2026-12-15T09:56:00"
-    },
-    {
-      "title": "ContentReader Engine распознает рукописный текст и находит печати и подписи в документах",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-15_contentreader_engine_raspoznaet_rukopisnyj",
-      "published": "2026-12-15T09:47:00"
-    },
-    {
-      "title": "«VK Видео» запустил ИИ-помощника для разговорных рекомендаций",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-15_vk_video_zapustil_ii-pomoshchnika",
-      "published": "2026-12-15T09:43:00"
-    },
-    {
-      "title": "Morphism AI, часть третья: 92% виджетов переносит конвейер, а включать зеленый свет все равно пока рано",
+      "title": "В мобильном приложении «Яндекс Почты» появилась функция создания и редактирования писем с помощью ИИ",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/glowbyte/articles/1120264/?utm_campaign=1120264&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-15T09:37:12"
+      "url": "https://habr.com/ru/articles/1120396/?utm_campaign=1120396&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-15T13:37:35"
     },
     {
-      "title": "Nvidia приостановила поставки в Китай ИИ-чипов, которые США разрешают туда продавать — Reuters - The Insider",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmelgxOS02RF9icnkydTl5RkRHZHlTd09BWS1NbGtkemVjNTN6R05oUVFPN0VfejRnRlNsd1E1UUxmc0U?oc=5",
-      "published": "2026-12-15T09:36:55"
+      "title": "«Кросстех»: хакеры усилят атаки на цепочки поставок через ИИ-провайдеров и open source-модели",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-15_krossteh_hakery_usilyat",
+      "published": "2026-12-15T13:31:00"
     },
     {
-      "title": "AGI пришёл с задержкой",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120258/?utm_campaign=1120258&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-15T09:35:55"
-    },
-    {
-      "title": "ИИ – захватчик или помощник: эксперт Анастасия Бабакова – о том, стоит ли бояться нейросетей - spbdnevnik.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVQ4Q0ludUp0ZDlEcm5QTUFaRmFGaXpULWxRbTg2bTdQYjhnaWdJbnZZQURXSnByQVRsTThUQ3gzeEl5eVN0R0plTEVkODJwYWdQd0p1MXRScWNFa0VkXzBJRnJTVGgyQ25hOE92VWtYaDJsTlBwd3ZWemRpclFyUXNEeF80RmtIX2R6R2ZHV0padGF2dUdfdW9GWS1GbktiNXpmOVdjSWtZZndpMXgyNW5OWTA5UDJQaE9iV2QtcXZkc3hTME9J?oc=5",
-      "published": "2026-12-15T09:32:15"
-    },
-    {
-      "title": "Nvidia заморозила поставки в Китай даже разрешённых ИИ-ускорителей",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152654",
-      "published": "2026-12-15T09:26:00"
+      "title": "Гидрометцентр: ИИ помогает повысить точность прогнозов погоды",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28419597",
+      "published": "2026-12-15T13:28:14"
     }
   ]
 }
