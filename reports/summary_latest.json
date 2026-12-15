@@ -1,104 +1,112 @@
 {
-  "timestamp": "2026-12-15_02-31",
-  "total_articles": 101,
+  "timestamp": "2026-12-15_13-05",
+  "total_articles": 96,
   "sources": {
     "ТАСС": 2,
-    "Ведомости": 7,
+    "Интерфакс": 1,
+    "Ведомости": 6,
     "Digital_Russia": 3,
-    "Habr_AI": 26,
-    "iXBT": 1,
+    "Habr_AI": 25,
     "CNews": 19,
-    "3DNews": 15,
+    "3DNews": 14,
     "VC_ru_Технологии": 4,
-    "ИИ комплаенс и этика": 2,
-    "Google News": 22
+    "ИИ комплаенс и этика": 1,
+    "Google News": 21
   },
   "top_keywords": [
     [
       "ИИ",
-      84
+      75
+    ],
+    [
+      "AI",
+      12
     ],
     [
       "Минцифры",
       9
     ],
     [
-      "AI",
-      9
-    ],
-    [
-      "ESG",
-      4
-    ],
-    [
       "искусственный интеллект",
-      1
+      3
     ],
     [
       "регулирование",
+      2
+    ],
+    [
+      "ESG",
+      2
+    ],
+    [
+      "governance",
+      1
+    ],
+    [
+      "aigovernance",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "В \"СКБ Контур\" заявили, что ИИ-агентов можно считать цифровыми инсайдерами",
-      "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28416983",
-      "published": "2026-12-14T23:02:50"
+      "title": "Кремль: лимит на зарубежный интернет-трафик должен быть аргументирован",
+      "source": "Ведомости",
+      "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420923-limit-argumentirovan",
+      "published": "2026-12-15T09:57:54"
     },
     {
-      "title": "Глава Anthropic признался, что не знает, как работают ИИ-модели — и другие лидеры индустрии тоже",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152638",
-      "published": "2026-12-14T22:47:00"
+      "title": "В Хабаровском крае стартовал конкурс видеороликов о региональных цифровых сервисах",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/v-habarovskom-krae-startoval-konkurs-videorolikov-o-regionalnyh-tsifrovyh-servisah.html",
+      "published": "2026-12-15T09:56:04"
     },
     {
-      "title": "От самообучающегося ИИ до искусственных клеток: чем запомнится 2026 год в науке - Ведомости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUxna3p1U2hsaFY2Y0ktTm03VDI4VDBiSjNDYmVhR1V3dGpOYVlJT19wam5IdHJ4QlBpQUFFMHNOMnFyZ2NCajcwLTJlWHFUWUxGbWpjS1Q1Wjg2RGhxbk5XaUlaTEx4cFNNV2p6MDd6QkxXRWs3THl5ZkVYMHVsckhncmRINDJXVVZoMG5ZakI1SEYyQ3NHYWVsM0Q1eEFFdWE3LUNBZl9yLXVJZTVhRlpjNTBmcVA3bW5ZeWsxRQ?oc=5",
-      "published": "2026-12-14T22:16:45"
+      "title": "Кремль переадресовал в Минцифры вопрос об ограничении зарубежного интернет-трафика",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/russia/1135706",
+      "published": "2026-12-15T09:56:00"
     },
     {
-      "title": "Бернэм заявил о риске \"опасного инцидента\" в ИИ в ближайшее время",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28416927",
-      "published": "2026-12-14T22:11:14"
+      "title": "ContentReader Engine распознает рукописный текст и находит печати и подписи в документах",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-15_contentreader_engine_raspoznaet_rukopisnyj",
+      "published": "2026-12-15T09:47:00"
     },
     {
-      "title": "ЦБ выбрал мягкое регулирование финансовых блогеров - InvestFuture",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWZPYjRIUVUxUXM0emtsSFhmVG9SOEZrR2E0eF9YSGs3OEktbGR3S0dDalR1Wm80N0tTc2k1dzNLY0Zzck9pc0RqNUNrNjZYdlY0aXBfd3M2NDZCMjJrYy1fOUMzVzhDbUlKbTdTVk9pTnBVRkZmRVFXdlJ6dkJNVGRqajBSbFZxT0RPUFpzcktXTXFzWE9zWmZfV2IwNWFqdnhz?oc=5",
-      "published": "2026-12-14T22:09:25"
+      "title": "«VK Видео» запустил ИИ-помощника для разговорных рекомендаций",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-15_vk_video_zapustil_ii-pomoshchnika",
+      "published": "2026-12-15T09:43:00"
     },
     {
-      "title": "Побыл техножрецом: собрал с Астрой терминал из Warhammer 40k, не заглядывая в код",
+      "title": "Morphism AI, часть третья: 92% виджетов переносит конвейер, а включать зеленый свет все равно пока рано",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120114/?utm_campaign=1120114&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-14T21:01:06"
+      "url": "https://habr.com/ru/companies/glowbyte/articles/1120264/?utm_campaign=1120264&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-15T09:37:12"
     },
     {
-      "title": "NASA и десятки госучреждений США были атакованы вооружёнными ИИ хакерами через дыру в Microsoft IIS",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152633",
-      "published": "2026-12-14T20:46:00"
+      "title": "Nvidia приостановила поставки в Китай ИИ-чипов, которые США разрешают туда продавать — Reuters - The Insider",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmelgxOS02RF9icnkydTl5RkRHZHlTd09BWS1NbGtkemVjNTN6R05oUVFPN0VfejRnRlNsd1E1UUxmc0U?oc=5",
+      "published": "2026-12-15T09:36:55"
     },
     {
-      "title": "OpenAI представила ИИ-агента Skydive, который управляет ПК со «скоростью мысли» — но стоит он дорого",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152634",
-      "published": "2026-12-14T20:45:00"
+      "title": "AGI пришёл с задержкой",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1120258/?utm_campaign=1120258&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-15T09:35:55"
     },
     {
-      "title": "Apple испугалась скандала с прослушкой и отложила запуск ИИ-функций для Apple Watch",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152632",
-      "published": "2026-12-14T20:41:00"
+      "title": "ИИ – захватчик или помощник: эксперт Анастасия Бабакова – о том, стоит ли бояться нейросетей - spbdnevnik.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVQ4Q0ludUp0ZDlEcm5QTUFaRmFGaXpULWxRbTg2bTdQYjhnaWdJbnZZQURXSnByQVRsTThUQ3gzeEl5eVN0R0plTEVkODJwYWdQd0p1MXRScWNFa0VkXzBJRnJTVGgyQ25hOE92VWtYaDJsTlBwd3ZWemRpclFyUXNEeF80RmtIX2R6R2ZHV0padGF2dUdfdW9GWS1GbktiNXpmOVdjSWtZZndpMXgyNW5OWTA5UDJQaE9iV2QtcXZkc3hTME9J?oc=5",
+      "published": "2026-12-15T09:32:15"
     },
     {
-      "title": "Глава Apple признался, что постоянно пользуется не только Siri, но и чужими ИИ",
+      "title": "Nvidia заморозила поставки в Китай даже разрешённых ИИ-ускорителей",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152628",
-      "published": "2026-12-14T20:25:00"
+      "url": "https://3dnews.ru/1152654",
+      "published": "2026-12-15T09:26:00"
     }
   ]
 }
