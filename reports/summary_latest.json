@@ -1,26 +1,25 @@
 {
-  "timestamp": "2026-12-16_08-58",
+  "timestamp": "2026-12-16_11-48",
   "total_articles": 96,
   "sources": {
-    "Коммерсантъ": 3,
+    "ТАСС": 2,
     "Ведомости": 5,
-    "Digital_Russia": 5,
-    "Habr_Топ_День": 1,
-    "Habr_AI": 23,
+    "Digital_Russia": 4,
+    "Habr_AI": 25,
     "CNews": 20,
-    "3DNews": 14,
-    "VC_ru_Технологии": 1,
+    "3DNews": 13,
+    "VC_ru_Технологии": 2,
     "ИИ комплаенс и этика": 1,
-    "Google News": 23
+    "Google News": 24
   },
   "top_keywords": [
     [
       "ИИ",
-      74
+      72
     ],
     [
       "AI",
-      15
+      16
     ],
     [
       "Минцифры",
@@ -28,85 +27,81 @@
     ],
     [
       "искусственный интеллект",
-      6
+      5
     ],
     [
       "ESG",
-      3
-    ],
-    [
-      "цифровая трансформация",
-      1
-    ],
-    [
-      "aigovernance",
-      1
+      4
     ],
     [
       "регулирование",
+      2
+    ],
+    [
+      "цифровая трансформация",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "В «Лаборатории «Касперского» нашли на Hugging Face вредоносные ИИ-модели - Финансы Mail",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1hlaG14bm5OeEc1UEplVDVUdFBwU0N2OGF4bTJLbjl6MEtRLWRWTnpvTU9jczBMcVhvNVBSNlFycXNjZlpZLUY2cjVfazFiZTB5V1NLXy1oWUVIT003MmZoVWVzaXNfb1k2UkFHZFpfd2kzWnRPVjEwWFNCTEp4dDRqeE1tQzktWWNFS1EzcDUtMXlya2dWM0xReF9UTXhxVUtsM0dlaHh6d1E0WEdJaEt0SQ?oc=5",
-      "published": "2026-12-16T05:34:19"
-    },
-    {
-      "title": "Минздрав готовит пересмотр классов риска для медизделий с ИИ - Новости GxP",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlRPUlB4SXprVWcxdnp1YmI4VnlQTDRsZlk1Y0wtSUNuZmNycWhvLURTLXh0Z1lkVnV6dmlQUEJQZ0VwSm5WazAwNUxCLWxVdThta2NLeUlETFNHTzdwQnItd3lMdERxVm9qYThwTkZ4aUdnRlI3NEFVWFAtVG9JbElUajdrOF9NellHVk5IR2xxcWMz0gGUAUFVX3lxTE5SVE9SUHhJemtVZzF2enViYjhWeVBMNGxmWTVjTC1JQ25mY3JxaG8tRFMteHRnWWRWdXp2aVBQQlBnRXBKblZrMDA1TEItbFV1OG1rY0t5SURMU0dPN3BCci13eUx0RHFWb2phOHBORnhpR2dGUjc0QVVYUC1Ub0lsSVRqN2s4X016WUdWTkhHbHFxYzM?oc=5",
-      "published": "2026-12-16T05:32:07"
-    },
-    {
-      "title": "Почему в 2027 году я ИИ-скептик",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120628/?utm_campaign=1120628&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T05:11:22"
-    },
-    {
-      "title": "ФБР предупредило о всплеске автоматизированных атак с помощью ИИ-платформы ARTEX - Tproger",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUtxSU44c3dlR1Rwem5LQXN0ci1YV0EzMlo3elg2TGVURzFQS2tNUG9LU3pDLXM5ZnZJYS1ncWlQbTZNMkp4ZzJIOVFsWDIyYkgyRU1pMEhQQzJDenNia0hYZzVEYjVZMnhjLXJtU2gwWWQ2all5cGdVZ09EdjE1Um5HX3dQQ0pxSlVoeTdPaTl0RXgx?oc=5",
-      "published": "2026-12-16T05:08:21"
-    },
-    {
-      "title": "Дело о прилагательных",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1114706/?utm_campaign=1114706&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T05:00:48"
-    },
-    {
       "title": "Налог на будущее: стоит ли делать платным контент для обучения ИИ - Forbes.ru",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2FBSHQxWGV4ZExRcTRJOUt6Mm5XOVVQNW03Ykl3amh6Y1lScE10Z09KaF9CaVRSa2JEZVgtZmREOU1RUzVIcDViRWxoSkVKY3V5ZlNscGs5STlQcFZXc2dySFFXem5KNUN5aXE2QkVsVFIyd3AwTjB3OEJUTHMyRWczWHp2NEllaDlCU1l1TjN2cTR6Z3pFdEtra3NzdVZiQnc?oc=5",
-      "published": "2026-12-16T05:00:00"
+      "published": "2026-12-16T08:38:21"
     },
     {
-      "title": "Каждая вторая россиянка хотя бы раз обращалась к ИИ за советом по уходу за собой - CNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIdzVOU0xxYkhPZFZZaEtMbWtveXdEUEFVX1hHS1I3OFlNRkl1V0hXSnB6c2tFRXBySEJOdGdyX1RaU1FSZHNPaThPSGM2UDUzSzl5MjBjNDZKTUNJbU5zWDdfb1lLODlFUDJ3dWcxbi1KLXlxclN2Ug?oc=5",
-      "published": "2026-12-16T04:34:46"
-    },
-    {
-      "title": "Каждая вторая россиянка хотя бы раз обращалась к ИИ за советом по уходу за собой",
+      "title": "«Лаборатория Касперского» обнаружила вредоносные ИИ-модели на открытой платформе для разработчиков Hugging Face",
       "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-16_kazhdaya_vtoraya_rossiyanka",
-      "published": "2026-12-16T04:15:00"
+      "url": "https://www.cnews.ru/news/line/2026-12-16_laboratoriya_kasperskogo",
+      "published": "2026-12-16T08:30:00"
     },
     {
-      "title": "Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом",
+      "title": "ДИТ: в Москве больше трети детей используют ИИ для учебы, хобби и общения",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28422623",
+      "published": "2026-12-16T08:17:32"
+    },
+    {
+      "title": "Управлять проектом или агентом? Как project manager настроил корпоративный ИИ под свои задачи",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120620/?utm_campaign=1120620&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T03:31:54"
+      "url": "https://habr.com/ru/companies/alfa/articles/1120252/?utm_campaign=1120252&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-16T08:14:47"
     },
     {
-      "title": "Амурский сенатор Артем Шейкин предложил создать рабочую группу по правовому регулированию ИИ-агентов - Амурская правда",
+      "title": "ИИ-агенты научились лучше скрывать свои действия от систем контроля - Компьютерра",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOE9HblNiMHZCNXk5SVlSN2g3QXNIejd6NGJMYUhQMzdncmF1cmdGNVRoLUgzRll1eEF0OG9uRk1XODFHMktQdTRCWFNRQ1RsTjRjcnoyd2xNRllSdjh6VW82T1pmSEJTT0UzTDVHbmFEMjJ4OHhudUtDckNxdERfZ3VnR1FsemRLbkVOeEJwWUNMRlZvczdrZV9tTmRyYkF3cFk4SDh5VlhJVlQ3aEVmQW1ENFZad3NjSU9DbEpGYnByNnFzSlVJMl9yb2U?oc=5",
-      "published": "2026-12-16T03:02:58"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjBZamszeElnbVhNcVgyUFZmajBRSmRiQTAtNG5oVXI4a0JxVHVwbUhGckNnX2ItY2lVZ1BVUjBROTVOWkFnYW8xVndMbUxZMk53SlA5ZjI1bHpKbDY0aXpEdW01ZmlURWxlczRyUG91SG5wQUVrZlJJTUJ5LVpHMng3XzFSeXA4OGFXRmhJMkFIMmluTlBkN1VVQXBCN3hNdnI4Tkk1cw?oc=5",
+      "published": "2026-12-16T08:14:09"
+    },
+    {
+      "title": "Cloud.ru добавил последнюю модель DeepSeek в Evolution Foundation Models",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-16_cloudru_dobavil_poslednyuyu_model",
+      "published": "2026-12-16T08:06:00"
+    },
+    {
+      "title": "Google представила лучшую ИИ-модель принятия решений Gemini Decision 2",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152708",
+      "published": "2026-12-16T08:02:00"
+    },
+    {
+      "title": "Чему учить детей, если за них всё сделает AI?",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1120656/?utm_campaign=1120656&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-16T07:56:12"
+    },
+    {
+      "title": "Мишустин объяснил, как ИИ может помочь Росприроднадзору",
+      "source": "ТАСС",
+      "url": "https://tass.ru/politika/28422525",
+      "published": "2026-12-16T07:54:29"
+    },
+    {
+      "title": "«Магнит» внедрил ИИ-ассистента «Лею» во всех магазинах сети",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-16_magnit_vnedril_ii-assistenta",
+      "published": "2026-12-16T07:49:00"
     }
   ]
 }
