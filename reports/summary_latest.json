@@ -1,41 +1,43 @@
 {
-  "timestamp": "2026-12-16_11-48",
-  "total_articles": 96,
+  "timestamp": "2026-12-16_19-20",
+  "total_articles": 101,
   "sources": {
-    "ТАСС": 2,
-    "Ведомости": 5,
-    "Digital_Russia": 4,
-    "Habr_AI": 25,
-    "CNews": 20,
-    "3DNews": 13,
-    "VC_ru_Технологии": 2,
+    "ТАСС": 1,
+    "Интерфакс": 1,
+    "Ведомости": 2,
+    "Digital_Russia": 5,
+    "Habr_AI": 22,
+    "CNews": 19,
+    "3DNews": 17,
+    "VC_ru_Технологии": 1,
+    "AI Policy Perspectives": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 24
+    "Google News": 31
   },
   "top_keywords": [
     [
       "ИИ",
-      72
+      71
     ],
     [
       "AI",
-      16
-    ],
-    [
-      "Минцифры",
-      8
+      23
     ],
     [
       "искусственный интеллект",
-      5
+      8
     ],
     [
       "ESG",
-      4
+      8
+    ],
+    [
+      "Минцифры",
+      5
     ],
     [
       "регулирование",
-      2
+      4
     ],
     [
       "цифровая трансформация",
@@ -44,64 +46,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Налог на будущее: стоит ли делать платным контент для обучения ИИ - Forbes.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2FBSHQxWGV4ZExRcTRJOUt6Mm5XOVVQNW03Ykl3amh6Y1lScE10Z09KaF9CaVRSa2JEZVgtZmREOU1RUzVIcDViRWxoSkVKY3V5ZlNscGs5STlQcFZXc2dySFFXem5KNUN5aXE2QkVsVFIyd3AwTjB3OEJUTHMyRWczWHp2NEllaDlCU1l1TjN2cTR6Z3pFdEtra3NzdVZiQnc?oc=5",
-      "published": "2026-12-16T08:38:21"
-    },
-    {
-      "title": "«Лаборатория Касперского» обнаружила вредоносные ИИ-модели на открытой платформе для разработчиков Hugging Face",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-16_laboratoriya_kasperskogo",
-      "published": "2026-12-16T08:30:00"
-    },
-    {
-      "title": "ДИТ: в Москве больше трети детей используют ИИ для учебы, хобби и общения",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28422623",
-      "published": "2026-12-16T08:17:32"
-    },
-    {
-      "title": "Управлять проектом или агентом? Как project manager настроил корпоративный ИИ под свои задачи",
+      "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/alfa/articles/1120252/?utm_campaign=1120252&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T08:14:47"
+      "url": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_campaign=1120908&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-16T16:08:03"
     },
     {
-      "title": "ИИ-агенты научились лучше скрывать свои действия от систем контроля - Компьютерра",
+      "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-16T16:01:03"
+    },
+    {
+      "title": "Как проверить, подтверждает ли источник утверждение из ответа ИИ - Хабр",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjBZamszeElnbVhNcVgyUFZmajBRSmRiQTAtNG5oVXI4a0JxVHVwbUhGckNnX2ItY2lVZ1BVUjBROTVOWkFnYW8xVndMbUxZMk53SlA5ZjI1bHpKbDY0aXpEdW01ZmlURWxlczRyUG91SG5wQUVrZlJJTUJ5LVpHMng3XzFSeXA4OGFXRmhJMkFIMmluTlBkN1VVQXBCN3hNdnI4Tkk1cw?oc=5",
-      "published": "2026-12-16T08:14:09"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JaUxacVJ4SWpONHN1eWhqcW9mVGVYUWV4QlpnS25NelZkRDFjcmFGLXVFeW5zaDZ2Y3g0SzlqLWhZclJHNWdXQ2k1SkNFUdIBWEFVX3lxTE9jdkhkWDh4a3JwcnNTRHMxNll3Rndnd3dvdFQwXzdJRlpWRGU5eE43Yk02Nm1uM1JMTGJoSGhGemFpbUdxNUNJbjlxUDVaZHBJOW9kWlhLQ2k?oc=5",
+      "published": "2026-12-16T15:35:16"
     },
     {
-      "title": "Cloud.ru добавил последнюю модель DeepSeek в Evolution Foundation Models",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-16_cloudru_dobavil_poslednyuyu_model",
-      "published": "2026-12-16T08:06:00"
+      "title": "«Советуем выспаться на Рождество»: в Anthropic предупредили, что 2027-й будет в 10 раз насыщеннее для ИИ-индустрии - RB.RU",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNF90TWZ6dVdkM0t6bTNjVUhDR3pCV0NmdzNfTkhsVzNXNG1SYjdZZ2NfRG9OR0VkMXpQLU9YdGJIb2NSMkR4SUNQSlV5TFNYeTM0ZXBXeDlPTDFaQ2VBTEtkemY0SE53b0REcDlHWWdNU1A1ejMtdkhyc1FfdmEtdV91S0d4SGJsbEJYV081Y1R1dHVic2ZLTHZhZjJuaTlJYnlaMkVQNkg0bEpVZDEtVTFHZmNUZTRLdDkwLWtQYkV3TUZVa2dfaExSRGx5cEE?oc=5",
+      "published": "2026-12-16T15:35:00"
     },
     {
-      "title": "Google представила лучшую ИИ-модель принятия решений Gemini Decision 2",
+      "title": "Россияне смогут бесплатно пользоваться ИИ-агентом - CNews.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50blN5a2tSdDRQSzdIQkRwX2VlUXBwQnlla3k5WUtZdC13UFB4dWdadklwQXl5bk82VXlQWU5jekJKSldCVm8tUEx1THpZMlpmQksyNm1SSUJIYTJFUVp1bWg3eVM2czlITUJqVXc3b2g3SmxDbEtF?oc=5",
+      "published": "2026-12-16T15:33:45"
+    },
+    {
+      "title": "Что в декларации G20 сказано об ИИ",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/chto-v-deklaratsii-g20-skazano-ob-ii.html",
+      "published": "2026-12-16T15:27:49"
+    },
+    {
+      "title": "Банкам советуют использовать ИИ-сервис, формирующий памятки по финпродуктам",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/business/1136069",
+      "published": "2026-12-16T15:25:00"
+    },
+    {
+      "title": "ЦБ рекомендует участникам рынка присоединиться к сервису \"На что обратить внимание\"",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28424533",
+      "published": "2026-12-16T15:14:40"
+    },
+    {
+      "title": "Четыре штата США подали в суд на ИИ-гигантов — требуют остановить разработку «сверхопасных» нейросетей",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152708",
-      "published": "2026-12-16T08:02:00"
+      "url": "https://3dnews.ru/1152726",
+      "published": "2026-12-16T15:12:00"
     },
     {
-      "title": "Чему учить детей, если за них всё сделает AI?",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120656/?utm_campaign=1120656&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T07:56:12"
-    },
-    {
-      "title": "Мишустин объяснил, как ИИ может помочь Росприроднадзору",
-      "source": "ТАСС",
-      "url": "https://tass.ru/politika/28422525",
-      "published": "2026-12-16T07:54:29"
-    },
-    {
-      "title": "«Магнит» внедрил ИИ-ассистента «Лею» во всех магазинах сети",
+      "title": "Россияне смогут бесплатно пользоваться ИИ-агентом",
       "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-16_magnit_vnedril_ii-assistenta",
-      "published": "2026-12-16T07:49:00"
+      "url": "https://www.cnews.ru/news/line/2026-12-16_rossiyane_smogut_besplatno",
+      "published": "2026-12-16T15:00:00"
     }
   ]
 }
