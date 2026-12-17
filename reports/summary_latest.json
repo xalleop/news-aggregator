@@ -1,109 +1,104 @@
 {
-  "timestamp": "2026-12-17_03-35",
-  "total_articles": 99,
+  "timestamp": "2026-12-17_14-57",
+  "total_articles": 97,
   "sources": {
-    "ТАСС": 3,
-    "Ведомости": 2,
-    "Digital_Russia": 5,
-    "Habr_AI": 19,
-    "CNews": 19,
-    "3DNews": 17,
-    "VC_ru_Технологии": 1,
+    "ТАСС": 1,
+    "Ведомости": 3,
+    "Digital_Russia": 4,
+    "Habr_AI": 24,
+    "CNews": 16,
+    "3DNews": 18,
     "AI Policy Perspectives": 1,
     "Don't Worry About the Vase": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 30
+    "Google News": 28
   },
   "top_keywords": [
     [
       "ИИ",
-      73
+      78
     ],
     [
       "AI",
-      21
+      14
     ],
     [
       "ESG",
-      7
+      10
     ],
     [
       "искусственный интеллект",
-      6
+      4
     ],
     [
       "Минцифры",
-      5
+      2
     ],
     [
       "регулирование",
-      5
-    ],
-    [
-      "цифровая трансформация",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "В \"Кросстехе\" допустили трехкратный рост атак на ИИ-агентов в РФ в 2027 году",
-      "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28425387",
-      "published": "2026-12-17T00:12:55"
-    },
-    {
-      "title": "ИИ-сервисы и другие новшества КонсультантПлюс в 2026 году - Consultant.ru",
+      "title": "В «Финаме» рассказали, как ИИ изменил рынок частных инвестиций - Финам",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcDFJRk9QQWRhSS00Umt2Tkd0M1dJaWphQnNLU0JZZVh0TDVTUmtacnhweHZaRmlWaGtmcDlmbzdOcEw2SUdBT0wzdXRjc05udEN0UA?oc=5",
-      "published": "2026-12-17T00:00:00"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGNjUDRoaGhlUGJXNW9aWEd4RENIQVAxaUpBQ0VxYS0ydVFEOGFCNnpCYlJkRzdsRElsWDZzb0xySWtMVktOQnZMRDd0Rk56QU1EOE85TDRRRFpYODJ2X3U1aGN0QnVrbVFDTlN5bnFYWElDclZVekRHMEptelZ4dktiZmo3Uno2bkhCU2VXOHhDczRnT3JqWG1VYmNlT1VjWmhzcFZoR1J3YUYxQ1d4SXFrYk5uNkk?oc=5",
+      "published": "2026-12-17T11:43:47"
     },
     {
-      "title": "Эксперт Комлев заявил, что Запад делает ИИ инструментом переписывания истории",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28425339",
-      "published": "2026-12-16T23:09:41"
-    },
-    {
-      "title": "Дональд Трамп допустил регулирование ИИ в США при аналогичных шагах Китая - Report.az",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdUl6cDd3ZHBweGVfLWJlNml4MDdvemlTclFvOWtyNjdzelF2VHNrNWxyRHQzelI0cGhBWVN5NVlaaDdpQnFOZFVhZ1JNX2FvQTBaTVZhSEpQV2Fhd19yV2RkSnBwakpsUWRkSWZSbmdJQkRXVWRpa2ZtVzhsM2dscmdjMy0weHZmcDE1eWRGak5SdUZwTzdlUnRhbWZWbHZHS09KalpmZTVNcG5CWFRfaA?oc=5",
-      "published": "2026-12-16T22:25:20"
-    },
-    {
-      "title": "Трамп: США могут принять меры по регулированию ИИ, если это сделает Китай",
-      "source": "ТАСС",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425275",
-      "published": "2026-12-16T21:51:05"
-    },
-    {
-      "title": "ИИ-пузырь лопнул: контракт на Polymarket закрыли",
+      "title": "Как я приручил Claude, ChatGPT и Codex на роутере SNR с помощью AmneziaWG и PBR",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/bothub/articles/1121002/?utm_campaign=1121002&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T21:25:23"
+      "url": "https://habr.com/ru/companies/nag/articles/1121354/?utm_campaign=1121354&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-17T11:36:51"
     },
     {
-      "title": "Мосбиржа запустила собственный МСР-коннектор для ИИ-агентов",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/investments/news/2026/12/17/1421295-zapustila-msr-konnektor",
-      "published": "2026-12-16T21:00:00"
+      "title": "Yandex B2B Tech расширила возможности разработки ПО с ИИ для бизнеса",
+      "source": "CNews",
+      "url": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
+      "published": "2026-12-17T11:36:00"
     },
     {
-      "title": "Мосбиржа запустила собственный МСР-коннектор для ИИ-агентов - Ведомости",
+      "title": "РГУП запатентовал более 10 изобретений с ИИ для науки и образования - РАПСИ",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1hxRUZkOUZUQ0p5cXc0eWNqTVhQY2FST0p3SmRKQlhWNHlXQTh3UXRKTkRJRF9UbXhEZTA3eTA2R25sbDJBOXFLdFp1UEdZamxXRFZvODNweHlUdWpTdXJ3WW90dm1GYzUwSG1fcTU5T1VvaHFkZU0wdjlyMlpPaDhrSnpZN1AtLUhhZg?oc=5",
-      "published": "2026-12-16T21:00:00"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80clhWWXIyNlVSSGRqUGRONE1WSnJoRUlfVl9YSVVQWDhuQVBCdDJQRmF2cnJndndxVkdqdHhEb3dXUkNWYjlUWEFBZzY2eUprOHlmdklKQUdVUXB2S2Y4eUZSVHBIa3pGWmZrZzBveEJCdHc?oc=5",
+      "published": "2026-12-17T11:35:27"
     },
     {
-      "title": "Markdown-first: архитектура веба в эпоху ИИ",
+      "title": "Комитет Госдумы одобрил ужесточение ответственности за майнинг в дата-центрах",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/komitet-gosdumy-odobril-uzhestochenie-otvetstvennosti-za-majning-v-data-tsentrah.html",
+      "published": "2026-12-17T11:32:13"
+    },
+    {
+      "title": "Росатом и МГУ будут вместе развивать ИИ в рамках стратегического партнерства",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28427589",
+      "published": "2026-12-17T11:27:56"
+    },
+    {
+      "title": "Adobe добавила функцию полного отключения генеративного ИИ в Lightroom и Photoshop",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120996/?utm_campaign=1120996&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-16T20:42:46"
+      "url": "https://habr.com/ru/articles/1121402/?utm_campaign=1121402&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-17T11:27:43"
     },
     {
-      "title": "Боты захватывают интернет — в 2026 году они впервые обогнали людей по числу запросов",
+      "title": "Разделяй и проверяй: как Альфа-Банк собрал операционный департамент из ИИ-агентов - Forbes.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTlKTlVxX1NldFJhRUhjVnJqamphNXZJcUowcHBnOVJ1Um9ieC1zaDNXWmNLSm43Z294TzdHZWlFVnNBX1ZJTFljQVZqNUpXWE53SlJaMld6Mm04bGhrOXEzZVF2b3RkSk5XbmNoUXR1ZnZCM1Zpa213UXI0eEJPblJQZ0hqd2NQZ085QnhuZGs1WDZESWJUU3RTQUFnWnV0RzRibUl6TWNGQnRKZzJXaU9wdmgyZFRIa2RIaA?oc=5",
+      "published": "2026-12-17T11:18:08"
+    },
+    {
+      "title": "Технологические кошки-мышки: на каждое ограничение США Китай находит новую лазейку к ИИ-чипам Nvidia",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152744",
-      "published": "2026-12-16T20:35:00"
+      "url": "https://3dnews.ru/1152764",
+      "published": "2026-12-17T11:16:00"
+    },
+    {
+      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1121380/?utm_campaign=1121380&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-17T11:10:31"
     }
   ]
 }
