@@ -1,104 +1,105 @@
 {
-  "timestamp": "2026-12-17_20-56",
-  "total_articles": 95,
+  "timestamp": "2026-12-18_01-26",
+  "total_articles": 96,
   "sources": {
-    "ТАСС": 1,
+    "ТАСС": 3,
     "Интерфакс": 1,
     "Коммерсантъ": 1,
-    "Ведомости": 5,
+    "Ведомости": 4,
     "Digital_Russia": 4,
     "Habr_AI": 21,
     "CNews": 18,
-    "3DNews": 14,
+    "3DNews": 13,
+    "Don't Worry About the Vase": 1,
     "ИИ комплаенс и этика": 1,
     "Google News": 29
   },
   "top_keywords": [
     [
       "ИИ",
-      72
+      71
     ],
     [
       "AI",
-      13
+      14
     ],
     [
       "ESG",
-      10
+      9
+    ],
+    [
+      "искусственный интеллект",
+      5
+    ],
+    [
+      "Минцифры",
+      4
     ],
     [
       "регулирование",
       3
-    ],
-    [
-      "Минцифры",
-      3
-    ],
-    [
-      "искусственный интеллект",
-      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Студент из США заявил, что с помощью ИИ восстановил документы по делу Эпштейна",
+      "title": "Разработчикам могут выделить до 100 млн рублей на пилотное внедрение ИИ - Ведомости",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRE10RDlmSklXeVVfbGhKeHEwcUFndnVBS2hNWG5IZmQ2UG1TMFpERDNHcl9LeVgwRkRjeXE1MDQzMkVmUDlNZmxtMFlsaEFwVDF1cTVFV3VOM1NxRElUVjl0QklZdG1rTEtfd2R6TThlVGYzZlRxLWNLNWNzVDBxMHlzUW52RXlsLWJFS2x3?oc=5",
+      "published": "2026-12-17T21:30:30"
+    },
+    {
+      "title": "Бизнес предложил пересмотреть условия субсидирования разработки ИИ-чипов - Ведомости",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1pHSFh2eFRNS0RrSVNkcEhjQldfOG5DQXFNMFdMX0o5V2hLSnBlcEdOdUx1azhiQWluMzQyZUVQUDctZTJvcHBVQklnS2NGdVBFRlB2QXEzUmdDVnlRc2xfaURITGYzRV8xOGxzdmlKMGVNS1hjZkloN0w2Qk4xQmlYRmQxTlNKUnNlRDQ1YlNPUU1mYmdFY1FjcjlreFhCWnRhUjZYRWZFZXl5LVE?oc=5",
+      "published": "2026-12-17T21:29:26"
+    },
+    {
+      "title": "Трамп обсудил с Си Цзиньпином единые меры регулирования ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28429487",
-      "published": "2026-12-17T17:29:32"
+      "url": "https://tass.ru/ekonomika/28429945",
+      "published": "2026-12-17T21:00:10"
     },
     {
-      "title": "Почти 70% россиян хотели бы видеть маркировку ИИ-контента - RB.RU",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWRnSmVnTXUwYS1PZFQ1SEV2dGl3RHZ3aVJEV3JtSW5LUEZ4ZGNpN0JsSEw2ZzFCVGk1SDJrazFoaXhNTE9IMWlWZG5VRXMtTW9DVnV4Rjdwd3NtUGUwR2NabXBPX1ZlT0p2SFQ5emNDOXBHaVoxYTMzRkgzc2U4N1VhTU5zUWYyd25IUE5UTGR3SEJId3VoRXVUMDI2ZU9QTjVjanAwLWVvLXpJcVRTT0p0WEpqRnl4T3FIM2J4TVV1OE5DYlE?oc=5",
-      "published": "2026-12-17T17:15:00"
-    },
-    {
-      "title": "Крипта в законе // Как формируется легальный российский рынок торгов биткойном и эфиром",
-      "source": "Коммерсантъ",
-      "url": "https://www.kommersant.ru/doc/9187699",
-      "published": "2026-12-17T16:53:01"
-    },
-    {
-      "title": "В Anthropic считают, что технологическая сингулярность уже началась",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/otus/articles/1121576/?utm_campaign=1121576&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-17T16:34:59"
-    },
-    {
-      "title": "Белоусов заявил об активном внедрении ИИ в войска беспилотных систем",
+      "title": "“Единая Россия” активно использует ИИ в своей работе",
       "source": "Интерфакс",
-      "url": "https://www.interfax.ru/russia/1136355",
-      "published": "2026-12-17T16:22:00"
+      "url": "https://www.interfax.ru/russia/1136364",
+      "published": "2026-12-17T21:00:00"
     },
     {
-      "title": "Белоусов заявил об активном внедрении ИИ в войска беспилотных систем - Интерфакс",
+      "title": "Новая статья: За человечеством должок! Когнитивный",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152299",
+      "published": "2026-12-17T21:00:00"
+    },
+    {
+      "title": "“Единая Россия” активно использует ИИ в своей работе - Интерфакс",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JRlNucktvWkdpYXBzWXp3dUdFQXFpS1ZPRXYtWHRjN29pNUVoald6RVlUcW4yNHRPM3l0LXQza0xmMVJRbmplT25iX2lVaW_SAUtBVV95cUxPUDNVUUV1NVkzTkFJTTlYOGcxUUpabFZldFRBT2VSTzFiOE5WWkN6V1QwQjFGaFlmUDFxQy01R2RhQ3E4ZHBOX2k1RDA?oc=5",
-      "published": "2026-12-17T16:22:00"
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yQnkwdE5nLVdiWm9MWmN2U0N5UERYUlo4cjVOdVlfRVI2d3VFbUN1MG9vOGRzZzRVdUhuWExKc043T0x0Yld0RUdUTWpXYXfSAUtBVV95cUxOLXRySldNUy1QRDNuUTdCbkNsZC1MNDM0eUFxaU5sdFZsLTZpQW1NblpGU2RXV2JBcmRhYUJJZDNaUTM2cU44MTFEMEk?oc=5",
+      "published": "2026-12-17T21:00:00"
     },
     {
-      "title": "Копилот, но не автопилот: ошибки AI-трансформации бизнеса",
+      "title": "Сыграть в го против квантового компьютера с ИИ теперь можно прямо в браузере — без регистрации и СМС",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152794",
+      "published": "2026-12-17T20:40:00"
+    },
+    {
+      "title": "Клин клином: Сэм Альтман пообещал победить дефицит оперативной памяти... с помощью ИИ",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152791",
+      "published": "2026-12-17T20:22:00"
+    },
+    {
+      "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1121560/?utm_campaign=1121560&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-17T15:50:30"
+      "url": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-17T19:49:41"
     },
     {
-      "title": "Укрощение строптивого ИИ: какие языки программирования помогают вайб-кодить эффективно",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/beeline_cloud/articles/1121552/?utm_campaign=1121552&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-17T15:38:21"
-    },
-    {
-      "title": "Рекомендательные системы на меньших видеокартах: метод «Сколтеха» и Сбербанка снизил потребление памяти GPU на 75–97%",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-17_rekomendatelnye_sistemy",
-      "published": "2026-12-17T15:37:00"
-    },
-    {
-      "title": "Компания Samsung анонсировала холодильник с ИИ — нейросеть будет следить за запасами продуктов - RB.RU",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEJFcHVFTE15aHlQcnRoQlhldlRWM25yUU9PbkhIa01jc1NkZm5HWUR4TldEejhQZDJ1Z2wtbzNlTWhDVTJqV25CSVk1eFNSUXBxYkQzdFU2T2RkMkNMRVhZWHd1OUcyZlV6UW11MlpCTzNLZmpMSE1JVkFsa0hNUldPSURzeUNydlVxU0FKU2ZuaGEySmZTekFqVEk1RmlUNWR4cEFpOFg0d1p5NFNn?oc=5",
-      "published": "2026-12-17T15:30:00"
+      "title": "Журнал Science признал математические открытия ИИ главным научным прорывом года",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28429837",
+      "published": "2026-12-17T19:04:10"
     }
   ]
 }
