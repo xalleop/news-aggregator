@@ -1,101 +1,102 @@
 {
-  "timestamp": "2026-12-19_14-03",
-  "total_articles": 67,
+  "timestamp": "2026-12-19_20-07",
+  "total_articles": 55,
   "sources": {
-    "ТАСС": 1,
     "Ведомости": 2,
-    "Habr_AI": 19,
-    "CNews": 3,
-    "3DNews": 15,
-    "VC_ru_Технологии": 2,
-    "Google News": 25
+    "Habr_Топ_День": 1,
+    "Habr_AI": 17,
+    "3DNews": 16,
+    "VC_ru_Технологии": 1,
+    "Epoch AI": 1,
+    "Don't Worry About the Vase": 1,
+    "Google News": 16
   },
   "top_keywords": [
     [
       "ИИ",
-      56
+      47
     ],
     [
       "AI",
-      9
+      7
     ],
     [
       "искусственный интеллект",
-      4
-    ],
-    [
-      "регулирование",
-      3
-    ],
-    [
-      "ESG",
       3
     ],
     [
       "Минцифры",
       1
+    ],
+    [
+      "регулирование",
+      1
+    ],
+    [
+      "ESG",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
+      "title": "Локальный ИИ-сервер на V100. Собирание шишек - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wRE00UmQ3bmw1MFhwS1FiVk1wQmhOMWxyNWR5TTc4Nmh3aFBxbEd3WmY2Tk80eXE3amhiM0QzZ0NZM0NSOHBobGU1N2FPUdIBWEFVX3lxTE5VR1FIOU92NmR4WHhGWlFpSENJMV9VeXh1c1ZNWjhYY3dNSDZ0TlRRclBKWTFURklxcHZ1R0E5aExvQm1jeEFRZGxoTE9VSmYxcHdPNDc2eUQ?oc=5",
+      "published": "2026-12-19T16:53:33"
+    },
+    {
+      "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
+      "source": "VC_ru_Технологии",
+      "url": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss",
+      "published": "2026-12-19T16:51:19"
+    },
+    {
+      "title": "Уже доказано, что ИИ скоро заменит 21 фундаментальную профессию (кликбейт) - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4b0h1M0dELUN1ME9jQ3FqZHB5eGlENlB4anN2NlNmTlU2eGYtV2ZVdXlBVWtqSm9GbURpZzBlNGFsWElDOEZnSW4zdGZfQdIBWEFVX3lxTFBjWkp1WExQSjlqSHdDbWI0aWQ1T2pabTR3dlNXVHB4YzhfQVI2bDFkalRZUkx4MmhYbGI5UkFDMmNrVjdyb0hEX0ZaajlTVVRIT0pCbWNoUXo?oc=5",
+      "published": "2026-12-19T16:18:19"
+    },
+    {
+      "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1122402/?utm_campaign=1122402&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T15:53:47"
+    },
+    {
+      "title": "Отдал свой голосовой чат ИИ‑пентестеру на выходные. Он нашел 24 дыры",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1122282/?utm_campaign=1122282&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T15:30:24"
+    },
+    {
+      "title": "Экс-ученый Google допустил катастрофу масштаба Чернобыля из-за ИИ - ВФокусе Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FYWViY0tvRHUycEdnd3dtdE9hZ2lOdWluR3JMdjN1cjcyZlU2Q1oxcUVuQndtY29LTXVwcElhd0NvS1ZUcWI4SC1HNmg3ZzF3MU5aZktCTzRjODdVb19tWGo1N2Nha1hyZmo3dklQOWdhTmtwU0hj?oc=5",
+      "published": "2026-12-19T15:22:42"
+    },
+    {
+      "title": "The Economist: развитие ИИ приведет к исчезновению многих профессий - Эксперт",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazFnS0p6dmxodlZUQ2w5M2JHdW12YjBob0dzQURneVM1Q1N6blI3cFRHUWNrSmJHNTE1Y19iRERsR2kwdEdrZl9tcGRfUXU1UXFYc0swcW9tUTdLMXZzUk5oR0JDR2huaENWQnJlQlUzUGhiNVRmZGEwUm1kMHR1blgweHRlYTllNXpsNTE0eFZxMUZpUVRFQVdSTDM?oc=5",
+      "published": "2026-12-19T14:49:00"
+    },
+    {
+      "title": "«Устроит Чернобыль»: ведущий специалист Google по ИИ уволился из-за опасений - RTVI",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlB0VnhQdzBickxYcXUwZ2hqalZsLXE0V0JjNmxOWGt0amNjYWNaaWdNSzlDZ3NEUmtjWWwtR01nNXh3QmZVbzJEcTNsWjNLcTRkOEViNlp4MlEyXzFGeHA4TjVwVm13SzgzVG9Dam40YXZpMFVIa2xuMEdFbEF3aHBhU2Vqc2pxSFdMZFdUQk5wcE44WmdMSk5OMU5QZlRTVVJ0ZjhfUQ?oc=5",
+      "published": "2026-12-19T14:26:38"
+    },
+    {
+      "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152858",
-      "published": "2026-12-19T10:59:00"
+      "url": "https://3dnews.ru/1152862",
+      "published": "2026-12-19T14:25:00"
     },
     {
-      "title": "В ООН поддержали выдвинутый РФ проект резолюции по ИИ",
-      "source": "ТАСС",
-      "url": "https://tass.ru/politika/28435017",
-      "published": "2026-12-19T10:46:30"
-    },
-    {
-      "title": "«Это как заниматься безопасностью полётов, когда сам самолёт пытается вас обмануть». Ведущий специалист по безопасности ИИ ушел из Google - iXBT.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMnFsX2VVWmR4Sml5QWNtc2FLT1ExcGVyUWN0N2xXV2ExS2hQQUFiU2doYTlfMm9xTFduNnd4NS1TQVE1ZGFxRGJuRF85WTJ4OHR4WkRjZ0VGSUNZazBObXRWQlV1Z0ZrTUVvejVtWnQtNC1NRzB4djAySmRobnk0c0JxWWVYOXFEUjFfOG9YQkxzWlFnMHVsWUNjZDFkTGhvNG44VG9XQlNVSVBpQWkzbE1Mb180QjdOQ1hESGxTSHlUMy1nVXBuX3hqVWNHcmdjdC05OWFiSUxWUlB1RWpiZmgwTTVITXd1Vnp1dWhMT0o1QUFyNXQ4OUtsbkNtQzZyZUpxcS1iczTSAY4CQVVfeXFMTmZlakJiQ2pfQ0dmNFNfYzBxazNIb3F4Rm5xUUR3b3paLWc1dURJcVFUaTY0bmRrY3k2SkhMUGNVYUVid2pzRXFEOFYyOHYzMmYzUDFBR1g2dThBdWZJd2JOSExUQVlhOEJseEtUZWx6RHl6UE1GWGJXWlhPMjk2TmFfX2IwLVdrc2ZUSHIzVHUzbVMzbnpTcjZWZWtvX1hEbWEtS2JOV3c1NHJJal9IX2VnNmdvVkt6RWQ2cE9zV3ExNGJSUFU2dkI2S2xydmNDbEtBWUdpUGQtc19oUFVzbWFaRllaeDdJQTYyeVVueVBXOFBRN05xVTBKSzBNZy1BNDJKaTlRN3ZSbmxkbUdR?oc=5",
-      "published": "2026-12-19T10:37:00"
-    },
-    {
-      "title": "Загрязнение воздуха от дата-центров для ИИ стало заметно даже из космоса - GISMETEO.Новости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVExyU0o1Q1doWWtkRkRIUzNJLVY0dTFDY25rdUhLeE5iWDlLa2NKcURjbDIwWktJQW96WFNvdlhDWFNNQVpaNzNSOTFrdkpPQnJtTHpERVluc2g0eUNSV3lQUzlIUU1yaG1pblVyRUZaRWpEdW83M3dfOWpoN3JLVURQdXhVNXJBbUVON1ptVmhxZkZsa3VvVHFHRGlJYlI4ZmxCMmV1aHVPSDhPV1lxQTRaaw?oc=5",
-      "published": "2026-12-19T10:33:00"
-    },
-    {
-      "title": "Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»",
+      "title": "Как превратить книгу в ИИ-агента, который применяет её идеи к вашим задачам",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122334/?utm_campaign=1122334&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-19T10:11:29"
-    },
-    {
-      "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122322/?utm_campaign=1122322&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-19T09:47:58"
-    },
-    {
-      "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске - Хабр",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42cVhVbUxRd1NqbVFnaURBMlR5VkNPeVRTaXJLeE1LZFpXb0NiZC1JRTFxS2J1YTNxbnIyNkFaQS1WRXY1OTBjbmpKcVZpUdIBWEFVX3lxTE5ULThHNGJwSmI3T09heWRRVlFTc2VzMDNwSG1IQjBPSnFPeWY4NFNzdFd2NUhOdUxFcGVlQVAzakZaMl9fOE1oNHQ5LTdMS2dCUUxPaDM0dUY?oc=5",
-      "published": "2026-12-19T09:47:58"
-    },
-    {
-      "title": "«Чёрное зеркало», сезон 2: как продать 190 млн. аккаунтов, не зная, какие из них детские",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122320/?utm_campaign=1122320&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-19T09:22:06"
-    },
-    {
-      "title": "Google может объединить технологии Intel и TSMC в будущих ИИ-ускорителях TPU v10",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/selectel/articles/1121746/?utm_campaign=1121746&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-19T09:00:55"
-    },
-    {
-      "title": "Нил Нанда ушёл из Google и призвал замедлить разработку ИИ - Tproger",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVpueVF3TjFrV0pHa3RoMU54UUYtaFFza1N5bVJ1V1I3RXhKMVUxVE5oVlI5YkMxenE4dDJGdkVPNTkxeHljNGxTbzV6SkdYTjRIMmljd0twU3Z6TTFmeUFQeGFleTdHazhtOUs1QTVXU0NVRDNCUkV0cGhqV3Q5WXBjRHZ3Yi1YYUE?oc=5",
-      "published": "2026-12-19T08:37:30"
+      "url": "https://habr.com/ru/articles/1122382/?utm_campaign=1122382&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T13:58:26"
     }
   ]
 }
