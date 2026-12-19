@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-12-19_01-24",
-  "total_articles": 88,
+  "timestamp": "2026-12-19_14-03",
+  "total_articles": 67,
   "sources": {
-    "Интерфакс": 1,
-    "Ведомости": 3,
-    "Digital_Russia": 2,
-    "Habr_Топ_День": 1,
+    "ТАСС": 1,
+    "Ведомости": 2,
     "Habr_AI": 19,
-    "CNews": 16,
-    "3DNews": 14,
-    "VC_ru_Технологии": 3,
-    "Epoch AI": 1,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 27
+    "CNews": 3,
+    "3DNews": 15,
+    "VC_ru_Технологии": 2,
+    "Google News": 25
   },
   "top_keywords": [
     [
       "ИИ",
-      72
+      56
     ],
     [
       "AI",
-      15
-    ],
-    [
-      "ESG",
-      6
-    ],
-    [
-      "Минцифры",
-      5
+      9
     ],
     [
       "искусственный интеллект",
-      2
+      4
     ],
     [
       "регулирование",
-      2
+      3
+    ],
+    [
+      "ESG",
+      3
+    ],
+    [
+      "Минцифры",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Президент США готов работать с конгрессом и КНР над контролем за ИИ",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/world/1137630",
-      "published": "2026-12-18T22:01:00"
+      "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152858",
+      "published": "2026-12-19T10:59:00"
     },
     {
-      "title": "Президент США готов работать с конгрессом и КНР над контролем за ИИ - Интерфакс",
+      "title": "В ООН поддержали выдвинутый РФ проект резолюции по ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/politika/28435017",
+      "published": "2026-12-19T10:46:30"
+    },
+    {
+      "title": "«Это как заниматься безопасностью полётов, когда сам самолёт пытается вас обмануть». Ведущий специалист по безопасности ИИ ушел из Google - iXBT.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5menU2dzZDNmNIcC1uTmpLcDZxMVlsU1FnQ3k0dG1DbDI3RXVvQ2JKOHg1SkkwQjd1TTB1LWxZeTltcGdkdk9FWmlnYWNYd9IBS0FVX3lxTE85b1VRZEtYTmtBTFdEMnFBNWNGc3Q0M2FmcnJZWlVEMDBBMWFvXzNvVUd2cDdHRnZIcmZDSjd5V1MzbGtnaEVaN2J2Yw?oc=5",
-      "published": "2026-12-18T22:01:00"
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMnFsX2VVWmR4Sml5QWNtc2FLT1ExcGVyUWN0N2xXV2ExS2hQQUFiU2doYTlfMm9xTFduNnd4NS1TQVE1ZGFxRGJuRF85WTJ4OHR4WkRjZ0VGSUNZazBObXRWQlV1Z0ZrTUVvejVtWnQtNC1NRzB4djAySmRobnk0c0JxWWVYOXFEUjFfOG9YQkxzWlFnMHVsWUNjZDFkTGhvNG44VG9XQlNVSVBpQWkzbE1Mb180QjdOQ1hESGxTSHlUMy1nVXBuX3hqVWNHcmdjdC05OWFiSUxWUlB1RWpiZmgwTTVITXd1Vnp1dWhMT0o1QUFyNXQ4OUtsbkNtQzZyZUpxcS1iczTSAY4CQVVfeXFMTmZlakJiQ2pfQ0dmNFNfYzBxazNIb3F4Rm5xUUR3b3paLWc1dURJcVFUaTY0bmRrY3k2SkhMUGNVYUVid2pzRXFEOFYyOHYzMmYzUDFBR1g2dThBdWZJd2JOSExUQVlhOEJseEtUZWx6RHl6UE1GWGJXWlhPMjk2TmFfX2IwLVdrc2ZUSHIzVHUzbVMzbnpTcjZWZWtvX1hEbWEtS2JOV3c1NHJJal9IX2VnNmdvVkt6RWQ2cE9zV3ExNGJSUFU2dkI2S2xydmNDbEtBWUdpUGQtc19oUFVzbWFaRllaeDdJQTYyeVVueVBXOFBRN05xVTBKSzBNZy1BNDJKaTlRN3ZSbmxkbUdR?oc=5",
+      "published": "2026-12-19T10:37:00"
     },
     {
-      "title": "Кто заплатит за знания, которыми питается искусственный интеллект? - UN News",
+      "title": "Загрязнение воздуха от дата-центров для ИИ стало заметно даже из космоса - GISMETEO.Новости",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzaEdiUXQ2QlVPSE52aEFTNVdOc256OWM0MmN0TmxWb1pHdXFBVnVkeV9YUGdhRDVsWWRueVNVNnUzcDY5MHBtME8yZ25KQ2g5QmdNZ0ZfMA?oc=5",
-      "published": "2026-12-18T21:48:58"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVExyU0o1Q1doWWtkRkRIUzNJLVY0dTFDY25rdUhLeE5iWDlLa2NKcURjbDIwWktJQW96WFNvdlhDWFNNQVpaNzNSOTFrdkpPQnJtTHpERVluc2g0eUNSV3lQUzlIUU1yaG1pblVyRUZaRWpEdW83M3dfOWpoN3JLVURQdXhVNXJBbUVON1ptVmhxZkZsa3VvVHFHRGlJYlI4ZmxCMmV1aHVPSDhPV1lxQTRaaw?oc=5",
+      "published": "2026-12-19T10:33:00"
     },
     {
-      "title": "LG представила самый яркий в мире 5K2K OLED-монитор UltraGear evo GX9 — 45 дюймов и ИИ-помощник геймера",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152848",
-      "published": "2026-12-18T21:27:00"
+      "title": "Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1122334/?utm_campaign=1122334&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T10:11:29"
     },
     {
-      "title": "Жестокое обращение с ИИ может вызвать недоверие к людям и угрожать им, считают ученые - Компьютерра",
+      "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1122322/?utm_campaign=1122322&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T09:47:58"
+    },
+    {
+      "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске - Хабр",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXhRTzRCRWMyeS1GYm1Hb0U2cVV2ZWFmSnVycTlPTzF1VW90S1c5SUpRaTJYZTA1Rzc5WWRxYkN1WlplSGstdUw2dEV0dGZJRmdhcUVGbThVdEU2WGpibzBlUEZaTmhDS2l3clVWRFYtODNzcnJfZFZ6ZURkX3NOS0hSNFUtaHdFZFRTd2Y2c01PcXZCWl9EVy1JZENMbUY0NjBNSGxicHNzZnVsV1JIdmd2b21idEVIY0ItZjZLeWNpRWdY?oc=5",
-      "published": "2026-12-18T21:22:30"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42cVhVbUxRd1NqbVFnaURBMlR5VkNPeVRTaXJLeE1LZFpXb0NiZC1JRTFxS2J1YTNxbnIyNkFaQS1WRXY1OTBjbmpKcVZpUdIBWEFVX3lxTE5ULThHNGJwSmI3T09heWRRVlFTc2VzMDNwSG1IQjBPSnFPeWY4NFNzdFd2NUhOdUxFcGVlQVAzakZaMl9fOE1oNHQ5LTdMS2dCUUxPaDM0dUY?oc=5",
+      "published": "2026-12-19T09:47:58"
     },
     {
-      "title": "Продажи компакт-дисков в США стремительно растут — зумеры устали от бездушных соцсетей и жадности стримингов",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152846",
-      "published": "2026-12-18T20:46:00"
+      "title": "«Чёрное зеркало», сезон 2: как продать 190 млн. аккаунтов, не зная, какие из них детские",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1122320/?utm_campaign=1122320&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T09:22:06"
     },
     {
-      "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152845",
-      "published": "2026-12-18T20:16:00"
+      "title": "Google может объединить технологии Intel и TSMC в будущих ИИ-ускорителях TPU v10",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/selectel/articles/1121746/?utm_campaign=1121746&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-19T09:00:55"
     },
     {
-      "title": "Россиянам с eSIM грозит отключение связи — Минцифры потребует повторно подтвердить личность до 15 марта",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152842",
-      "published": "2026-12-18T20:06:00"
-    },
-    {
-      "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152841",
-      "published": "2026-12-18T19:41:00"
-    },
-    {
-      "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152837",
-      "published": "2026-12-18T19:08:00"
+      "title": "Нил Нанда ушёл из Google и призвал замедлить разработку ИИ - Tproger",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVpueVF3TjFrV0pHa3RoMU54UUYtaFFza1N5bVJ1V1I3RXhKMVUxVE5oVlI5YkMxenE4dDJGdkVPNTkxeHljNGxTbzV6SkdYTjRIMmljd0twU3Z6TTFmeUFQeGFleTdHazhtOUs1QTVXU0NVRDNCUkV0cGhqV3Q5WXBjRHZ3Yi1YYUE?oc=5",
+      "published": "2026-12-19T08:37:30"
     }
   ]
 }
