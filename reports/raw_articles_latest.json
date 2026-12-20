@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20_20-21",
-  "total_articles": 47,
+  "timestamp": "2026-12-21_00-53",
+  "total_articles": 46,
   "articles": [
     {
       "title": "Заявка Samsung указала на подготовку ИИ-приложения для заметок и аудио",
@@ -8,18 +8,6 @@
       "source": "ТАСС",
       "published": "2026-12-20T17:00:09",
       "description": "Ведомство приняло документы 14 декабря, сейчас они находятся на рассмотрении",
-      "tags": [],
-      "category": "general_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Ставрополье начнет контролировать вывоз мусора при помощи ИИ в 2027 году",
-      "url": "https://tass.ru/obschestvo/28436673",
-      "source": "ТАСС",
-      "published": "2026-12-20T13:41:22",
-      "description": "Первым к новой системе подключат Ставрополь, а затем и другие муниципалитеты края",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -39,7 +27,53 @@
       ]
     },
     {
-      "title": "Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?",
+      "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+      "url": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-20T20:00:05",
+      "description": "<img src=\"https://habrastorage.org/extt/4c/d0/e0/4cd0e0b56d57a09c6864153f961a64e1.png\" /><p>Агенту поручили посчитать заказы клиента. Он три раза вызвал <code>list_orders</code> и ответил, что список неполный. В эталоне тоже три вызова <code>list_orders</code> и тот же ответ.</p><p>Сколько заказов увидел агент?</p><p>Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт по кругу.</p><p>Этот случай я нашёл в логах <a href=\"https://github.com/agent-axiom/agent-reliability-benchmark\" rel=\"noopener nofollow\">Agent Reliability Benchmark</a>. Когда я пересчитал результаты двумя способами, оба дали ровно <strong>418 зачётов из 480</strong>. Если бы я ограничился сводной таблицей, то решил бы, что проверки взаимозаменяемы. Разница обнаружилась, когда я сравнил списки прошедших тестов.</p> <a href=\"https://habr.com/ru/articles/1122756/?utm_campaign=1122756&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
+      "url": "https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-20T19:13:58",
+      "description": "<img src=\"https://habrastorage.org/extt/61/86/b3/6186b37668977e8685c11774b79245fa.jpg\" /><p>Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ. Десять уволились сами, прямо указав на проблемы с безопасностью. Jacob Coxon из Anthropic оценил вероятность уничтожения человечества ИИ в ближайшие 10 лет в 10%. Neel Nanda из Google DeepMind предупредил об угрозе «ИИ-Чернобыля».</p><p>Параллельно Anthropic объявила: начиная с Claude Fable 5.2, модели намеренно делают глупее в области создания LLM. Причина — алгоритмические улучшения легко распространяются, и с их помощью можно собрать мощную модель без защитных механизмов.</p><p>Я читаю это и думаю: мы на правильном пути.</p><p>Потому что последние 6 месяцев я строю SecureShield Mobile + Peace Architect — локальный AI-комплекс, который не зависит от решений корпораций. И сегодня расскажу, как это работает изнутри: с ошибками, костылями и реальными цифрами.</p><p>Сразу к делу: у меня Ubuntu 24.04 на ПК, Xiaomi Redmi A2+ на Android 10, Ollama с 4 моделями локально (llama3.2, qwen3:8b, phi4:14b, tinyllama), и 0 облаков. Ни одного. Все сервисы на 127.0.0.1.</p> <a href=\"https://habr.com/ru/articles/1122746/?utm_campaign=1122746&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+      "url": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-20T18:34:41",
+      "description": "<p>Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю (<a href=\"https://habr.com/ru/articles/1119258/\" rel=\"noopener nofollow\">прошлая статья</a>). Сегодня вышла версия 0.1.5, и в ней три решения, о которых хочется рассказать подробно: как дать локальному ИИ-агенту выполнять команды на серверах, как сделать общий ввод на несколько хостов так, чтобы набранное никогда не уходило туда, куда вы не собирались, и как переподключать оборвавшиеся сессии, не устроив «шторм» входов по всему парку.</p><p>Сначала о том, откуда взялся этот выпуск. После 0.1.3 (14 декабря) пришла пачка запросов: вынести вкладку в отдельное окно, переподключать сессии самим, научить туннели одноразовым кодам, включать старые алгоритмы SSH для старых коммутаторов, выделять несколько файлов. Выпускать это по частям мы не стали: 0.1.4 не было, всё вошло в 0.1.5. Неделя без выходных — и сегодня в списке изменений 39 новых пунктов, больше 30 исправлений и 32 задачи с GitHub. Несколько крупных пожеланий (например, вторая часть сценариев входа) перенесены в 0.1.6.</p><p>Сразу о рамках. Значительная часть кода написана ИИ-ассистентами, в README это сказано прямо. Каждое изменение проходит CI на трёх системах, около половины кода — тесты. Всё, что проверялось руками на настоящем железе, в списке изменений помечено отдельно, а то, что не проверялось, названо. Ниже я тоже говорю, где проверено только автотестами.</p> <a href=\"https://habr.com/ru/articles/1122736/?utm_campaign=1122736&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?",
       "url": "https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_campaign=1115270&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-20T16:52:03",
@@ -223,77 +257,18 @@
       ]
     },
     {
-      "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
-      "url": "https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-19T19:18:13",
-      "description": "<img src=\"https://habrastorage.org/extt/61/55/42/6155426b4ca42df993fd6b940d7f2b54.jpeg\" /><p>Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты.</p><p>Ссылку на сам сайт я, разумеется, публиковать не буду. Я не специалист по информационной безопасности (ИБ) и не занимаюсь реверс-инжинирингом профессионально, но мне стало интересно проверить, насколько далеко можно продвинуться в анализе такого установщика с помощью современного ИИ-агента (в моём случае — Cursor). Отдельно отмечу, что этот аккаунт и почта созданы специально для публикации — чтобы не раскрывать личные данные на случай, если авторы разобранного ПО окажутся недовольны таким вниманием.</p> <a href=\"https://habr.com/ru/articles/1122478/?utm_campaign=1122478&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Посмотреть, как это было</a>",
+      "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
+      "url": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu",
+      "source": "3DNews",
+      "published": "2026-12-20T15:14:00",
+      "description": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение &mdash; доказательство гипотезы Пуанкаре российским математиком Григорием Перельманом. Теперь же всего за несколько месяцев искусственный интеллект претендует на решение сразу трёх таких задач. Очередное потенциальное достижение принадлежит экспериментальной нейросети OpenAI, которая представила доказательство гипотезы Бёрча &mdash; Свиннертона-Дайера, остававшейся нерешённой более 60 лет. Источник изображения: нейросеть AIArena",
       "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "hardware"
       ],
       "category": "tech_news",
       "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Решение сложных задач доступными локальными моделями (возможно?)",
-      "url": "https://habr.com/ru/articles/1122472/?utm_campaign=1122472&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-19T19:09:57",
-      "description": "<img src=\"https://habrastorage.org/extt/a2/1f/da/a21fda01d8a7b593247270915cdb6ae9.webp\" /><p>AI для многих из нас стал повседневным инструментом, важным помощником, который всегда под рукой. Он упрощает жизнь и в чём-то даже даёт нам тот самый «режим Бога». Мы можем делать многое значительно быстрее и браться за задачи, на которые раньше просто не хватало времени.</p><p>Но что, если однажды доступа к топовым моделям не станет? (<em>Как такое может произойти — оставим за рамками. Ну а вдруг?! В жизни всякое бывает). </em>Как тогда быть? Как решать задачи, с которыми доступная нам модель самостоятельно не справляется? Варианты на выбор: используем то, что есть, но тратим больше времени на проверку результатов; берём доступную модель и пробуем сделать из неё нечто большее, в идеале следующую более умную версию; твой вариант — в комментариях.</p><p>Варианта «вообще не использовать» лично я для себя не вижу 🤷‍♂️ О чём, собственно, статья? Давайте на практике проверим второй вариант: попробуем заставить доступную модель решать задачи, которые ей самой, без дополнительной помощи, пока не под силу.</p> <a href=\"https://habr.com/ru/articles/1122472/?utm_campaign=1122472&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Как я усилил локальную модель</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "MITNC — лицензия против Anthropic&amp;Co",
-      "url": "https://habr.com/ru/articles/1122464/?utm_campaign=1122464&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-19T18:55:06",
-      "description": "<p>Сегодня 19 декабря 2026, несколько часов назад была опубликована лицензия. Я сам ходил с подобными мыслями ещё несколько месяцев. Обсуждал тогда с коллегами, проблему open source и т.н. \"ai\"— бума кодогенерации. Того самого open source в&nbsp;который сам, как&nbsp;и многие другие вкладывал время и душу годами. И вот лидеры аэай взяли открытый код и используют его, вытесняют его, обучились на&nbsp;нём, зарабатывают, и авторское право уже выглядит мерцающим призраком, и многие мейнтенеры в&nbsp;кризисе&nbsp;— профессиональном, смысловом. </p><p>В&nbsp;какой‑то момент я даже думал удалить свои проекты с&nbsp;github, потом эта мысль трансформировалась в&nbsp;идею запретительной лицензии&nbsp;— чтобы делать открытый софт для&nbsp;людей, а&nbsp;не&nbsp;для&nbsp;машин корпораций, зарабатывающих на&nbsp;нём без&nbsp;твоего участия и даже звёздочки на&nbsp;гитхаб, не&nbsp;то что&nbsp;благодарности. </p><p>Сегодня друг прислал ссылку на&nbsp;быстро набирающие обороты реализацию данной идеи: </p><p><a href=\"https://github.com/the-shop/mitnc\" rel=\"noopener nofollow\">https://github.com/the-shop/mitnc</a></p><p>Полагаю эта новость хороший повод вернуться к идеи, а инициатива, думаю привлечёт заслуженное внимание :-)<br /></p> <a href=\"https://habr.com/ru/articles/1122464/?utm_campaign=1122464&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Справка llama.cpp: параметры сэмплирования (sampling params)",
-      "url": "https://habr.com/ru/articles/1114766/?utm_campaign=1114766&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-19T18:23:36",
-      "description": "<img src=\"https://habrastorage.org/extt/85/9f/2e/859f2ef24e1fac1395d5950eb72f40b9.jpg\" /><p><code>Внимание: это не мануал и не подробное руководство по всем возможностям и способам работы с llama.cpp. Здесь в краткой форме описаны основные команды и параметры этого дистрибутива: как они работают, для чего нужны, возможные значения и примеры использования. Данная справка не претендует на абсолютную полноту и самую точную трактовку, она распространяется как есть и призвана лишь помочь начинающим и практикующим специалистам. При подготовке справки использовался ИИ, изучалась оригинальная документация, а также исследовался исходный код. Рекомендуется к прочтению и использованию тем, кто работает с локальными LLM в llama.cpp (включая llama-cli, llama-completion и llama-server).</code></p><p>Последняя дата валидации: <strong>19.12.2026</strong>.</p><p>Последняя используемая версия <strong>llama.cpp</strong>:<br /> <code>version: 0.8.0-dev (build 12014, commit aa588a346); built with GNU 11.4.0 for Linux x86_64</code></p><p>Вводная часть и навигация по частям справки тут:<br /> <a href=\"https://habr.com/ru/articles/1107998\" rel=\"noopener nofollow\">https://habr.com/ru/articles/1107998</a></p><p>В этой части описываются <strong>Sampling Params</strong> (параметры сэмплирования) <strong>llama.cpp</strong>.</p><p>Признаюсь, я был сильно удивлен, ознакомившись более подробно с возможностями настройки поведения моделей через алгоритмы сэмплирования в <strong>llama.cpp</strong>.</p><p>Затрагиваются следующие параметры сэмплирования: temperature (+dynamic temperature), top-k, top-p, min-p, presence-penalty, repeat-penalty, frequency-penalty, top-n-sigma, typical-p, adaptive-p, XTC-фильтрация, DRY-сэмплер, адаптивный алгоритм сэмплинга Mirostat. Также в <strong>Sampling Params</strong> задаётся формат ответов модели через правила грамматики (“--grammar”), схемы JSON (“--json-schema”) и некоторые другие параметры.</p><p>Базовые настройки сэмплирования в <strong>llama.cpp</strong> пересекаются с настройками сэмплирования в других движках инференса, например: Hugging Face Transformers, vLLM, SGLang, TensorRT-LLM и других. В первую очередь это касается следующих параметров: temperature, top-k, top-p, min-p, repeat-penalty. Но <strong>llama.cpp</strong> также использует другие алгоритмы сэмплирования, например: top-n-sigma, typical-p, adaptive-p, XTC-фильтрацию, DRY-сэмплер, адаптивный алгоритм сэмплинга Mirostat и тд.</p><p>Таким образом, данная справка может пригодиться не только тем, кто работает с инференсом моделей в <strong>llama.cpp</strong>, но также и тем, кто использует другие популярные движки инференса, перечисленные ранее.</p><p>Параметры сэмплирования в <strong>llama.cpp</strong> полностью пересекаются между всеми утилитами: <strong>llama‑cli</strong>, <strong>llama‑completion</strong>, <strong>llama‑server</strong>.</p><p>Для каждого параметра сначала указывается его название, шаблон и краткое описание из штатной справки <strong>llama.cpp</strong>. Затем следует более развернутый комментарий.</p> <a href=\"https://habr.com/ru/articles/1114766/?utm_campaign=1114766&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее &rarr;</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
-      "url": "https://habr.com/ru/articles/1122458/?utm_campaign=1122458&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-19T18:03:16",
-      "description": "<img src=\"https://habrastorage.org/extt/43/e5/c6/43e5c6445546defd8279c49b877f7824.png\" /><p><strong>Перевод </strong>редакционной <a href=\"https://www.tandfonline.com/doi/full/10.1080/17439884.2026.2734713#d1e254\" rel=\"noopener nofollow\">статьи</a> журнала <em>Learning, Media and Technology,</em> где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы.<br /><strong>Авторы: </strong>Ben Williamson, Felicitas Macgilchrist, John Potter, Luci Pangrazio<br />Перевод выполнен с помощью гугл-транслейта, вычитан и отредактирован человеком. Смешные картинки отсутствуют в оригинальной публикации и добавлены в перевод для визуального комфорта читателей, не привыкших к академическим текстам.</p> <a href=\"https://habr.com/ru/articles/1122458/?utm_campaign=1122458&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
+        "искусственный интеллект",
         "ИИ"
       ]
     },
@@ -328,11 +303,11 @@
       ]
     },
     {
-      "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
-      "url": "https://3dnews.ru/1152865/paradox-interactive-prinugdaet-sotrudnikov-ispolzovat-iivrazrabotke-ugrogaya-posledstviyami-zaotkaz",
+      "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
+      "url": "https://3dnews.ru/1152265/free-online-ai-courses",
       "source": "3DNews",
-      "published": "2026-12-19T17:31:00",
-      "description": "Издательство игр Paradox Interactive, несмотря на прошлые нейросетевые скандалы, продолжает усердно внедрять искусственный интеллект в процессы разработки игр. На этот раз разработчиков в принудительной мере заставляют использовать ИИ в работе, в противном случае обещая &laquo;последствия&raquo; за неподчинение. Источник изображения: Paradox Interactive",
+      "published": "2026-12-20T21:00:00",
+      "description": "<img align=\"left\" border=\"0\" height=\"85\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/icons/2026/12/06/1152265.jpg\" width=\"120\" />Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи. Научиться пользоваться им может любой без финансовых трат, главное — выбрать подходящую образовательную площадку и не бояться сделать первый шаг.",
       "tags": [
         "tech",
         "hardware"
@@ -344,27 +319,11 @@
       ]
     },
     {
-      "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
-      "url": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu",
+      "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
+      "url": "https://3dnews.ru/1152887/ot-chipov-nvidia-do-litografov-asml-skandal-s-huangom-zastavlyaet-ssha-radikalno-ugestochit-eksportniy-kontrol",
       "source": "3DNews",
-      "published": "2026-12-20T15:14:00",
-      "description": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение &mdash; доказательство гипотезы Пуанкаре российским математиком Григорием Перельманом. Теперь же всего за несколько месяцев искусственный интеллект претендует на решение сразу трёх таких задач. Очередное потенциальное достижение принадлежит экспериментальной нейросети OpenAI, которая представила доказательство гипотезы Бёрча &mdash; Свиннертона-Дайера, остававшейся нерешённой более 60 лет. Источник изображения: нейросеть AIArena",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "искусственный интеллект",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
-      "url": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
-      "source": "3DNews",
-      "published": "2026-12-20T12:51:00",
-      "description": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Grok 4.7, хотя догнать лидеров ИИ-отрасли ей пока не удастся. Источник изображения: SpaceXAI",
+      "published": "2026-12-20T18:42:00",
+      "description": "Американские законодатели неожиданно приблизились к принятию самого масштабного за последние годы пакета ограничений на экспорт передовых полупроводниковых технологий. Ранним утром в воскресенье, 20 декабря, Сенат США единогласно одобрил законопроект, который может кардинально изменить правила международной торговли ИИ-ускорителями, оборудованием для производства чипов и даже затронуть разработчиков нейросетей. Уже в ближайшие дни документ может попасть на стол президента Дональда Трампа. Как    сообщает Politico, ещё недавно шансы на принятие этих ограничений считались невысокими. Однако ситуация резко изменилась после скандала вокруг генерального директора Nvidia Дженсена Хуанга (Jensen Huang), признавшегося в романе с руководительницей сингапурской компании Megaspeed, которую американские спецслужбы подозревают в сотрудничестве с китайской разведкой. Сама Megaspeed оказалась в центре расследования предполагаемой контрабанды ускорителей Nvidia в Китай.",
       "tags": [
         "tech",
         "hardware"
@@ -405,11 +364,41 @@
       ]
     },
     {
+      "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
+      "url": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
+      "source": "3DNews",
+      "published": "2026-12-20T12:51:00",
+      "description": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Grok 4.7, хотя догнать лидеров ИИ-отрасли ей пока не удастся. Источник изображения: SpaceXAI",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ОП просит власти уточнить регулирование для памятников в заповедных зонах - Ведомости",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU21WODFHWFdRdFphMWlpcWZOTWlwWmh3dXVNZnJmTDR5X0FZbnllb1poVkZRTlVmbjFhOGVKUXBwMmpSdUxqYl9GMWgwSlJXZ1lCdGV0TVJqT2E1d0NiYWZvV3dyd2pyZjBPYnU2WXc5NkxiSVdjLWx5MEVObVA0QnJUY0RTQzNKenRYdHltTDk0cWZaVVB4LVdFeE43U1JwYVpLcndadm4?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T21:47:38",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU21WODFHWFdRdFphMWlpcWZOTWlwWmh3dXVNZnJmTDR5X0FZbnllb1poVkZRTlVmbjFhOGVKUXBwMmpSdUxqYl9GMWgwSlJXZ1lCdGV0TVJqT2E1d0NiYWZvV3dyd2pyZjBPYnU2WXc5NkxiSVdjLWx5MEVObVA0QnJUY0RTQzNKenRYdHltTDk0cWZaVVB4LVdFeE43U1JwYVpLcndadm4?oc=5\" target=\"_blank\">ОП просит власти уточнить регулирование для памятников в заповедных зонах</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование"
+      ]
+    },
+    {
       "title": "Опрос показал, что 68% жителей США недовольны регулированием ИИ - АБН24",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2tKUGVTVk9fS3gzeE9EdU5QWVR4U2toYkE1ZGpmY3hsNUpLck1hanZsZGpDU0JHRWstNTFVa3pJNWplb0hwMnVrRGNOS0ZIT00xN2EzN09sMTJfTEs0SkZ2M3VNZXdVSHlLUVRTeHdMcE1HUTFUSjFRWmFkOGZ6S09ObDhmNXUxZzJ3TndnYm40b1hjR3NnV2Q2YWdOYkNwQU10bVRSRW12anM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDRhVkFnbEJldXFGTDg2czlwYWFReUhIV3l4U2hmZXVKLThwNE1NZHB6cXF5Tk05dkV4aDM3V3JyeFlGUTE3REVvYnkwcjV3ZVdhSkFydjZXYUxNNmtUUk1hazZEMDE1YTZDZ1JRVXhvSGE4WVRBc0h5WlFDeFNMOTFFQS1QNVNkblVrSGVrS0lCV1BYbnVtNkVTdnh3Zw?oc=5",
       "source": "Google News",
       "published": "2026-12-20T16:54:35",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2tKUGVTVk9fS3gzeE9EdU5QWVR4U2toYkE1ZGpmY3hsNUpLck1hanZsZGpDU0JHRWstNTFVa3pJNWplb0hwMnVrRGNOS0ZIT00xN2EzN09sMTJfTEs0SkZ2M3VNZXdVSHlLUVRTeHdMcE1HUTFUSjFRWmFkOGZ6S09ObDhmNXUxZzJ3TndnYm40b1hjR3NnV2Q2YWdOYkNwQU10bVRSRW12anM?oc=5\" target=\"_blank\">Опрос показал, что 68% жителей США недовольны регулированием ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">АБН24</font>",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcDRhVkFnbEJldXFGTDg2czlwYWFReUhIV3l4U2hmZXVKLThwNE1NZHB6cXF5Tk05dkV4aDM3V3JyeFlGUTE3REVvYnkwcjV3ZVdhSkFydjZXYUxNNmtUUk1hazZEMDE1YTZDZ1JRVXhvSGE4WVRBc0h5WlFDeFNMOTFFQS1QNVNkblVrSGVrS0lCV1BYbnVtNkVTdnh3Zw?oc=5\" target=\"_blank\">Опрос показал, что 68% жителей США недовольны регулированием ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">АБН24</font>",
       "tags": [
         "google_news"
       ],
@@ -435,11 +424,11 @@
       ]
     },
     {
-      "title": "Индийские выпускники остаются без работы в ИТ: как ИИ сокращает найм и заставляет подписывать облигации - Финансы Mail",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGhCXzJza1hXN1dneVdOcFBzWG9TMXBDbDhtZWtPWnk1cTNzaWdPdjhuSHNsS0F3aFdieTJVUjVfUFZkUF9pMTBfeEJiM3N3aVZybmJ0TGFSY3pkT0xfTGZIVGF5bXREdmhhWktEaVRxSU1LZFlCdjlEZFZubjJtR3hzN1VoY2hqYWVhQW9aY3p6RTRCNm5ObEJfd0RXRU9iRnM2Xw?oc=5",
+      "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic - 3DNews",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1hmaThDZ29PMUFQUWRUMWotRDR3R2VfU3hYcnVtdFdXTGJ0eVQ3UFVHekVxNk9RQ2pmWjFZTG8wREFIR08wb19YbDF4RldHaGlCWC1vUjVyTUJCcklXVERhUkdVWmtkQ1lVVzhzaE5oQ1Z5cnN1a2V3aG9oMUxqTzAyczBlOEM4S1diOHZvM0QtTE5NTlZxYmttNFZZNE1LaU0zaUNlV21zSUlLbEJBbmszWWxPT1FDdEpB0gHAAUFVX3lxTE5obFMxXzFEakJrd09yMXFlaTVrMEpPT2ljQjctMzdGWjMwT0ZMR0lYWkZpWi1wWEJXb2lQYmlabWNGNTBwWkVGRmpRd0RtZDZvRmlRVjM3clNFUUFpV1dpSUdZRm9vajFyaGZJTTlYN1J3RnpPcnYzajdtOEdxUzdLd2dJeHBUZ0ppOFp0TjVTeHdDbnpHMEVMMDQwLTVudmdwTHEyMkhJUkFuOXlrWk9Mc0g3MnlvYWMzNnR4X1VOQw?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T17:01:12",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGhCXzJza1hXN1dneVdOcFBzWG9TMXBDbDhtZWtPWnk1cTNzaWdPdjhuSHNsS0F3aFdieTJVUjVfUFZkUF9pMTBfeEJiM3N3aVZybmJ0TGFSY3pkT0xfTGZIVGF5bXREdmhhWktEaVRxSU1LZFlCdjlEZFZubjJtR3hzN1VoY2hqYWVhQW9aY3p6RTRCNm5ObEJfd0RXRU9iRnM2Xw?oc=5\" target=\"_blank\">Индийские выпускники остаются без работы в ИТ: как ИИ сокращает найм и заставляет подписывать облигации</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
+      "published": "2026-12-20T09:10:06",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1hmaThDZ29PMUFQUWRUMWotRDR3R2VfU3hYcnVtdFdXTGJ0eVQ3UFVHekVxNk9RQ2pmWjFZTG8wREFIR08wb19YbDF4RldHaGlCWC1vUjVyTUJCcklXVERhUkdVWmtkQ1lVVzhzaE5oQ1Z5cnN1a2V3aG9oMUxqTzAyczBlOEM4S1diOHZvM0QtTE5NTlZxYmttNFZZNE1LaU0zaUNlV21zSUlLbEJBbmszWWxPT1FDdEpB0gHAAUFVX3lxTE5obFMxXzFEakJrd09yMXFlaTVrMEpPT2ljQjctMzdGWjMwT0ZMR0lYWkZpWi1wWEJXb2lQYmlabWNGNTBwWkVGRmpRd0RtZDZvRmlRVjM3clNFUUFpV1dpSUdZRm9vajFyaGZJTTlYN1J3RnpPcnYzajdtOEdxUzdLd2dJeHBUZ0ppOFp0TjVTeHdDbnpHMEVMMDQwLTVudmdwTHEyMkhJUkFuOXlrWk9Mc0g3MnlvYWMzNnR4X1VOQw?oc=5\" target=\"_blank\">Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3DNews</font>",
       "tags": [
         "google_news"
       ],
@@ -450,11 +439,57 @@
       ]
     },
     {
-      "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic - 3DNews",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1hmaThDZ29PMUFQUWRUMWotRDR3R2VfU3hYcnVtdFdXTGJ0eVQ3UFVHekVxNk9RQ2pmWjFZTG8wREFIR08wb19YbDF4RldHaGlCWC1vUjVyTUJCcklXVERhUkdVWmtkQ1lVVzhzaE5oQ1Z5cnN1a2V3aG9oMUxqTzAyczBlOEM4S1diOHZvM0QtTE5NTlZxYmttNFZZNE1LaU0zaUNlV21zSUlLbEJBbmszWWxPT1FDdEpB0gHAAUFVX3lxTE5obFMxXzFEakJrd09yMXFlaTVrMEpPT2ljQjctMzdGWjMwT0ZMR0lYWkZpWi1wWEJXb2lQYmlabWNGNTBwWkVGRmpRd0RtZDZvRmlRVjM3clNFUUFpV1dpSUdZRm9vajFyaGZJTTlYN1J3RnpPcnYzajdtOEdxUzdLd2dJeHBUZ0ppOFp0TjVTeHdDbnpHMEVMMDQwLTVudmdwTHEyMkhJUkFuOXlrWk9Mc0g3MnlvYWMzNnR4X1VOQw?oc=5",
+      "title": "Режиссер «Дюны» и нового фильма о Джеймсе Бонде высказался об использовании ИИ в кино - RTVI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRYNHJKNGV0UlgydGVkUEpqd1FjczBuR1pZMHNnaDlabWN2QS0xTkNvSzFfY1FtSGJkTi05Sm1zMFZMN0owMTNVVnBwYlRkd2p2cWFGUWpYeHZSaDVwNlBHemM4R0dOOVNkYmFiaU9yYWRud1Uxd1Yyd0pPd21Gb0tiNzR2UXBMSGl4WHl1TVd3NlRsQ044Q2YyazF4S2ZKTTZEMXVOQkszOEVJek1kRl93?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T09:10:06",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1hmaThDZ29PMUFQUWRUMWotRDR3R2VfU3hYcnVtdFdXTGJ0eVQ3UFVHekVxNk9RQ2pmWjFZTG8wREFIR08wb19YbDF4RldHaGlCWC1vUjVyTUJCcklXVERhUkdVWmtkQ1lVVzhzaE5oQ1Z5cnN1a2V3aG9oMUxqTzAyczBlOEM4S1diOHZvM0QtTE5NTlZxYmttNFZZNE1LaU0zaUNlV21zSUlLbEJBbmszWWxPT1FDdEpB0gHAAUFVX3lxTE5obFMxXzFEakJrd09yMXFlaTVrMEpPT2ljQjctMzdGWjMwT0ZMR0lYWkZpWi1wWEJXb2lQYmlabWNGNTBwWkVGRmpRd0RtZDZvRmlRVjM3clNFUUFpV1dpSUdZRm9vajFyaGZJTTlYN1J3RnpPcnYzajdtOEdxUzdLd2dJeHBUZ0ppOFp0TjVTeHdDbnpHMEVMMDQwLTVudmdwTHEyMkhJUkFuOXlrWk9Mc0g3MnlvYWMzNnR4X1VOQw?oc=5\" target=\"_blank\">Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3DNews</font>",
+      "published": "2026-12-20T20:52:10",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRYNHJKNGV0UlgydGVkUEpqd1FjczBuR1pZMHNnaDlabWN2QS0xTkNvSzFfY1FtSGJkTi05Sm1zMFZMN0owMTNVVnBwYlRkd2p2cWFGUWpYeHZSaDVwNlBHemM4R0dOOVNkYmFiaU9yYWRud1Uxd1Yyd0pPd21Gb0tiNzR2UXBMSGl4WHl1TVd3NlRsQ044Q2YyazF4S2ZKTTZEMXVOQkszOEVJek1kRl93?oc=5\" target=\"_blank\">Режиссер «Дюны» и нового фильма о Джеймсе Бонде высказался об использовании ИИ в кино</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTVI</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Власти и бизнес не могут договориться о случаях применения суверенного ИИ - Ведомости",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmRJSzd4R3pxZ2dWV1NtM3pWRVM5NFR3cEk1Rkp2eUhISDNpTjN2QUxoU0RseUFNLU9EQ0trcDNJOHROY0FaN3NpVFRjUEpUODl3VS1mNGNndDB0UjBiV3R4TlR5M1lXalZteW1EaVZjVUdTdEJpTmI5b0hMd3NpX2RlZjkzTzlRSHE4OS1OOWRfTU1SbEFZSHBfLXhYVmtzTHc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T21:41:05",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmRJSzd4R3pxZ2dWV1NtM3pWRVM5NFR3cEk1Rkp2eUhISDNpTjN2QUxoU0RseUFNLU9EQ0trcDNJOHROY0FaN3NpVFRjUEpUODl3VS1mNGNndDB0UjBiV3R4TlR5M1lXalZteW1EaVZjVUdTdEJpTmI5b0hMd3NpX2RlZjkzTzlRSHE4OS1OOWRfTU1SbEFZSHBfLXhYVmtzTHc?oc=5\" target=\"_blank\">Власти и бизнес не могут договориться о случаях применения суверенного ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям / Искусственный интеллект - 3DNews",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRXZmaWVkdHRwVWg4d3pWcnktOFBBM3kydVVjLXFpSTBOQVk1S1NSRWtkbzkyeUpubVdQX0tSUkdsSS16QUZXa3RRYTRaRzVBR1JRQlpYZ3pxOTU0?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T21:00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRXZmaWVkdHRwVWg4d3pWcnktOFBBM3kydVVjLXFpSTBOQVk1S1NSRWtkbzkyeUpubVdQX0tSUkdsSS16QUZXa3RRYTRaRzVBR1JRQlpYZ3pxOTU0?oc=5\" target=\"_blank\">ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям / Искусственный интеллект</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3DNews</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "искусственный интеллект",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Пользователи Duolingo жалуются, что им стало сложнее учить язык — из-за ИИ-контента, рекламы и настойчивых предложений купить подписку - Meduza",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZlJXNkhyNUVCR2VkM1JTVHd3cmUyRWFpMHpXTmJ4NlhhcFc2MjZBMl8tU3gzejc1ZkgwMmlzQ05kMl9DREF2S0llQVBicVBWUDdXazYzLUVHVE83d01BN1IybWNNY2NDNkk1XzcteEtNd2l0aEd1SEhoS0kxcU5vNG5Fb3M0ODBsX3R3WEt5ZjhJd3JXVDVLSW1LVU0wUE9INlpST2xIZm8taHdOT0t3OGtmWEp2ZFA5UEs0a3JhQ0VkN2pMZDZ5T1NIRU1CTFJUenM5U0p2cThENk1nekFybi1MaThlSWl3LVVaX09QTnB0NlFzalVVajZVdHJMb2t3QnZR0gGIAkFVX3lxTFBZWnBOLUhTc1Z1R21fNF96aDFQeTloR3hDa2t6VEJlbmNVZ21qMk5pMk5oNnlDd3VDbm5KdEJSM0JNX3dzUF9DQk9OY3MteG1TODlxNmdRQzFuMlN1ejZiQVVlSjc3Q2M2d2p0ZHV0QkFpVWxCZ0djSUhRZEY2Y1NUVExPMW5leFNvc1o2QzBGT1lUNFhPaU1ZSktNYUdyUi1QMV9TOG9mM2dEdkIydEtTdnExNHdJMkxvV0tmeng0WjZvVmpKaHRlTDRLWHF6a2d3d0trTnBBVnQtU1dVYlNPdDU0YzhkeFllMVpQVlV3dmNlVk45bnV0ZENhWnNOZEpnMUxsaDJWYQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T13:36:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxOZlJXNkhyNUVCR2VkM1JTVHd3cmUyRWFpMHpXTmJ4NlhhcFc2MjZBMl8tU3gzejc1ZkgwMmlzQ05kMl9DREF2S0llQVBicVBWUDdXazYzLUVHVE83d01BN1IybWNNY2NDNkk1XzcteEtNd2l0aEd1SEhoS0kxcU5vNG5Fb3M0ODBsX3R3WEt5ZjhJd3JXVDVLSW1LVU0wUE9INlpST2xIZm8taHdOT0t3OGtmWEp2ZFA5UEs0a3JhQ0VkN2pMZDZ5T1NIRU1CTFJUenM5U0p2cThENk1nekFybi1MaThlSWl3LVVaX09QTnB0NlFzalVVajZVdHJMb2t3QnZR0gGIAkFVX3lxTFBZWnBOLUhTc1Z1R21fNF96aDFQeTloR3hDa2t6VEJlbmNVZ21qMk5pMk5oNnlDd3VDbm5KdEJSM0JNX3dzUF9DQk9OY3MteG1TODlxNmdRQzFuMlN1ejZiQVVlSjc3Q2M2d2p0ZHV0QkFpVWxCZ0djSUhRZEY2Y1NUVExPMW5leFNvc1o2QzBGT1lUNFhPaU1ZSktNYUdyUi1QMV9TOG9mM2dEdkIydEtTdnExNHdJMkxvV0tmeng0WjZvVmpKaHRlTDRLWHF6a2d3d0trTnBBVnQtU1dVYlNPdDU0YzhkeFllMVpQVlV3dmNlVk45bnV0ZENhWnNOZEpnMUxsaDJWYQ?oc=5\" target=\"_blank\">Пользователи Duolingo жалуются, что им стало сложнее учить язык — из-за ИИ-контента, рекламы и настойчивых предложений купить подписку</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meduza</font>",
       "tags": [
         "google_news"
       ],
@@ -480,11 +515,11 @@
       ]
     },
     {
-      "title": "Пользователи Duolingo жалуются, что им стало сложнее учить язык — из-за ИИ-контента, рекламы и настойчивых предложений купить подписку - Meduza",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZlJXNkhyNUVCR2VkM1JTVHd3cmUyRWFpMHpXTmJ4NlhhcFc2MjZBMl8tU3gzejc1ZkgwMmlzQ05kMl9DREF2S0llQVBicVBWUDdXazYzLUVHVE83d01BN1IybWNNY2NDNkk1XzcteEtNd2l0aEd1SEhoS0kxcU5vNG5Fb3M0ODBsX3R3WEt5ZjhJd3JXVDVLSW1LVU0wUE9INlpST2xIZm8taHdOT0t3OGtmWEp2ZFA5UEs0a3JhQ0VkN2pMZDZ5T1NIRU1CTFJUenM5U0p2cThENk1nekFybi1MaThlSWl3LVVaX09QTnB0NlFzalVVajZVdHJMb2t3QnZR0gGIAkFVX3lxTFBZWnBOLUhTc1Z1R21fNF96aDFQeTloR3hDa2t6VEJlbmNVZ21qMk5pMk5oNnlDd3VDbm5KdEJSM0JNX3dzUF9DQk9OY3MteG1TODlxNmdRQzFuMlN1ejZiQVVlSjc3Q2M2d2p0ZHV0QkFpVWxCZ0djSUhRZEY2Y1NUVExPMW5leFNvc1o2QzBGT1lUNFhPaU1ZSktNYUdyUi1QMV9TOG9mM2dEdkIydEtTdnExNHdJMkxvV0tmeng0WjZvVmpKaHRlTDRLWHF6a2d3d0trTnBBVnQtU1dVYlNPdDU0YzhkeFllMVpQVlV3dmNlVk45bnV0ZENhWnNOZEpnMUxsaDJWYQ?oc=5",
+      "title": "Индийские выпускники остаются без работы в ИТ: как ИИ сокращает найм и заставляет подписывать облигации - Финансы Mail",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGhCXzJza1hXN1dneVdOcFBzWG9TMXBDbDhtZWtPWnk1cTNzaWdPdjhuSHNsS0F3aFdieTJVUjVfUFZkUF9pMTBfeEJiM3N3aVZybmJ0TGFSY3pkT0xfTGZIVGF5bXREdmhhWktEaVRxSU1LZFlCdjlEZFZubjJtR3hzN1VoY2hqYWVhQW9aY3p6RTRCNm5ObEJfd0RXRU9iRnM2Xw?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T13:36:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxOZlJXNkhyNUVCR2VkM1JTVHd3cmUyRWFpMHpXTmJ4NlhhcFc2MjZBMl8tU3gzejc1ZkgwMmlzQ05kMl9DREF2S0llQVBicVBWUDdXazYzLUVHVE83d01BN1IybWNNY2NDNkk1XzcteEtNd2l0aEd1SEhoS0kxcU5vNG5Fb3M0ODBsX3R3WEt5ZjhJd3JXVDVLSW1LVU0wUE9INlpST2xIZm8taHdOT0t3OGtmWEp2ZFA5UEs0a3JhQ0VkN2pMZDZ5T1NIRU1CTFJUenM5U0p2cThENk1nekFybi1MaThlSWl3LVVaX09QTnB0NlFzalVVajZVdHJMb2t3QnZR0gGIAkFVX3lxTFBZWnBOLUhTc1Z1R21fNF96aDFQeTloR3hDa2t6VEJlbmNVZ21qMk5pMk5oNnlDd3VDbm5KdEJSM0JNX3dzUF9DQk9OY3MteG1TODlxNmdRQzFuMlN1ejZiQVVlSjc3Q2M2d2p0ZHV0QkFpVWxCZ0djSUhRZEY2Y1NUVExPMW5leFNvc1o2QzBGT1lUNFhPaU1ZSktNYUdyUi1QMV9TOG9mM2dEdkIydEtTdnExNHdJMkxvV0tmeng0WjZvVmpKaHRlTDRLWHF6a2d3d0trTnBBVnQtU1dVYlNPdDU0YzhkeFllMVpQVlV3dmNlVk45bnV0ZENhWnNOZEpnMUxsaDJWYQ?oc=5\" target=\"_blank\">Пользователи Duolingo жалуются, что им стало сложнее учить язык — из-за ИИ-контента, рекламы и настойчивых предложений купить подписку</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meduza</font>",
+      "published": "2026-12-20T17:01:12",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGhCXzJza1hXN1dneVdOcFBzWG9TMXBDbDhtZWtPWnk1cTNzaWdPdjhuSHNsS0F3aFdieTJVUjVfUFZkUF9pMTBfeEJiM3N3aVZybmJ0TGFSY3pkT0xfTGZIVGF5bXREdmhhWktEaVRxSU1LZFlCdjlEZFZubjJtR3hzN1VoY2hqYWVhQW9aY3p6RTRCNm5ObEJfd0RXRU9iRnM2Xw?oc=5\" target=\"_blank\">Индийские выпускники остаются без работы в ИТ: как ИИ сокращает найм и заставляет подписывать облигации</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
       "tags": [
         "google_news"
       ],
@@ -495,11 +530,11 @@
       ]
     },
     {
-      "title": "Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени / Хабр - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OY1lUdFpQNEJPYzlmWE5jLVpfNkhTeDBnT29fckVJYUEzZXAwMEJFb2hLMDdIcWg3cDBnZno4eFZ1T3d6RG9FNWNObmVwQQ?oc=5",
+      "title": "ИИ печатает в десятки раз быстрее, а я делаю 7 задач вместо 5: куда на самом деле девается время - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85MmkyLXF0cFh0clJQWXYtNERadmxSY1c5aHFYcTctSDFUT0tsVF95RnZ3TURCR2VZWTJBWk1ZUGNSR0s0UUVCVE03QVZnUdIBWEFVX3lxTFB1R3JrTDNsSlJSWW1Pb21zdk0yU2hMMUpZaC1UUVRxWHB0X1UwLVdxMk1UZzNrWlotNWcyZjRRMnBBQzVKdXdNdHhZX3Z1SjdJN0RISTlZQ3U?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T09:41:35",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OY1lUdFpQNEJPYzlmWE5jLVpfNkhTeDBnT29fckVJYUEzZXAwMEJFb2hLMDdIcWg3cDBnZno4eFZ1T3d6RG9FNWNObmVwQQ?oc=5\" target=\"_blank\">Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени / Хабр</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
+      "published": "2026-12-20T08:19:30",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE85MmkyLXF0cFh0clJQWXYtNERadmxSY1c5aHFYcTctSDFUT0tsVF95RnZ3TURCR2VZWTJBWk1ZUGNSR0s0UUVCVE03QVZnUdIBWEFVX3lxTFB1R3JrTDNsSlJSWW1Pb21zdk0yU2hMMUpZaC1UUVRxWHB0X1UwLVdxMk1UZzNrWlotNWcyZjRRMnBBQzVKdXdNdHhZX3Z1SjdJN0RISTlZQ3U?oc=5\" target=\"_blank\">ИИ печатает в десятки раз быстрее, а я делаю 7 задач вместо 5: куда на самом деле девается время</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
       "tags": [
         "google_news"
       ],
@@ -525,81 +560,6 @@
       ]
     },
     {
-      "title": "ИИ доказал 41 математическую теорему, но Anthropic скрыла содержание доказательств — математики возмутились - iXBT.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSmRDdDczTDF0UmR0M2xZQWlIR0VZbUJvb21rWllqMmZZMk1jLWdYajJPWklGeURIeXdVdkpxbjdUaTlfb1R1SURhZUlGQ18yaVU2UkU0OUJkc3FMdENGZjhUc3gzanFXSFA1TWJGSFh1NHc3X0JUQk9lZ3NoajNwV2x2S1RvT25razlvT2hfSWZ5bW9rUDFVOXRzblhyMTJBSlNBRklDUzBVTzNicWJoOUF0TFJMYWRIdU1RN2o5OWtPX3FPV25ZRVF2VGl2YXlOZldMTXVlU19vb2RoSVHSAeMBQVVfeXFMUDc5NEU0cS02b20xVkMyVG9JWlUydVZORklaZ3QwTWNSOXV4dkRPdnZNbFNOOVlvQ1B5aFp4czkzREpfc0ZBS1VBNkg4MC1MVktBQ0M4M1Bqcm5PeU81dW1pckFmNkJYeDdzaXNidkdUR1FZN2NZUGJ0b25acG9jeFpOS05rZ2pON3lCZ3M2RUdkUEFQaXo1Z3Z6dWJPODFXc1lNblBOTWo4NmRVM01KeG8wNmt5TWU5Ti11YUVuVjNTa0tUUF9hM19XNnVRNXA0LUFsQVM0WWJCMGJLNmdvcy04NDg?oc=5",
-      "source": "Google News",
-      "published": "2026-12-20T14:11:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSmRDdDczTDF0UmR0M2xZQWlIR0VZbUJvb21rWllqMmZZMk1jLWdYajJPWklGeURIeXdVdkpxbjdUaTlfb1R1SURhZUlGQ18yaVU2UkU0OUJkc3FMdENGZjhUc3gzanFXSFA1TWJGSFh1NHc3X0JUQk9lZ3NoajNwV2x2S1RvT25razlvT2hfSWZ5bW9rUDFVOXRzblhyMTJBSlNBRklDUzBVTzNicWJoOUF0TFJMYWRIdU1RN2o5OWtPX3FPV25ZRVF2VGl2YXlOZldMTXVlU19vb2RoSVHSAeMBQVVfeXFMUDc5NEU0cS02b20xVkMyVG9JWlUydVZORklaZ3QwTWNSOXV4dkRPdnZNbFNOOVlvQ1B5aFp4czkzREpfc0ZBS1VBNkg4MC1MVktBQ0M4M1Bqcm5PeU81dW1pckFmNkJYeDdzaXNidkdUR1FZN2NZUGJ0b25acG9jeFpOS05rZ2pON3lCZ3M2RUdkUEFQaXo1Z3Z6dWJPODFXc1lNblBOTWo4NmRVM01KeG8wNmt5TWU5Ti11YUVuVjNTa0tUUF9hM19XNnVRNXA0LUFsQVM0WWJCMGJLNmdvcy04NDg?oc=5\" target=\"_blank\">ИИ доказал 41 математическую теорему, но Anthropic скрыла содержание доказательств — математики возмутились</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iXBT.com</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Как россияне борются за доступ к ИИ, придется ли в новом году платить за... / 20.12.2026 - The Bell",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb0ZXU0VhNWdPendDZzJsUEdLTTFUYk9XZ2xLNkFheno1TURmNEhQMTlKOTRydUwtSndUU25RZkxZWm9jWjhNMUVFdWQ2WFoxYXdHcDlTSk5pOVd2WWxQMDhxZmFBMGg2SDY5aWUtUlB6VkNRaXEzUW5uMVBGQVNBMXJrLTRuZWk2bUZ2WUpDZHpLS0pGTDNlWmhjZVA2N2hvLWNMbWtiOW53UUF6bVpPMUV5alVHYVpiQV9tQkpuU3IyN3dVUFZFT2F6ZHdCSkJTWDRFaTVaUWJJWjVnVk9TTXZHU05yOWhBck5B?oc=5",
-      "source": "Google News",
-      "published": "2026-12-20T11:30:28",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb0ZXU0VhNWdPendDZzJsUEdLTTFUYk9XZ2xLNkFheno1TURmNEhQMTlKOTRydUwtSndUU25RZkxZWm9jWjhNMUVFdWQ2WFoxYXdHcDlTSk5pOVd2WWxQMDhxZmFBMGg2SDY5aWUtUlB6VkNRaXEzUW5uMVBGQVNBMXJrLTRuZWk2bUZ2WUpDZHpLS0pGTDNlWmhjZVA2N2hvLWNMbWtiOW53UUF6bVpPMUV5alVHYVpiQV9tQkpuU3IyN3dVUFZFT2F6ZHdCSkJTWDRFaTVaUWJJWjVnVk9TTXZHU05yOWhBck5B?oc=5\" target=\"_blank\">Как россияне борются за доступ к ИИ, придется ли в новом году платить за... / 20.12.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Bell</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Почти половина взломов, которые компания CrowdStrike расследовала в ноябре, прошла с помощью китайского ИИ-инструмента Artex - The Insider",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ETnJoanhCTmZyZFBBMUprYW1yU0QwVlpVSWdoUDVnRzJXTmhjTVhTVjJ0bTBISFM0cVFnbFZQVzlQVjA?oc=5",
-      "source": "Google News",
-      "published": "2026-12-20T15:48:16",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ETnJoanhCTmZyZFBBMUprYW1yU0QwVlpVSWdoUDVnRzJXTmhjTVhTVjJ0bTBISFM0cVFnbFZQVzlQVjA?oc=5\" target=\"_blank\">Почти половина взломов, которые компания CrowdStrike расследовала в ноябре, прошла с помощью китайского ИИ-инструмента Artex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Insider</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "5 решений аналитиков по ИИ: ставка на Anthropic и Microsoft - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNkhKd3BiTmh4VjBJOXg1N3hKRkZHZ1Q1V3FfbXR4dDdXRUROekR5ZEFFWk8zWEk3NDB1Sm50bGpLck83eE9yMmFtR25sRjdXc2xtalRERTRUdHktTi1vQ2R3MjdQVjJLX2U2aEVGOWs?oc=5",
-      "source": "Google News",
-      "published": "2026-12-20T09:00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNkhKd3BiTmh4VjBJOXg1N3hKRkZHZ1Q1V3FfbXR4dDdXRUROekR5ZEFFWk8zWEk3NDB1Sm50bGpLck83eE9yMmFtR25sRjdXc2xtalRERTRUdHktTi1vQ2R3MjdQVjJLX2U2aEVGOWs?oc=5\" target=\"_blank\">5 решений аналитиков по ИИ: ставка на Anthropic и Microsoft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Британские военные будут изучать опыт боев в Украине с помощью ИИ - RTVI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDlzc2l5UEdWM01MUnFqV1hUM0NVSmlsenI4YVNMOEYtbG1fUmEzRFUwbzZHNFNVM2Q4djZQQmk5ZTl6VHdzWE1DT0JDaVdhRU95SEVnc3JQS1R0cmZSQ3V6UXlheURVRnVqM0V4UEpaTGVPSDR3cjlhVV9jVXR5QlRtSUVQbnVZSkpWcVlYOFFDLVd1dFR2a2Z3?oc=5",
-      "source": "Google News",
-      "published": "2026-12-20T12:46:59",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDlzc2l5UEdWM01MUnFqV1hUM0NVSmlsenI4YVNMOEYtbG1fUmEzRFUwbzZHNFNVM2Q4djZQQmk5ZTl6VHdzWE1DT0JDaVdhRU95SEVnc3JQS1R0cmZSQ3V6UXlheURVRnVqM0V4UEpaTGVPSDR3cjlhVV9jVXR5QlRtSUVQbnVZSkpWcVlYOFFDLVd1dFR2a2Z3?oc=5\" target=\"_blank\">Британские военные будут изучать опыт боев в Украине с помощью ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTVI</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Создан первый в мире анти-ИИ шрифт - Телеканал «Наука",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LSFJEU0xqZ1NTbk0zVXhvNXhGNC0yUXd6ektqMkhVQnlyQWpqdDF4SGFzMDVkN1JMazNZVkxna01wbHFaZjNSUGdHZXhVdC1NaXRZcVJOVE5LaWtWNDhjaFBTbWkzeTBBY0E?oc=5",
       "source": "Google News",
@@ -615,11 +575,11 @@
       ]
     },
     {
-      "title": "Разработчики ИИ могут получить гранты на пилотный запуск продуктов — от 30 до 100 млн ₽ на каждый проект - RB.RU",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjVsakRCSzFfeEpHLXpXeHRuZnlWcUNPRWFwVW5iaXV2Yl9RNWdhN1pCaG5lTGxiTzRYLUdOOENwS1hWRG9LZ1dXSGlPUXZ2Si03WEFyWks4T25oSHNDYXZCYzJjbklBTFdETXlKVWpxdFVoamNnUkJJMjZzajBTYVB3WjR3LTVIN0lSaUUwT3d2d3M1VUVqRm9GdGpGNFZuSUJKTGlsM1pmVFRVTkNZZGRtVW1zWDczWjMzMVEtSQ?oc=5",
+      "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика? - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMbkZmOW5MVnJ2bWhnLW5iQ3ZLMVBQT3dYZ2REOHhxcXlDc0lYcDREUDd0eFRNTENQd0NyYVpwOUQ5b05nT0VqanYyWElxQdIBWEFVX3lxTFBLY21wTXAwSS1TUTNkaFQ4aXh2N1JNU1NYaHY1aElSUVZYNTBvOGx2RFFVN1I0UHQ0M3VmV0ltdzByU1dFdXhiQThPZjZUSkUxZ2xjcXJiNDQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T15:00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjVsakRCSzFfeEpHLXpXeHRuZnlWcUNPRWFwVW5iaXV2Yl9RNWdhN1pCaG5lTGxiTzRYLUdOOENwS1hWRG9LZ1dXSGlPUXZ2Si03WEFyWks4T25oSHNDYXZCYzJjbklBTFdETXlKVWpxdFVoamNnUkJJMjZzajBTYVB3WjR3LTVIN0lSaUUwT3d2d3M1VUVqRm9GdGpGNFZuSUJKTGlsM1pmVFRVTkNZZGRtVW1zWDczWjMzMVEtSQ?oc=5\" target=\"_blank\">Разработчики ИИ могут получить гранты на пилотный запуск продуктов — от 30 до 100 млн ₽ на каждый проект</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RB.RU</font>",
+      "published": "2026-12-20T14:54:05",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMbkZmOW5MVnJ2bWhnLW5iQ3ZLMVBQT3dYZ2REOHhxcXlDc0lYcDREUDd0eFRNTENQd0NyYVpwOUQ5b05nT0VqanYyWElxQdIBWEFVX3lxTFBLY21wTXAwSS1TUTNkaFQ4aXh2N1JNU1NYaHY1aElSUVZYNTBvOGx2RFFVN1I0UHQ0M3VmV0ltdzByU1dFdXhiQThPZjZUSkUxZ2xjcXJiNDQ?oc=5\" target=\"_blank\">От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
       "tags": [
         "google_news"
       ],
@@ -630,11 +590,11 @@
       ]
     },
     {
-      "title": "ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года - Vademec.ru",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR1RjluUk5sS2hXd2hwZzVDV0huRFM5RnhacmlKel9mUlNLX0x3b2cwdE1nVm96cXV1cExEOXZGMENacFNLSEFMdVJkYzVrZmltdUYtaGw2SzlyeTAwcGlvRFlONGRoZVRFSnUwWHFrVDJJUGQ5c3FIV25OaWx6LXlXNVdnUmNmUWR0ZFVtalBaX0pUUUxBYmR2MExTM0JKSUc1RmlkMHE?oc=5",
+      "title": "Разработчики ИИ могут получить гранты на пилотный запуск продуктов — от 30 до 100 млн ₽ на каждый проект - RB.ru",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjVsakRCSzFfeEpHLXpXeHRuZnlWcUNPRWFwVW5iaXV2Yl9RNWdhN1pCaG5lTGxiTzRYLUdOOENwS1hWRG9LZ1dXSGlPUXZ2Si03WEFyWks4T25oSHNDYXZCYzJjbklBTFdETXlKVWpxdFVoamNnUkJJMjZzajBTYVB3WjR3LTVIN0lSaUUwT3d2d3M1VUVqRm9GdGpGNFZuSUJKTGlsM1pmVFRVTkNZZGRtVW1zWDczWjMzMVEtSQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T07:19:33",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR1RjluUk5sS2hXd2hwZzVDV0huRFM5RnhacmlKel9mUlNLX0x3b2cwdE1nVm96cXV1cExEOXZGMENacFNLSEFMdVJkYzVrZmltdUYtaGw2SzlyeTAwcGlvRFlONGRoZVRFSnUwWHFrVDJJUGQ5c3FIV25OaWx6LXlXNVdnUmNmUWR0ZFVtalBaX0pUUUxBYmR2MExTM0JKSUc1RmlkMHE?oc=5\" target=\"_blank\">ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vademec.ru</font>",
+      "published": "2026-12-20T15:00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjVsakRCSzFfeEpHLXpXeHRuZnlWcUNPRWFwVW5iaXV2Yl9RNWdhN1pCaG5lTGxiTzRYLUdOOENwS1hWRG9LZ1dXSGlPUXZ2Si03WEFyWks4T25oSHNDYXZCYzJjbklBTFdETXlKVWpxdFVoamNnUkJJMjZzajBTYVB3WjR3LTVIN0lSaUUwT3d2d3M1VUVqRm9GdGpGNFZuSUJKTGlsM1pmVFRVTkNZZGRtVW1zWDczWjMzMVEtSQ?oc=5\" target=\"_blank\">Разработчики ИИ могут получить гранты на пилотный запуск продуктов — от 30 до 100 млн ₽ на каждый проект</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RB.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -660,11 +620,41 @@
       ]
     },
     {
+      "title": "ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года - Vademec.ru",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR1RjluUk5sS2hXd2hwZzVDV0huRFM5RnhacmlKel9mUlNLX0x3b2cwdE1nVm96cXV1cExEOXZGMENacFNLSEFMdVJkYzVrZmltdUYtaGw2SzlyeTAwcGlvRFlONGRoZVRFSnUwWHFrVDJJUGQ5c3FIV25OaWx6LXlXNVdnUmNmUWR0ZFVtalBaX0pUUUxBYmR2MExTM0JKSUc1RmlkMHE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T07:19:33",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR1RjluUk5sS2hXd2hwZzVDV0huRFM5RnhacmlKel9mUlNLX0x3b2cwdE1nVm96cXV1cExEOXZGMENacFNLSEFMdVJkYzVrZmltdUYtaGw2SzlyeTAwcGlvRFlONGRoZVRFSnUwWHFrVDJJUGQ5c3FIV25OaWx6LXlXNVdnUmNmUWR0ZFVtalBaX0pUUUxBYmR2MExTM0JKSUc1RmlkMHE?oc=5\" target=\"_blank\">ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vademec.ru</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "Можно ли верить открытию, сделанному ИИ - Наука РФ - официальный сайт",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFk0QXVHNWFTSmFrNGltdmNWLVBhbm1YNkRTY245bVVsVEhZcVV2LUNNODVTZDgyY3pGSGxob0RYVTZCTkhWbDBIN2JCQkNSRF92N2IxVHl3TElURjJ2NGstcGpvY2xjbnlYcjZPNkd5NHdtb3lQQUIwWDBXU1FfdlNn?oc=5",
       "source": "Google News",
       "published": "2026-12-20T06:34:42",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFk0QXVHNWFTSmFrNGltdmNWLVBhbm1YNkRTY245bVVsVEhZcVV2LUNNODVTZDgyY3pGSGxob0RYVTZCTkhWbDBIN2JCQkNSRF92N2IxVHl3TElURjJ2NGstcGpvY2xjbnlYcjZPNkd5NHdtb3lQQUIwWDBXU1FfdlNn?oc=5\" target=\"_blank\">Можно ли верить открытию, сделанному ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Наука РФ - официальный сайт</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Сенат США единогласно одобрил ограничения на экспорт ИИ-чипов в Китай на фоне скандала вокруг главы Nvidia - The Insider",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xeGdHQzAwemZOSzJuUUJlY3RyeXhYNTJJMk5RTHlkRVh1VW9kOVZLbGZ0NDBoeUo2MHhCUjVfRVdnWkk?oc=5",
+      "source": "Google News",
+      "published": "2026-12-20T18:03:17",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xeGdHQzAwemZOSzJuUUJlY3RyeXhYNTJJMk5RTHlkRVh1VW9kOVZLbGZ0NDBoeUo2MHhCUjVfRVdnWkk?oc=5\" target=\"_blank\">Сенат США единогласно одобрил ограничения на экспорт ИИ-чипов в Китай на фоне скандала вокруг главы Nvidia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Insider</font>",
       "tags": [
         "google_news"
       ],
@@ -690,11 +680,11 @@
       ]
     },
     {
-      "title": "Одного чипа мало: в России предложили увеличить финансирование разработки отечественных ИИ-процессоров - www1.ru",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUl0QjMteFJ6SWtpQlZXNVI1TU80SzZOZUNRbmd2VUZiUnFic1RZdXlLR3NnSXZCWlZKWlhLcGd2TWdwdjYzeGFpOXFha0dMVEZ3Z2ZmY0czbUdoOElQRnotZkZ2dC1yS29FM2xTSzc0aVF5S3NnNkI4NUVBcS1GUEpvZU56Y0VwbzhEQllVLUZzWnBtanZQVUhBTEwwdWswVVRfUWZHai1VTjEtN0tSM18yajVGTUZIaXRsOHZZSGdBSUFHak45TzlOM2F4YV9LOHQ40gHYAUFVX3lxTE1saEYxZXpuQS1rbTdPS2l6WUxMS1JjRzJEWWNXT1VrbnQ1TkhodUw2dkE3bndkczhOUVQ5VS02d1dlSjNLY0J3THZSWHV5Wm9PN1dfQTVrWGpZUjM0d3Z3X1NSVGVrRm15VnJwSlBHbTZ6eWhwWjZsSmFWa0I1UkxsWDBLV0FZVmEwRTMzUlM1X0FPV3JTSGJSbFdwVDhZTnVjODNJVzRDVG5zazVRYWV6eTBGbkVEWlRuZnA1elFsdEVuTU1xcmhYVk9KaWZQVF95bk1GVlc0dA?oc=5",
+      "title": "В Ставрополе планируют контролировать вывоз мусора с помощью камер с ИИ - НИА «Экология",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0M21LbDlsbDMyalkxOWlFZERkbWxCMjMwZ3dFZGZxTUxDc2gwOW5jYWpsVmpkLWpqX0pnVm1XSVhuazJOcXVPNTlR?oc=5",
       "source": "Google News",
-      "published": "2026-12-20T14:46:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUl0QjMteFJ6SWtpQlZXNVI1TU80SzZOZUNRbmd2VUZiUnFic1RZdXlLR3NnSXZCWlZKWlhLcGd2TWdwdjYzeGFpOXFha0dMVEZ3Z2ZmY0czbUdoOElQRnotZkZ2dC1yS29FM2xTSzc0aVF5S3NnNkI4NUVBcS1GUEpvZU56Y0VwbzhEQllVLUZzWnBtanZQVUhBTEwwdWswVVRfUWZHai1VTjEtN0tSM18yajVGTUZIaXRsOHZZSGdBSUFHak45TzlOM2F4YV9LOHQ40gHYAUFVX3lxTE1saEYxZXpuQS1rbTdPS2l6WUxMS1JjRzJEWWNXT1VrbnQ1TkhodUw2dkE3bndkczhOUVQ5VS02d1dlSjNLY0J3THZSWHV5Wm9PN1dfQTVrWGpZUjM0d3Z3X1NSVGVrRm15VnJwSlBHbTZ6eWhwWjZsSmFWa0I1UkxsWDBLV0FZVmEwRTMzUlM1X0FPV3JTSGJSbFdwVDhZTnVjODNJVzRDVG5zazVRYWV6eTBGbkVEWlRuZnA1elFsdEVuTU1xcmhYVk9KaWZQVF95bk1GVlc0dA?oc=5\" target=\"_blank\">Одного чипа мало: в России предложили увеличить финансирование разработки отечественных ИИ-процессоров</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www1.ru</font>",
+      "published": "2026-12-20T15:13:02",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0M21LbDlsbDMyalkxOWlFZERkbWxCMjMwZ3dFZGZxTUxDc2gwOW5jYWpsVmpkLWpqX0pnVm1XSVhuazJOcXVPNTlR?oc=5\" target=\"_blank\">В Ставрополе планируют контролировать вывоз мусора с помощью камер с ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">НИА «Экология</font>",
       "tags": [
         "google_news"
       ],
@@ -707,21 +697,22 @@
   ],
   "groups": {
     "by_source": {
-      "ТАСС": 2,
+      "ТАСС": 1,
       "Ведомости": 1,
-      "Habr_AI": 17,
-      "3DNews": 7,
-      "Google News": 20
+      "Habr_AI": 15,
+      "3DNews": 8,
+      "Google News": 21
     },
     "by_category": {
-      "general_news": 3,
-      "tech_news": 24,
-      "google_news": 20
+      "general_news": 2,
+      "tech_news": 23,
+      "google_news": 21
     },
     "by_keyword": {
       "ИИ": 43,
-      "AI": 6,
-      "искусственный интеллект": 3,
+      "AI": 5,
+      "искусственный интеллект": 4,
+      "регулирование": 1,
       "ESG": 1
     }
   }
