@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-21_16-35",
-  "total_articles": 92,
+  "timestamp": "2026-12-22_00-04",
+  "total_articles": 94,
   "sources": {
-    "ТАСС": 3,
-    "Ведомости": 2,
-    "Digital_Russia": 5,
-    "Habr_AI": 27,
+    "ТАСС": 2,
+    "Ведомости": 4,
+    "Digital_Russia": 4,
+    "Habr_AI": 31,
     "CNews": 20,
-    "3DNews": 6,
+    "3DNews": 7,
+    "VC_ru_Технологии": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 28
+    "Google News": 24
   },
   "top_keywords": [
     [
@@ -21,82 +22,82 @@
       15
     ],
     [
-      "регулирование",
-      7
+      "Минцифры",
+      6
     ],
     [
       "ESG",
-      4
+      6
     ],
     [
-      "Минцифры",
-      3
+      "регулирование",
+      5
     ],
     [
       "искусственный интеллект",
-      3
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Глава РАН: российская наука использует ИИ с 1980-х годов",
+      "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T20:52:12"
+    },
+    {
+      "title": "«Секретная» ИИ-модель GPT-Ada помогает разгадывать тайны Вселенной, над которыми физики бились десятилетиями",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152926/sekretnaya-iimodel-gptada-pomogaet-razgadivat-tayni-vselennoy-nad-kotorimi-fiziki-bilis-desyatiletiyami",
+      "published": "2026-12-21T19:51:00"
+    },
+    {
+      "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T19:45:17"
+    },
+    {
+      "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152920/epic-games-zapretila-obuchat-ii-na-svoih-igrah-hotya-sama-vovsyu-ispolzuet-neyroseti",
+      "published": "2026-12-21T19:28:00"
+    },
+    {
+      "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети - 3DNews",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9wTDl6c2xobVNnRXd1VzN2X056dXBWcDF1SXZwMVE4S0l3NDM2dVBJek9WUkVjMW03RU8xel930gG0AUFVX3lxTE43M21pV0NyT2lFZGNKYWtmYTJWV1FaLUw4ZHA5WE1FSU1RWEdaVVFrTjMweC1fVVdKOWFKcUNEbHZvQzEzRmhDTUV4RUVPUzIyTHBPOVBBV3dJWVZsRTVXNlhid0VVVC1uSnh4aHJ2NFFobC15cU1WMFNPSm81YnlLZEVRenZpY29ob2V6a2s4V0FOQjJhQ3R4dFdzY2hxNmtFUzVYYjd0SFNBSHFLSTlrT2ctWA?oc=5",
+      "published": "2026-12-21T19:28:00"
+    },
+    {
+      "title": "Как приручить LLM-дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/hstx/articles/1123272/?utm_campaign=1123272&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T18:50:49"
+    },
+    {
+      "title": "Совкомбанк выступил организатором и ESG-консультантом дебютного выпуска «зелёных» облигаций РЖД на 25 млрд руб. - AKM.RU",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0FvclFYSHkyNGxqOHVucEw3R3lEcEs0NHNFc0g0c2NHcDhpVUd6Nzl2ZVNjcDZyQUYyeXN2ZXpHOFJ2YnV5S1RUUmZxQlFtc1RkMUF0ajRvTzQ0aldoSUZUeE5JM0VaNnpxSmdYZnJMOXZtQUM2TGJpQWttT1VFZTk4eUlkVUxvTlBsVTNjTWVpRUZJZmtTN2tNdUp0azFxM0FCUTVIc1gwUWZnNzdkT29aalc2QmhMMlpjNUZONkE3Qlk?oc=5",
+      "published": "2026-12-21T18:47:14"
+    },
+    {
+      "title": "HTTP 418: I’m a watch — запускаем headless AI-клиент без браузера на Wear OS в APK на 1.1 МБ",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1123268/?utm_campaign=1123268&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T18:27:45"
+    },
+    {
+      "title": "Урфин Джюс и его ИИ‑агенты",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1123260/?utm_campaign=1123260&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T18:17:50"
+    },
+    {
+      "title": "РФ подтвердила готовность к взаимодействию по ИИ с Белоруссией",
       "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28439391",
-      "published": "2026-12-21T13:32:03"
-    },
-    {
-      "title": "Совкомбанк выступил организатором и ESG-консультантом дебютного выпуска «зеленых» облигаций ОАО «РЖД» на 25 млрд рублей - AKM.RU",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMWRMMGwxLTNsTWdIYXpZY1lUeHo1RmdreEJ4Ykl6Q0NfSno1OXZoU19BcjJZREFoZTlLWXlNcGxYRjV6OEtOSG0tUEl0LXBmODN2X0pmbExyOFVKMVpTR3h0R0VaUU1mdVg4Q0VQdGlLTDdXYTFlcEkwLVEtT2hnUUx6SFhDb1hsU2t5aUp4SW9hZzVFSnJRdUU5ZGl6S1BlcTZKUmJjR0MyTTNWYnk1X2RMVU9TMU1VSmExRVRzSi1mOElq?oc=5",
-      "published": "2026-12-21T13:25:30"
-    },
-    {
-      "title": "США намерены ограничить поставки ИИ-чипов в Китай - Телеспутник",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWpCOXJNaHVmY0VYemlhT1l3bU5INGxiMGR5TFhWZjJ1all5WXpQNUFFVHo2dTV4WjJ1QlpjdC1vazMxX2JyWkRLdVBVVEVwSzZuaWxmT05hdWlVOHpHM3dldWlFMnlRYU1BNU5aZ2tfSlk0MFBXdElsM3dvbDg0QkpLRzRWUWpHSllLaGZtc19HdVRVa3hROVdXVkJEdjA?oc=5",
-      "published": "2026-12-21T13:21:33"
-    },
-    {
-      "title": "Эксперты ГК InfoWatch представили опыт ИИ-аудита кода на Дне безопасной разработки",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/infowatch/articles/1123100/?utm_campaign=1123100&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-21T13:20:02"
-    },
-    {
-      "title": "Сова разбивает сердца: пользователи и инвесторы недовольны ИИ-стратегией Duolingo - Forbes.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1Z0S3VMT1ZsbFN1N0l6enJLX2ZiV09GU3VnbDBia1NFRGt2Q29jZUVuRE50a01KRkVIcFlyaVBYYmVkaUZKT2EzdnV5R2phSkxZSUxGVi1ZM2RMTkJtSWFkcl9VYkFZYk9BUXJpY0FRUjBuU3VpMGowdkc0X0RTNDFkUFFtaXpvWUIxTEZTTWlxRmxySGRvMllPTHMtNzlIMWM4QTJ1TXhlV0JibFhBVWRTREoyMEpuSEFJ?oc=5",
-      "published": "2026-12-21T13:18:39"
-    },
-    {
-      "title": "Документация по ГОСТ глазами архитектора: трассировка от ТЗ до ПМИ и DocOps с ИИ",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123096/?utm_campaign=1123096&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-21T13:18:19"
-    },
-    {
-      "title": "Президент РАН Красников заявил, что каждый день пользуется ИИ",
-      "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28439277",
-      "published": "2026-12-21T13:14:37"
-    },
-    {
-      "title": "Гигиена работы с ИИ-агентом: песочница, секреты и цепочка поставок",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/yadro/articles/1120852/?utm_campaign=1120852&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-21T13:13:34"
-    },
-    {
-      "title": "Почему ИИ-агенты останавливаются на полпути: как я ушел от ручных пинков к оркестрации в Orca и Cron",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1120154/?utm_campaign=1120154&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-21T13:05:09"
-    },
-    {
-      "title": "Минцифры продлило срок действия правил применения электронной подписи",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/mintsifry-prodlilo-srok-dejstviya-pravil-primeneniya-elektronnoj-podpisi.html",
-      "published": "2026-12-21T12:55:22"
+      "url": "https://tass.ru/politika/28440219",
+      "published": "2026-12-21T18:16:39"
     }
   ]
 }
