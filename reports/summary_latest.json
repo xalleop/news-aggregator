@@ -1,95 +1,102 @@
 {
-  "timestamp": "2026-12-21_00-53",
-  "total_articles": 46,
+  "timestamp": "2026-12-21_16-35",
+  "total_articles": 92,
   "sources": {
-    "ТАСС": 1,
-    "Ведомости": 1,
-    "Habr_AI": 15,
-    "3DNews": 8,
-    "Google News": 21
+    "ТАСС": 3,
+    "Ведомости": 2,
+    "Digital_Russia": 5,
+    "Habr_AI": 27,
+    "CNews": 20,
+    "3DNews": 6,
+    "ИИ комплаенс и этика": 1,
+    "Google News": 28
   },
   "top_keywords": [
     [
       "ИИ",
-      43
+      71
     ],
     [
       "AI",
-      5
-    ],
-    [
-      "искусственный интеллект",
-      4
+      15
     ],
     [
       "регулирование",
-      1
+      7
     ],
     [
       "ESG",
-      1
+      4
+    ],
+    [
+      "Минцифры",
+      3
+    ],
+    [
+      "искусственный интеллект",
+      3
     ]
   ],
   "recent_headlines": [
     {
-      "title": "ОП просит власти уточнить регулирование для памятников в заповедных зонах - Ведомости",
+      "title": "Глава РАН: российская наука использует ИИ с 1980-х годов",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28439391",
+      "published": "2026-12-21T13:32:03"
+    },
+    {
+      "title": "Совкомбанк выступил организатором и ESG-консультантом дебютного выпуска «зеленых» облигаций ОАО «РЖД» на 25 млрд рублей - AKM.RU",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU21WODFHWFdRdFphMWlpcWZOTWlwWmh3dXVNZnJmTDR5X0FZbnllb1poVkZRTlVmbjFhOGVKUXBwMmpSdUxqYl9GMWgwSlJXZ1lCdGV0TVJqT2E1d0NiYWZvV3dyd2pyZjBPYnU2WXc5NkxiSVdjLWx5MEVObVA0QnJUY0RTQzNKenRYdHltTDk0cWZaVVB4LVdFeE43U1JwYVpLcndadm4?oc=5",
-      "published": "2026-12-20T21:47:38"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMWRMMGwxLTNsTWdIYXpZY1lUeHo1RmdreEJ4Ykl6Q0NfSno1OXZoU19BcjJZREFoZTlLWXlNcGxYRjV6OEtOSG0tUEl0LXBmODN2X0pmbExyOFVKMVpTR3h0R0VaUU1mdVg4Q0VQdGlLTDdXYTFlcEkwLVEtT2hnUUx6SFhDb1hsU2t5aUp4SW9hZzVFSnJRdUU5ZGl6S1BlcTZKUmJjR0MyTTNWYnk1X2RMVU9TMU1VSmExRVRzSi1mOElq?oc=5",
+      "published": "2026-12-21T13:25:30"
     },
     {
-      "title": "Власти и бизнес не могут договориться о случаях применения суверенного ИИ - Ведомости",
+      "title": "США намерены ограничить поставки ИИ-чипов в Китай - Телеспутник",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmRJSzd4R3pxZ2dWV1NtM3pWRVM5NFR3cEk1Rkp2eUhISDNpTjN2QUxoU0RseUFNLU9EQ0trcDNJOHROY0FaN3NpVFRjUEpUODl3VS1mNGNndDB0UjBiV3R4TlR5M1lXalZteW1EaVZjVUdTdEJpTmI5b0hMd3NpX2RlZjkzTzlRSHE4OS1OOWRfTU1SbEFZSHBfLXhYVmtzTHc?oc=5",
-      "published": "2026-12-20T21:41:05"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWpCOXJNaHVmY0VYemlhT1l3bU5INGxiMGR5TFhWZjJ1all5WXpQNUFFVHo2dTV4WjJ1QlpjdC1vazMxX2JyWkRLdVBVVEVwSzZuaWxmT05hdWlVOHpHM3dldWlFMnlRYU1BNU5aZ2tfSlk0MFBXdElsM3dvbDg0QkpLRzRWUWpHSllLaGZtc19HdVRVa3hROVdXVkJEdjA?oc=5",
+      "published": "2026-12-21T13:21:33"
     },
     {
-      "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152265/free-online-ai-courses",
-      "published": "2026-12-20T21:00:00"
-    },
-    {
-      "title": "ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям / Искусственный интеллект - 3DNews",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRXZmaWVkdHRwVWg4d3pWcnktOFBBM3kydVVjLXFpSTBOQVk1S1NSRWtkbzkyeUpubVdQX0tSUkdsSS16QUZXa3RRYTRaRzVBR1JRQlpYZ3pxOTU0?oc=5",
-      "published": "2026-12-20T21:00:00"
-    },
-    {
-      "title": "Режиссер «Дюны» и нового фильма о Джеймсе Бонде высказался об использовании ИИ в кино - RTVI",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRYNHJKNGV0UlgydGVkUEpqd1FjczBuR1pZMHNnaDlabWN2QS0xTkNvSzFfY1FtSGJkTi05Sm1zMFZMN0owMTNVVnBwYlRkd2p2cWFGUWpYeHZSaDVwNlBHemM4R0dOOVNkYmFiaU9yYWRud1Uxd1Yyd0pPd21Gb0tiNzR2UXBMSGl4WHl1TVd3NlRsQ044Q2YyazF4S2ZKTTZEMXVOQkszOEVJek1kRl93?oc=5",
-      "published": "2026-12-20T20:52:10"
-    },
-    {
-      "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+      "title": "Эксперты ГК InfoWatch представили опыт ИИ-аудита кода на Дне безопасной разработки",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-20T20:00:05"
+      "url": "https://habr.com/ru/companies/infowatch/articles/1123100/?utm_campaign=1123100&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T13:20:02"
     },
     {
-      "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-20T19:13:58"
-    },
-    {
-      "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152887/ot-chipov-nvidia-do-litografov-asml-skandal-s-huangom-zastavlyaet-ssha-radikalno-ugestochit-eksportniy-kontrol",
-      "published": "2026-12-20T18:42:00"
-    },
-    {
-      "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-20T18:34:41"
-    },
-    {
-      "title": "Сенат США единогласно одобрил ограничения на экспорт ИИ-чипов в Китай на фоне скандала вокруг главы Nvidia - The Insider",
+      "title": "Сова разбивает сердца: пользователи и инвесторы недовольны ИИ-стратегией Duolingo - Forbes.ru",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xeGdHQzAwemZOSzJuUUJlY3RyeXhYNTJJMk5RTHlkRVh1VW9kOVZLbGZ0NDBoeUo2MHhCUjVfRVdnWkk?oc=5",
-      "published": "2026-12-20T18:03:17"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1Z0S3VMT1ZsbFN1N0l6enJLX2ZiV09GU3VnbDBia1NFRGt2Q29jZUVuRE50a01KRkVIcFlyaVBYYmVkaUZKT2EzdnV5R2phSkxZSUxGVi1ZM2RMTkJtSWFkcl9VYkFZYk9BUXJpY0FRUjBuU3VpMGowdkc0X0RTNDFkUFFtaXpvWUIxTEZTTWlxRmxySGRvMllPTHMtNzlIMWM4QTJ1TXhlV0JibFhBVWRTREoyMEpuSEFJ?oc=5",
+      "published": "2026-12-21T13:18:39"
+    },
+    {
+      "title": "Документация по ГОСТ глазами архитектора: трассировка от ТЗ до ПМИ и DocOps с ИИ",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1123096/?utm_campaign=1123096&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T13:18:19"
+    },
+    {
+      "title": "Президент РАН Красников заявил, что каждый день пользуется ИИ",
+      "source": "ТАСС",
+      "url": "https://tass.ru/nauka/28439277",
+      "published": "2026-12-21T13:14:37"
+    },
+    {
+      "title": "Гигиена работы с ИИ-агентом: песочница, секреты и цепочка поставок",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/yadro/articles/1120852/?utm_campaign=1120852&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T13:13:34"
+    },
+    {
+      "title": "Почему ИИ-агенты останавливаются на полпути: как я ушел от ручных пинков к оркестрации в Orca и Cron",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1120154/?utm_campaign=1120154&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-21T13:05:09"
+    },
+    {
+      "title": "Минцифры продлило срок действия правил применения электронной подписи",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/mintsifry-prodlilo-srok-dejstviya-pravil-primeneniya-elektronnoj-podpisi.html",
+      "published": "2026-12-21T12:55:22"
     }
   ]
 }
