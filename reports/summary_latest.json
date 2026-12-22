@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-22_22-21",
-  "total_articles": 70,
+  "timestamp": "2026-12-23_02-30",
+  "total_articles": 79,
   "sources": {
-    "Ведомости": 3,
+    "ТАСС": 3,
+    "Коммерсантъ": 1,
+    "Ведомости": 4,
     "Digital_Russia": 2,
     "Habr_Топ_День": 2,
-    "Habr_AI": 18,
+    "Habr_AI": 17,
     "CNews": 18,
-    "3DNews": 20,
-    "Вокруг ИИ": 1,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 5
+    "3DNews": 17,
+    "Google News": 15
   },
   "top_keywords": [
     [
       "ИИ",
-      60
+      69
     ],
     [
       "AI",
@@ -30,6 +30,10 @@
       2
     ],
     [
+      "искусственный интеллект",
+      1
+    ],
+    [
       "машинное обучение",
       1
     ],
@@ -40,64 +44,64 @@
   ],
   "recent_headlines": [
     {
-      "title": "Россияне теперь смогут отправлять ИИ за покупками — к  SberPay приделали покупки через ИИ-агентов",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152981/ii-teper-smoget-zakupatsya-po-porucheniyu-rossiyan-k-sberpay-pridelali-pokupki-cherez-iiagentov",
-      "published": "2026-12-22T18:46:00"
+      "title": "ИИ перераспределяет силы // Мониторинг технологий",
+      "source": "Коммерсантъ",
+      "url": "https://www.kommersant.ru/doc/9206327",
+      "published": "2026-12-22T22:42:47"
     },
     {
-      "title": "990-граммовый 16-дюймовый ноутбук — представлены LG Gram Pro 2027 c экранами OLED и чипами Panther Lake",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152979/990grammoviy-16dyuymoviy-noutbuk-predstavleni-lg-gram-pro-2027-c-ekranami-oled-i-chipami-panther-lake",
-      "published": "2026-12-22T18:08:00"
+      "title": "\"Солар\" считает, что развитие ИИ приведет к массовому целевому фишингу",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28444413",
+      "published": "2026-12-22T22:31:46"
     },
     {
-      "title": "На стройке дата-центра для Anthropic обрушилась часть здания",
+      "title": "Nvidia устранила в ИИ-платформе Dynamo уязвимость захвата серверов",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28444385",
+      "published": "2026-12-22T22:06:09"
+    },
+    {
+      "title": "ИИ-сервис Notta остановил работу из-за кибератаки на два дня",
+      "source": "ТАСС",
+      "url": "https://tass.ru/ekonomika/28444365",
+      "published": "2026-12-22T21:56:05"
+    },
+    {
+      "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123782/?utm_campaign=1123782&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T17:52:39"
+      "url": "https://habr.com/ru/articles/1123858/?utm_campaign=1123858&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T21:37:04"
     },
     {
-      "title": "Дизайн iPhone, батареи до 10 080 мА·ч и защита от воды: Xiaomi представила смартфоны Redmi Note 18",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152977/dizayn-iphone-batarei-do-10-080-mach-i-zashchita-ot-vodi-xiaomi-predstavila-smartfoni-redmi-note-18",
-      "published": "2026-12-22T17:24:00"
-    },
-    {
-      "title": "pgrep нашёл процесс, которого нет: три аварии ИИ-агентов, которые объясняет модель процессов Unix",
+      "title": "ИИ пришел, увидел, победил, а что дальше?",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123728/?utm_campaign=1123728&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T16:16:31"
+      "url": "https://habr.com/ru/articles/1123856/?utm_campaign=1123856&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T21:26:25"
     },
     {
-      "title": "ИИ написал 380 функций для PostgreSQL. Гонки нашлись в двух, а списания всё равно пропадали",
+      "title": "«Всё уже украдено до нас» — контрабандисты придумали, как списать ИИ-серверы Nvidia после пожара и отправить их в Китай",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152991/operatsiya-i-i-drugie-priklyucheniya-kontrabandistov-kak-chipi-nvidia-taykom-vivozyat-v-kitay",
+      "published": "2026-12-22T21:24:00"
+    },
+    {
+      "title": "[Перевод] Как Suno меняет продуктовый менеджмент с ИИ",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123726/?utm_campaign=1123726&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T16:12:41"
+      "url": "https://habr.com/ru/articles/1123848/?utm_campaign=1123848&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T20:51:28"
     },
     {
-      "title": "Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123720/?utm_campaign=1123720&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T16:03:08"
+      "title": "Китайские компании хотят купить более 2 млн ИИ-чипов Intel",
+      "source": "Ведомости",
+      "url": "https://www.vedomosti.ru/business/news/2026/12/22/1423107-kitaiskie-kompanii",
+      "published": "2026-12-22T20:37:17"
     },
     {
-      "title": "«Могу ли дать ответ \"нет\" и выжить?»: ИИ-агент на Claude Mythos нарушил правила и солгал, чтобы ему не стирали память",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152971/mogu-li-dat-otvet-net-i-vigit-iiagent-na-claude-mythos-narushil-pravila-i-solgal-chtobi-emu-ne-stirali-pamyat",
-      "published": "2026-12-22T15:49:00"
-    },
-    {
-      "title": "Google признала, что ИИ-поиск убивает посещаемость сайтов, но быстро взяла свои слова обратно",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152970/google-priznala-chto-iipoisk-ubivaet-poseshchaemost-saytov-no-potom-vzyala-svoi-slova-obratno",
-      "published": "2026-12-22T15:36:00"
-    },
-    {
-      "title": "Украсть, подделать, обмануть — мошенники открыли чёрный рынок почти халявного доступа к ИИ-моделям",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152969/ukrast-poddelat-obmanut-moshenniki-otkrili-chyorniy-rinok-pochti-halyavnogo-dostupa-k-iimodelyam",
-      "published": "2026-12-22T15:33:00"
+      "title": "Китайские компании хотят купить более 2 млн ИИ-чипов Intel - Ведомости",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXk4djJjYjExM3VoTnlnVk9IUTcwTWt5cW1EUWdfUmkzUVM5b0Nxd0ZjZjFqOC1XdXpZd2VHb0J4X2J2R2w5NjZUSWtOWnY5eU5nMmswWGladEdoZnUyVFBFVGpMQ0d1bV9lTlpwWEh4ODZtcTVwbVhnN1ZwNDZObHFn?oc=5",
+      "published": "2026-12-22T20:37:17"
     }
   ]
 }
