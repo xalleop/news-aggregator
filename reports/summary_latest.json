@@ -1,104 +1,103 @@
 {
-  "timestamp": "2026-12-22_16-00",
-  "total_articles": 88,
+  "timestamp": "2026-12-22_22-21",
+  "total_articles": 70,
   "sources": {
-    "ТАСС": 2,
-    "Ведомости": 5,
-    "Digital_Russia": 1,
-    "Habr_AI": 23,
+    "Ведомости": 3,
+    "Digital_Russia": 2,
+    "Habr_Топ_День": 2,
+    "Habr_AI": 18,
     "CNews": 18,
-    "3DNews": 14,
-    "VC_ru_Технологии": 1,
+    "3DNews": 20,
     "Вокруг ИИ": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 22
+    "Google News": 5
   },
   "top_keywords": [
     [
       "ИИ",
-      71
+      60
     ],
     [
       "AI",
-      7
-    ],
-    [
-      "ESG",
-      5
+      6
     ],
     [
       "регулирование",
-      4
+      3
     ],
     [
-      "Минцифры",
+      "ESG",
       2
     ],
     [
-      "искусственный интеллект",
+      "машинное обучение",
+      1
+    ],
+    [
+      "Минцифры",
       1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании?",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123624/?utm_campaign=1123624&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T12:47:05"
-    },
-    {
-      "title": "Мишустин: Россия намерена внедрять ИИ во все сферы экономики и жизни",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/22/1422961-ii-vo-vse-sferi",
-      "published": "2026-12-22T12:33:36"
-    },
-    {
-      "title": "Мишустин: Россия намерена внедрять ИИ во все сферы экономики и жизни - Ведомости",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWDBRMmlfdTJmSG15ZjRQaGlLejlGdG5zaVR0MUtYdEg0TDctQ3NTMHdmN01HNlZIUXlUUm1xN3k5cnM3VkRGZ0Exc3FzSGlFZ3ZEVlBjOFhXakhHa3A4ZzJjMmJMZjVZWGVWOXBReDlMNTRpQ0FTTVhqZkwtNHZnaA?oc=5",
-      "published": "2026-12-22T12:33:36"
-    },
-    {
-      "title": "ИИ-агенты научились договариваться друг с другом — M**a объединила Muse в общую сеть",
+      "title": "Россияне теперь смогут отправлять ИИ за покупками — к  SberPay приделали покупки через ИИ-агентов",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1152960/iiagenti-nauchilis-dogovarivatsya-drug-s-drugom-meta-obedinila-muse-v-obshchuyu-set",
-      "published": "2026-12-22T12:33:00"
+      "url": "https://3dnews.ru/1152981/ii-teper-smoget-zakupatsya-po-porucheniyu-rossiyan-k-sberpay-pridelali-pokupki-cherez-iiagentov",
+      "published": "2026-12-22T18:46:00"
     },
     {
-      "title": "Меня заменил ИИ. Ирония в том, что я сама автоматизировала свою работу",
+      "title": "990-граммовый 16-дюймовый ноутбук — представлены LG Gram Pro 2027 c экранами OLED и чипами Panther Lake",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152979/990grammoviy-16dyuymoviy-noutbuk-predstavleni-lg-gram-pro-2027-c-ekranami-oled-i-chipami-panther-lake",
+      "published": "2026-12-22T18:08:00"
+    },
+    {
+      "title": "На стройке дата-центра для Anthropic обрушилась часть здания",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123566/?utm_campaign=1123566&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T12:31:40"
+      "url": "https://habr.com/ru/articles/1123782/?utm_campaign=1123782&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T17:52:39"
     },
     {
-      "title": "Меня заменил ИИ. Ирония в том, что я сама автоматизировала свою работу - Хабр",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04MXByRXBvS21yOFczZzY5aDR0bEZEX1ZOZlFCYlBNNmRtMEdFRXZNSUxrYVI3VE1PVElOaElyM2g5WG1oMFdicGM1THFtUdIBWEFVX3lxTFB3Yjl3QWNZSy0zdXVOcFQ0SEJVXzhaUEwwUzR5TVhjYmNvRWlxRlZkR2czU1loS2lsa2tYT2VYdXRYVGRsazRkeldGRnBmb01iWmNwR3E1MlE?oc=5",
-      "published": "2026-12-22T12:31:40"
+      "title": "Дизайн iPhone, батареи до 10 080 мА·ч и защита от воды: Xiaomi представила смартфоны Redmi Note 18",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152977/dizayn-iphone-batarei-do-10-080-mach-i-zashchita-ot-vodi-xiaomi-predstavila-smartfoni-redmi-note-18",
+      "published": "2026-12-22T17:24:00"
     },
     {
-      "title": "Как продают ИИ: часть 1. Anthropic: почему компания без директора по маркетингу обыграла OpenAI",
+      "title": "pgrep нашёл процесс, которого нет: три аварии ИИ-агентов, которые объясняет модель процессов Unix",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1123616/?utm_campaign=1123616&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T12:30:27"
+      "url": "https://habr.com/ru/articles/1123728/?utm_campaign=1123728&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T16:16:31"
     },
     {
-      "title": "Как продают ИИ: часть 1. Anthropic: почему компания без директора по маркетингу обыграла OpenAI - Хабр",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEclNpLV9tVUtSa0U3cVRrRUpxMHFVekVYamRQU2ltQmZ0VTUwNEdBN0JFLXhDdTY4ejEtcHhMekoxUmRnbDNGSWNWRWhPUdIBWEFVX3lxTE5OMDNudTJjYUJlZHlBZ1VDZHlvcGdtYmpnRnd4Q0UtMjAyOGk2aUQ1OFdrNFVTaDJHbE1TV280Vkt5Z3B3X0syQXFaRUJXcTlwa0ZtcnpJcng?oc=5",
-      "published": "2026-12-22T12:30:27"
-    },
-    {
-      "title": "Свой Kubernetes или готовая платформа: как выбрать инфраструктуру для ИИ и рассчитать бюджет",
+      "title": "ИИ написал 380 функций для PostgreSQL. Гонки нашлись в двух, а списания всё равно пропадали",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/orion_soft/articles/1123604/?utm_campaign=1123604&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-22T12:25:50"
+      "url": "https://habr.com/ru/articles/1123726/?utm_campaign=1123726&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T16:12:41"
     },
     {
-      "title": "Nvidia повержена. Дорогущие видеокарты больше не нужны – одноплатник Raspberry за 400 рублей разгоняет средние ИИ-ускорители до невиданных высот - CNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95RXRrRk5EVUpONzFqTVMzV1c1SWs0YXZiaTJBRXo4UVVEejExSG13dG5CNmRBcWhTNl9qa2JYZHFRcmRlVFdfQVM5b0JqWWc1Nzh6TE44MVg0WG1LT0MzYkJQdFhScXdwenkweU55QlFIbmZjMWFlQzl3?oc=5",
-      "published": "2026-12-22T12:24:27"
+      "title": "Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1123720/?utm_campaign=1123720&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-22T16:03:08"
+    },
+    {
+      "title": "«Могу ли дать ответ \"нет\" и выжить?»: ИИ-агент на Claude Mythos нарушил правила и солгал, чтобы ему не стирали память",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152971/mogu-li-dat-otvet-net-i-vigit-iiagent-na-claude-mythos-narushil-pravila-i-solgal-chtobi-emu-ne-stirali-pamyat",
+      "published": "2026-12-22T15:49:00"
+    },
+    {
+      "title": "Google признала, что ИИ-поиск убивает посещаемость сайтов, но быстро взяла свои слова обратно",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152970/google-priznala-chto-iipoisk-ubivaet-poseshchaemost-saytov-no-potom-vzyala-svoi-slova-obratno",
+      "published": "2026-12-22T15:36:00"
+    },
+    {
+      "title": "Украсть, подделать, обмануть — мошенники открыли чёрный рынок почти халявного доступа к ИИ-моделям",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152969/ukrast-poddelat-obmanut-moshenniki-otkrili-chyorniy-rinok-pochti-halyavnogo-dostupa-k-iimodelyam",
+      "published": "2026-12-22T15:33:00"
     }
   ]
 }
