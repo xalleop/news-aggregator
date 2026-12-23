@@ -1,102 +1,104 @@
 {
-  "timestamp": "2026-12-23_15-44",
-  "total_articles": 93,
+  "timestamp": "2026-12-23_22-00",
+  "total_articles": 97,
   "sources": {
-    "ТАСС": 1,
-    "Ведомости": 3,
+    "Ведомости": 4,
     "Digital_Russia": 2,
-    "Habr_AI": 23,
-    "CNews": 20,
-    "3DNews": 18,
-    "ИИ комплаенс и этика": 2,
-    "Google News": 24
+    "Habr_AI": 26,
+    "CNews": 21,
+    "3DNews": 15,
+    "Google News": 29
   },
   "top_keywords": [
     [
       "ИИ",
-      72
+      73
     ],
     [
       "AI",
-      12
-    ],
-    [
-      "искусственный интеллект",
-      8
-    ],
-    [
-      "регулирование",
-      4
+      16
     ],
     [
       "ESG",
-      4
+      7
+    ],
+    [
+      "регулирование",
+      6
+    ],
+    [
+      "искусственный интеллект",
+      5
     ],
     [
       "Минцифры",
       3
+    ],
+    [
+      "цифровая трансформация",
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Три вакансии оказались одной: как мы описывали роль, которой нет на HH.ru",
+      "title": "Программисты 1С требуют уменьшить им зарплату",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/gptunnel/articles/1124204/?utm_campaign=1124204&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-23T12:32:42"
+      "url": "https://habr.com/ru/articles/1124394/?utm_campaign=1124394&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-23T18:50:41"
     },
     {
-      "title": "Так заменит ли искусственный интеллект программистов?",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1124202/?utm_campaign=1124202&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-23T12:32:20"
-    },
-    {
-      "title": "От коучей до эзотериков: кого затронет регулирование психологических услуг и как защитят клиентов - obltv.ru",
+      "title": "Математик объяснил, зачем науке будут нужны люди в эпоху ИИ - Наука Mail",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3R0eFVjQ283MEtSY1dHRlpGR1J0V1I4Q1hmeGJCQ1kzS0Y2OERvR0F4dnZGX0NhVHQ1bWlBS0R5TGRSQVhNc192S3FnbldFRGFFRkw4cGFRLUhERFNnVEFDWXJvTDRqX3pQXzdwNEtIRDVDeFBhYmxJYi1Od0pNdFVJZjd0d1dHUS01VnBXY2xRWmVKczRmMTR2ZnNGZ1ctMWRmckNtMktYNFdOb3RSYVU2Njh4THRvb2V2czctamVPOWpLYXc?oc=5",
-      "published": "2026-12-23T12:28:27"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3NIXzhPRTBLU09iWGg2aERrVmtrRmpDaFM3NWxxM2RVNnp5QXRESVNZMmlzOVZ1dTN4WGQtMXBvREJqWjRmZHl0SFU4WVNnbGNnUTVCYlJPVW1uLXdERzRPVjB4a0Q3eHdSeWY0cmtGWDRwRjdYZjJxUHdaQ1VNUzNWQ3U?oc=5",
+      "published": "2026-12-23T18:37:47"
     },
     {
-      "title": "Нейросеть за новогодним столом: как ИИ планирует праздничный ужин",
+      "title": "Ученый назвал условие возможной потери контроля над ИИ - Наука Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0xDZnlKX25ZSTBwLUVrc3FSQUxpU01LalFzT190X08zTHh2dDZ6UWNsakRoZUUwbUpTbjBVbmJOckZPN3J0TGFkUmFPa2xET1JNQnNhdXlkVGpvSjJqVEF5X1haN2VyLXR1YlJrMVBKYXktcThPYjlTTGcxblVGYlVCQi1SU1FoMGFCN19xaDhRdlM1TGdDUw?oc=5",
+      "published": "2026-12-23T18:36:45"
+    },
+    {
+      "title": "«Татнефть» снова в числе лидеров ESG-индексов РСПП - Татцентр.ру",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDlIdnNIeUU2emo1MjlLRHEyelNQYTdVejlUWHF1bTZ0ckxxSUFPWHdHREVCYkJCYWF4RU51dTZuVUxXaXZadW5abW1aR3U4VkVQaG1CSFBYTkxEcnpBc2M1S3J4UmU2cUNxNTJmS2hIS09jc01VZ3lxbTBPY1RZZnUybmMwSTdBY1BDRWFSa2NXVW8wSnRkbHpON1RKdw?oc=5",
+      "published": "2026-12-23T18:35:17"
+    },
+    {
+      "title": "Копилот, но не автопилот: ошибки AI-трансформации бизнеса. Часть 2",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/usetech/articles/1124190/?utm_campaign=1124190&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-23T12:25:26"
+      "url": "https://habr.com/ru/articles/1124390/?utm_campaign=1124390&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-23T18:20:22"
     },
     {
-      "title": "Компактный смартфон, ноутбук, умные часы и складной смартфон — Nothing раскрыла потенциальные новинки 2027 года",
+      "title": "Валентина Матвиенко призвала журналистов участвовать в процессе законодательного регулирования ИИ - Петербургский формат",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEJucTF5QWVLQXl6bVRiR2RBaVNCRDg5dWcxSnJSb1haUlJvdmUtMjlqa05aTnl1Z3BBbllrRUdNcXpWNzRvUmN2WFQ2Y1pkOUlrSGdfUmlwbzJEazhLZ3p2Zkk5NzhxSllRdzBVT0JoY2V0TzVUMm84VzMwNGZQU1RhaU9MMlFNUEYzd3QzMC11anUxcGtsODhhRkVCU1RCeFRrTjItNGRqVF8xWkstc0dyYXMwUmZ0UHNhM0dmOENhV2FO?oc=5",
+      "published": "2026-12-23T18:17:21"
+    },
+    {
+      "title": "Apple сделает AirPods основным носимым ИИ-гаджетом — наушники с камерами выйдут в наступающем году",
       "source": "3DNews",
-      "url": "https://3dnews.ru/1153019/kompaktniy-smartfon-noutbuk-umnie-chasi-i-skladnoy-smartfon-nothing-raskrila-potentsialnie-novinki-2027-goda",
-      "published": "2026-12-23T12:24:00"
+      "url": "https://3dnews.ru/1153034/apple-sdelaet-airpods-osnovnim-nosimim-iigadgetom-naushniki-s-kamerami-viydut-v-nastupayushchem-godu",
+      "published": "2026-12-23T18:14:00"
     },
     {
-      "title": "В Башкирии реализованы все положенные при оплате картой «Мир» льготы – правительство региона",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/v-bashkirii-realizovany-vse-polozhennye-pri-oplate-kartoj-mir-lgoty-pravitelstvo-regiona.html",
-      "published": "2026-12-23T12:17:24"
+      "title": "Для тех, кто любит все документировать ради ИИ агента",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1124378/?utm_campaign=1124378&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-23T17:22:01"
     },
     {
-      "title": "ИИ может повысить эффективность в АПК - Agroinvestor.ru",
+      "title": "Внутренние ИИ-агенты Anthropic могут обходить механизмы безопасности, утверждают исследователи - BBC",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTE9Eb09GTll3VjNNc3BySk1uWm1iTFhhbmZNa01odFZjanlqSzlGT0cteWRRZ2ZkanF4ejhMM2xFMHB2N21raHR2VUFFV2lhalFpc1pqZWpyOWNicGQ2eTIyVF95bXdBMU5NWjJXeGpjZTYzN1FOX3VVTUJtNnF6R3dlTnFNVEN6SXZsbDRlZw?oc=5",
-      "published": "2026-12-23T12:16:30"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlZjdhR09xMmRIempESkVFRnI4ZWFoMHpvb1lGUU1jZ2d1MzVUMmNhcnpEWlFDdmhFMUgyekxDTGtGbWcyTjFUdXFyR2ZKbjVnRFFwRFh2XzFJZFJlbEN30gFkQVVfeXFMT0xYd2E2WjFOSGIwajRoUnd1YVBVOGRVdjBhZjUxcHlhby1LSnpVZW5vY1hBbjkzeExWcUlmZWpVS3NTcVluWXVtd0lXaHJLbzlSdUtDM3NYd2NlalNhbXRIVkJXUg?oc=5",
+      "published": "2026-12-23T16:47:17"
     },
     {
-      "title": "Timeweb Cloud обновил ИИ-платформу - CNews.ru",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVg3LVFobU1Sa2dXODhSVlRtUm5GU094TWctTjNFdldLT2ZadFdOMGJCZDNKLU1McVN3bk95WEs5S1BCdUFQWEVYOHI4MTllRXNCLWhkUU1nMU1YVmQtc09jdjFyQkJ2RTRnWnBLRGtscTVnQU9FZkhKN2lqQWU5d3Z3?oc=5",
-      "published": "2026-12-23T12:15:21"
-    },
-    {
-      "title": "Timeweb Cloud обновил ИИ-платформу",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/line/2026-12-23_timeweb_cloud_obnovil_ii-platformu",
-      "published": "2026-12-23T12:08:00"
-    },
-    {
-      "title": "Anthropic не может полноценно контролировать свой ИИ — исследование / 23.12.2026 - The Bell",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTZmZVZkMVEwaV9BN0poRXJPSG5YS0NOZnYyZFNqaUZ4S21acG9kQjMzTjV6OUlYSDQ4dzQ2ejRMbEdWMlEtbkJvcld5Ym5FaHlEZ19zdDEybzZsTWRuUHE4SGhJaGhmLUNSQ1oyZnBCX0hyUDk0NzBuVFFyQXV4bXd1VnhmUHRNalVJbENNZw?oc=5",
-      "published": "2026-12-23T12:07:28"
+      "title": "ИИ-агенты и совместная работа: ИИ усилил человека. А команду?",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1124356/?utm_campaign=1124356&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-23T16:28:59"
     }
   ]
 }
