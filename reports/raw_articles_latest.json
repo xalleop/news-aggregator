@@ -1,7 +1,19 @@
 {
-  "timestamp": "2026-12-25_21-44",
-  "total_articles": 94,
+  "timestamp": "2026-12-26_02-10",
+  "total_articles": 91,
   "articles": [
+    {
+      "title": "Минцифры получило 6,17 млрд рублей на закупку услуг \"Гособлака\"",
+      "url": "https://tass.ru/ekonomika/28455255",
+      "source": "ТАСС",
+      "published": "2026-12-25T19:08:40",
+      "description": "Ведомство проконтролирует целевое расходование средств и отчитается перед правительством до 1 марта 2027 года",
+      "tags": [],
+      "category": "general_news",
+      "matched_keywords": [
+        "Минцифры"
+      ]
+    },
     {
       "title": "Минцифры предложило сферы приоритетного применения российского ИИ",
       "url": "https://tass.ru/ekonomika/28455123",
@@ -29,11 +41,11 @@
       ]
     },
     {
-      "title": "Карл III в рождественском послании призвал не дать ИИ затмить свет человечности",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28455001",
-      "source": "ТАСС",
-      "published": "2026-12-25T16:33:17",
-      "description": "Король Великобритании добавил, что в него \"вселяют огромную надежду\" примеры бескорыстия, которые он постоянно видит",
+      "title": "Иран обещает уничтожить американскую инфраструктуру ИИ в регионе в случае возобновления войны",
+      "url": "https://www.interfax.ru/world/1139009",
+      "source": "Интерфакс",
+      "published": "2026-12-25T21:06:00",
+      "description": "Представитель Корпуса стражей Исламской революции Ирана (КСИР) бригадный генерал Хоссейн Мохебби предупредил, что Тегеран нанесет удары по американской инфраструктуре искусственного интеллекта (ИИ) на Ближнем Востоке, если вооруженные силы США возобновят боевые действия, передает агентство Tasnim.",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -213,6 +225,52 @@
       "category": "tech_news",
       "matched_keywords": [
         "Минцифры"
+      ]
+    },
+    {
+      "title": "Запускаем Qwen4-35B-A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+      "url": "https://habr.com/ru/articles/1125384/?utm_campaign=1125384&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-25T22:24:44",
+      "description": "<img src=\"https://habrastorage.org/extt/7b/94/bd/7b94bde2376fbfccd3a96b41f1c447a7.png\" /><p>В <a href=\"https://habr.com/ru/articles/1124212/\" rel=\"noopener nofollow\">прошлой статье</a> я подробно описал запуск модели ИИ <strong>Muse Glimmer 1.5&nbsp;</strong>на Tesla V100 c&nbsp;помощью <strong>NInfer‑all</strong>. Теперь я поделюсь способом запуска открытой модели ИИ <strong>Qwen4‑35B‑A3B</strong> от Alibaba на этом же движке.</p> <a href=\"https://habr.com/ru/articles/1125384/?utm_campaign=1125384&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
+      "url": "https://habr.com/ru/articles/1125370/?utm_campaign=1125370&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-25T20:38:28",
+      "description": "<img src=\"https://habrastorage.org/extt/13/a6/f4/13a6f41490c58fb7c4ff4809be186ebf.jpg\" /><p><strong>Сначала поржать:</strong> <a href=\"https://leadaxe.github.io/LxBox/ru/ai-agent-first-day/\" rel=\"noopener nofollow\">отчёт агента о его первом рабочем дне</a>. 126 обращений, пять языков.</p><p>Пишешь ему «сайт открывается через раз» — и он идёт разбираться. Сам лезет в настройки, читает логи, гоняет проверки, находит причину и чинит. А потом ещё перепроверяет, что починил. Работает это на телефоне, на компьютере и на роутере, которым рулят с компьютера.</p><p>Модель можно принести свою. BYOK, Bring Your Own Key: берёте ключ Google Gemini или любого сервиса с API формата OpenAI, вставляете — и агент работает на вашей модели. Запрос к ней уходит прямо с вашего устройства, и мой сервер ключа не получает. Есть отдельный режим, где запрос идёт через сервер; он выключен, пока вы сами его не включите.</p> <a href=\"https://habr.com/ru/articles/1125370/?utm_campaign=1125370&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Список MCP серверов для подключения к Claude / ChatGPT",
+      "url": "https://habr.com/ru/articles/1125366/?utm_campaign=1125366&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-25T20:19:56",
+      "description": "<img src=\"https://habrastorage.org/extt/97/6e/5e/976e5ee7169e8cd3ddf088e2060bec96.png\" /><p>На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе.</p><p>Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них.</p> <a href=\"https://habr.com/ru/articles/1125366/?utm_campaign=1125366&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
       ]
     },
     {
@@ -520,21 +578,6 @@
       ]
     },
     {
-      "title": "Смерть среднего класса как смерть институционального государства",
-      "url": "https://habr.com/ru/articles/1124970/?utm_campaign=1124970&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-25T07:21:51",
-      "description": "<img src=\"https://habrastorage.org/extt/76/d1/f1/76d1f17951a265cf9e4ada2c4387c2e4.jpg\" /><p>Три предыдущие промышленные революции заменяли физический труд и создавали новые рынки сбыта, формируя средний класс. Четвёртая революция — роботизация и искусственный интеллект — впервые бьёт по труду интеллектуальному, делая человека экономически лишним.</p><p>Разбираем, с каким запасом прочности общество подходит к 2040–2050-м годам, почему кредиты и дешёвые товары лишь маскируют обнищание большинства и какие уроки стоит извлечь из истории Древнего Рима, где дешёвый рабский труд уничтожил свободных граждан и саму Республику.</p> <a href=\"https://habr.com/ru/articles/1124970/?utm_campaign=1124970&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "искусственный интеллект"
-      ]
-    },
-    {
       "title": "Мониторинг кода «1С» с историей проверок стал доступен на всех тарифах Metrika42 Cloud для оперативной ИИ-диагностики",
       "url": "https://www.cnews.ru/news/line/2026-12-25_monitoring_koda_1s_s_istoriej",
       "source": "CNews",
@@ -704,37 +747,6 @@
       ]
     },
     {
-      "title": "MacBook Pro вместо датацентра — локальные модели теперь отстают от флагманских менее чем на год",
-      "url": "https://3dnews.ru/1153092/macbook-pro-vmesto-datatsentra-lokalnie-modeli-teper-otstayut-ot-flagmanskih-menee-chem-na-god",
-      "source": "3DNews",
-      "published": "2026-12-24T20:12:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153092/AI_laptop_1500x1000.jpg?no-transform\" width=\"120\" />Развитие нейросетей с открытыми весами позволяет запускать на ноутбуках ИИ-модели, сопоставимые по возможностям с недавними флагманскими облачными решениями. По оценке исследователей Epoch AI, среднее отставание таких моделей с начала 2024 года составило 11,2 месяца.   Источник изображения: seagul/Pixabay",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Санкции США обернулись избытком ускорителей Nvidia — теперь под угрозой многомиллиардные кредиты",
-      "url": "https://3dnews.ru/1153089/sanktsii-ssha-obernulis-izbitkom-uskoriteley-nvidia-teper-pod-ugrozoy-mnogomilliardnie-krediti",
-      "source": "3DNews",
-      "published": "2026-12-24T19:39:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153089/NVIDIA_GB200_NVL72_1440x810.jpg?no-transform\" width=\"120\" />Ужесточение экспортных ограничений США привело к избытку графических процессоров Nvidia на вторичном рынке. Ситуация может создать дополнительные риски для инвесторов и кредиторов, поскольку ИИ-ускорители используются в качестве обеспечения многомиллиардных займов.   Источник изображения: Nvidia",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Видео: 400 роботов учатся мыть посуду сообща — Figure AI построила фабрику коллективного интеллекта",
       "url": "https://3dnews.ru/1153125/video-400-robotov-uchatsya-mit-posudu-soobshcha-figure-ai-postroila-fabriku-kollektivnogo-intellekta",
       "source": "3DNews",
@@ -840,21 +852,6 @@
       ]
     },
     {
-      "title": "Забудьте про Android и iOS: представлен смартфон за $99, для которого придётся самостоятельно вайбкодить приложения",
-      "url": "https://3dnews.ru/1153086/zabudte-pro-android-i-ios-predstavlen-smartfon-za-99-dlya-kotorogo-pridyotsya-samostoyatelno-vaybkodit-prilogeniya",
-      "source": "3DNews",
-      "published": "2026-12-24T19:30:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153086/5436434.jpg?no-transform\" width=\"120\" />Компания Immortal Protocols представила смартфон Violet Phone, ключевой особенностью которого стала возможность самостоятельной доработки практически всего программного обеспечения с помощью ИИ, включая саму операционную систему. Вместо привычных Android, iOS или Linux новинка получила VioletOS с открытым исходным кодом на базе микроядра seL4. Источник изображения: Immortal Protocols",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Чат-боту нужно всего пять минут, чтобы заставить человека изменить своим убеждениям — но работает это не на всех",
       "url": "https://3dnews.ru/1153128/chatbotu-nugno-vsego-pyat-minut-chtobi-zastavit-cheloveka-izmenit-svoim-ubegdeniyam-no-rabotaet-eto-ne-na-vseh",
       "source": "3DNews",
@@ -917,47 +914,18 @@
       ]
     },
     {
-      "title": "Илон Маск обещал выпустить «отличную игру, созданную ИИ» в этом году — у него осталась неделя",
-      "url": "https://3dnews.ru/1153094/ilon-mask-obeshchal-vipustit-otlichnuyu-igru-sozdannuyu-ii-v-etom-godu-u-nego-ostalas-nedelya",
-      "source": "3DNews",
-      "published": "2026-12-24T20:16:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153094/6545.jpg?no-transform\" width=\"120\" />В прошлом году Илон Маск (Elon Musk) заявил, что его новая игровая студия xAI до конца 2026 года выпустит &laquo;отличную игру, созданную ИИ&raquo;. На выполнение обещания у миллиардера осталось около недели, а PC Gamer напоминает, что ранее предприниматель также анонсировал полнометражную &laquo;исторически достоверную&raquo; ИИ-экранизацию &laquo;Одиссеи&raquo;, которая пока ограничилась одним эпизодом продолжительностью семь минут.   Источник изображения: Zach M / unsplash.com",
+      "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
+      "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss",
+      "source": "VC_ru_Технологии",
+      "published": "2026-12-25T18:30:00",
+      "description": "Их использование будет «исключительно добровольным», отметили в ведомстве.",
       "tags": [
         "tech",
-        "hardware"
+        "business"
       ],
-      "category": "tech_news",
+      "category": "ai_and_regulation",
       "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ вскрыл «заговор» учёных — в сотнях научных статей нашлись данные из генераторов случайных чисел",
-      "url": "https://3dnews.ru/1153093/ii-vskril-zagovor-uchyonih-v-sotnyah-nauchnih-statey-nashlis-dannie-iz-generatorov-sluchaynih-chisel",
-      "source": "3DNews",
-      "published": "2026-12-24T20:07:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153093/dise.jpg?no-transform\" width=\"120\" />В научном сообществе возник скандал: ИИ-анализ миллионов опубликованных научных статей вскрыл многочисленные случаи махинаций учёных &mdash; как безобидных, чисто для синтеза иллюстративного материала, так и более существенных, когда подтасовывались данные экспериментов. Возник забавный казус: ИИ решает математические задачи и не может объяснить как, а люди берут научные данные с потолка и тоже не могут объясниться, когда их ловят на этом.   Источник изображения: ИИ-генерация ChatGPT/3DNews",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "«ИИ уже умнее людей в важных областях»: Сэм Альтман потребовал государственного контроля над нейросетями",
-      "url": "https://3dnews.ru/1153085/ii-uge-umnee-lyudey-v-vagnih-oblastyah-sem-altman-potreboval-gosudarstvennogo-kontrolya-nad-neyrosetyami",
-      "source": "3DNews",
-      "published": "2026-12-24T18:49:00",
-      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/24/1153085/sam-altman.jpg?no-transform\" width=\"120\" />Генеральный директор OpenAI Сэм Альтман (Sam Altman) заявил, что модели искусственного интеллекта уже превосходят человека в некоторых важных областях. В связи с этим он призвал власти США создать федеральное ведомство, которое будет контролировать разработку наиболее мощных ИИ-систем. Источник изображения: Сэм Альтман",
-      "tags": [
-        "tech",
-        "hardware"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
+        "Минцифры",
         "ИИ"
       ]
     },
@@ -997,22 +965,6 @@
       ]
     },
     {
-      "title": "Вопрос года: поспеет ли регулирование ИИ за его развитием - Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3NnSWMxT2ItV3prR2N4OVVzeUdZQVJ5cWFhREdTZVlxVU5FNDE3YjRpQjlBLTBwS1d5MXE2TGtzMDdzNnNkNkFYVXRiSDlqZkQ2eG9NNk5NaHZuUnBhbjlUQ2RlUXUwbXZfcmZZWnh0d2FGcEVNdE90TlltSTk0TUdWUkhhTERoTGJfYk1rOGg5OEpMMzNLRENzcFdXWDhzU1lpMldXUQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-24T22:41:33",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3NnSWMxT2ItV3prR2N4OVVzeUdZQVJ5cWFhREdTZVlxVU5FNDE3YjRpQjlBLTBwS1d5MXE2TGtzMDdzNnNkNkFYVXRiSDlqZkQ2eG9NNk5NaHZuUnBhbjlUQ2RlUXUwbXZfcmZZWnh0d2FGcEVNdE90TlltSTk0TUdWUkhhTERoTGJfYk1rOGg5OEpMMzNLRENzcFdXWDhzU1lpMldXUQ?oc=5\" target=\"_blank\">Вопрос года: поспеет ли регулирование ИИ за его развитием</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "регулирование",
-      "matched_keywords": [
-        "регулирование",
-        "ИИ"
-      ]
-    },
-    {
       "title": "В ГД предложили передать регулирование деятельности инвестиционных советников СРО - новости Право.ру - ПРАВО.Ru",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9reHdzbGh1WklyeTR5ZF9Bbk5FcWl3S0RlRTBPdjk1YS1RNTZrM1pMNHR5bE5kTV8yT0J5NEN3UklpMzDSAUhBVV95cUxPMzN3NW92d1ZocnhCZlNnWjhCNWs4eFM0NzVURHl5LUczUWZOVktaakxlMWFnWVp6UTFUeDBfSUdtcUtTbGtpSVg?oc=5",
       "source": "Google News",
@@ -1028,11 +980,11 @@
       ]
     },
     {
-      "title": "Общественный совет при ФСБ выступил за регулирование видеоигр - Мойка78.ру",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHNIa1dIa04wU1VsTC1NQ2l5Z3dkbnFUdEdzTE0wbkFpTm8wZHBfeG9GZzJVc2JpSDlUN0t1bzFmaFpnMDNQVEQtdjZqTmV5TTZiR1p5am4wNEJoYUxBLUlfSm1rc1dXU09KVEdVcGpwdzZKWFcydHQzQnEtRllsTlpIYzlqaGJsdTg3VG5HUVNLSXNJYWowYV9zblZkRlYxZUF1TzRna3cyY2s?oc=5",
+      "title": "Общественный совет при ФСБ предложил усилить регулирование видеоигр в России - Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzRWcmtLSUowRExHRWM0WXFsMWRtRU5FdEt0bThYbkYzODgwNUlpTzhCRVBIb0Y3amtsMkgxZWpzWENYUmdDLVZqcDMyVlREaENFbjlBRVlQTEw1Tmx5ZlNpamRoa3VDWDBkQXlfVkZqei1tVWRJUldpSEYyZWNPeXprMlVITE52VG9OSUk0QU0zUVVzZnVtR05QT2szczRhMXh1a0tjcVhDbzRhU0ZZX3pB?oc=5",
       "source": "Google News",
-      "published": "2026-12-24T20:35:11",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHNIa1dIa04wU1VsTC1NQ2l5Z3dkbnFUdEdzTE0wbkFpTm8wZHBfeG9GZzJVc2JpSDlUN0t1bzFmaFpnMDNQVEQtdjZqTmV5TTZiR1p5am4wNEJoYUxBLUlfSm1rc1dXU09KVEdVcGpwdzZKWFcydHQzQnEtRllsTlpIYzlqaGJsdTg3VG5HUVNLSXNJYWowYV9zblZkRlYxZUF1TzRna3cyY2s?oc=5\" target=\"_blank\">Общественный совет при ФСБ выступил за регулирование видеоигр</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Мойка78.ру</font>",
+      "published": "2026-12-25T11:21:41",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzRWcmtLSUowRExHRWM0WXFsMWRtRU5FdEt0bThYbkYzODgwNUlpTzhCRVBIb0Y3amtsMkgxZWpzWENYUmdDLVZqcDMyVlREaENFbjlBRVlQTEw1Tmx5ZlNpamRoa3VDWDBkQXlfVkZqei1tVWRJUldpSEYyZWNPeXprMlVITE52VG9OSUk0QU0zUVVzZnVtR05QT2szczRhMXh1a0tjcVhDbzRhU0ZZX3pB?oc=5\" target=\"_blank\">Общественный совет при ФСБ предложил усилить регулирование видеоигр в России</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
       "tags": [
         "google_news"
       ],
@@ -1058,11 +1010,11 @@
       ]
     },
     {
-      "title": "Общественный совет при ФСБ предложил усилить регулирование видеоигр в России - Компьютерра",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzRWcmtLSUowRExHRWM0WXFsMWRtRU5FdEt0bThYbkYzODgwNUlpTzhCRVBIb0Y3amtsMkgxZWpzWENYUmdDLVZqcDMyVlREaENFbjlBRVlQTEw1Tmx5ZlNpamRoa3VDWDBkQXlfVkZqei1tVWRJUldpSEYyZWNPeXprMlVITE52VG9OSUk0QU0zUVVzZnVtR05QT2szczRhMXh1a0tjcVhDbzRhU0ZZX3pB?oc=5",
+      "title": "Правовое регулирование рекламы. От закона к усмотрению. - zakon.ru",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1EzZ3BldEcyZ0o1eGJCeDl6NjlRMHIzNmJBaGx2aUtSV1RrOXdkU3VFTVdkRERGVklUdGpKTVdGZ0gyNTJuekFRc0JFRE1rQmF3UU5IUjhiMGlpRFBQNzlMeG8wVWR0ejZmcllLbHVEdHI4OU9VWDNhVDduUW5qek82Um1NSF9RVTNpTnFXR28?oc=5",
       "source": "Google News",
-      "published": "2026-12-25T11:21:41",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzRWcmtLSUowRExHRWM0WXFsMWRtRU5FdEt0bThYbkYzODgwNUlpTzhCRVBIb0Y3amtsMkgxZWpzWENYUmdDLVZqcDMyVlREaENFbjlBRVlQTEw1Tmx5ZlNpamRoa3VDWDBkQXlfVkZqei1tVWRJUldpSEYyZWNPeXprMlVITE52VG9OSUk0QU0zUVVzZnVtR05QT2szczRhMXh1a0tjcVhDbzRhU0ZZX3pB?oc=5\" target=\"_blank\">Общественный совет при ФСБ предложил усилить регулирование видеоигр в России</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
+      "published": "2026-12-25T10:24:33",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1EzZ3BldEcyZ0o1eGJCeDl6NjlRMHIzNmJBaGx2aUtSV1RrOXdkU3VFTVdkRERGVklUdGpKTVdGZ0gyNTJuekFRc0JFRE1rQmF3UU5IUjhiMGlpRFBQNzlMeG8wVWR0ejZmcllLbHVEdHI4OU9VWDNhVDduUW5qek82Um1NSF9RVTNpTnFXR28?oc=5\" target=\"_blank\">Правовое регулирование рекламы. От закона к усмотрению.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">zakon.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -1163,47 +1115,18 @@
       ]
     },
     {
-      "title": "Российские ИИ-помощники могут войти в список ПО для предустановки на смартфоны - Ведомости",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1RNb0haRnFSd2ljY2prUE11RTBaMGxyMmRKN3MzaUgwT1E5TnpEeGxHRzJUM3pqSXY1TzRyOG9Kd1A5MHg1Tm9YVVlWcy1mQmdqTlZPdFdkbnZHUkJfVS1kdnFnNTBmWWlZS1dqbUdfZFdIMmpuUWthRVlMY2pReHR4c05VOUZNQWNNMWl3?oc=5",
+      "title": "Минцифры предложило сделать суверенный ИИ обязательным в четырех сферах - Ведомости",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTVoOGVFTm44bEhIMlprRTk4VllwR0JxZkJGclNheDkxVUlMMllJdl84bEZMRFJtV1dsV0JhUHV1TjIxbnBTMkVNeGNSaGFIQWRCQ0g5S1BCb0FMbkJqMUJoRE5LU2RObEZxTlp6bXNRVDBCOGJYNm9KUVdCQ3FGcGt2SURSTjNtTENNOFl1d29EMmRCSHgtWS1QcjhKQQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-25T18:01:54",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1RNb0haRnFSd2ljY2prUE11RTBaMGxyMmRKN3MzaUgwT1E5TnpEeGxHRzJUM3pqSXY1TzRyOG9Kd1A5MHg1Tm9YVVlWcy1mQmdqTlZPdFdkbnZHUkJfVS1kdnFnNTBmWWlZS1dqbUdfZFdIMmpuUWthRVlMY2pReHR4c05VOUZNQWNNMWl3?oc=5\" target=\"_blank\">Российские ИИ-помощники могут войти в список ПО для предустановки на смартфоны</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
+      "published": "2026-12-25T18:46:21",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWTVoOGVFTm44bEhIMlprRTk4VllwR0JxZkJGclNheDkxVUlMMllJdl84bEZMRFJtV1dsV0JhUHV1TjIxbnBTMkVNeGNSaGFIQWRCQ0g5S1BCb0FMbkJqMUJoRE5LU2RObEZxTlp6bXNRVDBCOGJYNm9KUVdCQ3FGcGt2SURSTjNtTENNOFl1d29EMmRCSHgtWS1QcjhKQQ?oc=5\" target=\"_blank\">Минцифры предложило сделать суверенный ИИ обязательным в четырех сферах</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ведомости</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
       "search_topic": "ИИ",
       "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Предустановку на смартфоны российских ИИ-помощников сделают обязательной - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbGJscFpnRWtrV01yR2JsNER2YmFibUl2ZWxBNVprS3N1Y3E3RWExa3NRaXczdnkzLUZDQUc3RmFCdjlybmY1U096emgwNlHSAUtBVV95cUxNNkgtbXJQVzBuOFZpVXAyUkpQNGhHempvWjJZYzJIUlhKWXF5ZEI2UzZfYTQycnVEdUFtVWg1QkYzbWdZbFJMX3dfb1E?oc=5",
-      "source": "Google News",
-      "published": "2026-12-25T17:25:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbGJscFpnRWtrV01yR2JsNER2YmFibUl2ZWxBNVprS3N1Y3E3RWExa3NRaXczdnkzLUZDQUc3RmFCdjlybmY1U096emgwNlHSAUtBVV95cUxNNkgtbXJQVzBuOFZpVXAyUkpQNGhHempvWjJZYzJIUlhKWXF5ZEI2UzZfYTQycnVEdUFtVWg1QkYzbWdZbFJMX3dfb1E?oc=5\" target=\"_blank\">Предустановку на смартфоны российских ИИ-помощников сделают обязательной</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Предустановка российских ИИ-помощников на смартфоны может стать обязательной. Использование — добровольное - ФОНТАНКА.ру",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rTUd1UXhDSmdEV1NINkwxa2YxcWEwS2ZFRmhQYWgyemhNSFZuUktSRDFQdWFEdHJnNG53Qy1Sc2ljMnBsMXMyRUJoWVlLdGcyelVTYlZuSQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-25T18:09:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rTUd1UXhDSmdEV1NINkwxa2YxcWEwS2ZFRmhQYWgyemhNSFZuUktSRDFQdWFEdHJnNG53Qy1Sc2ljMnBsMXMyRUJoWVlLdGcyelVTYlZuSQ?oc=5\" target=\"_blank\">Предустановка российских ИИ-помощников на смартфоны может стать обязательной. Использование — добровольное</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ФОНТАНКА.ру</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
+        "Минцифры",
         "ИИ"
       ]
     },
@@ -1223,11 +1146,11 @@
       ]
     },
     {
-      "title": "Юра Борисов: «Искусственный интеллект не может чувствовать боль. Это уникальная способность человека — и отличие!» - Собака.ru — Журнал о людях в Петербурге",
+      "title": "Эксклюзив! Первое большое интервью и съемка Юры Борисова к фильму «Искусственный интеллект». Номинант на «Золотой глобус» — ждем «Оскар» ! - Собака.ru — Журнал о людях в Петербурге",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM3VCMmpHbXN2WGRjLVZ1eWowSkdyRl8yb0lmTUxuZmt4UlVwNEZFbEpsdzB3VklPZ252NUdVeFoxeWVFYzRjbkNRSV9zYVlMaGs1aHhSMUNBb3c?oc=5",
       "source": "Google News",
       "published": "2026-12-25T09:00:01",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM3VCMmpHbXN2WGRjLVZ1eWowSkdyRl8yb0lmTUxuZmt4UlVwNEZFbEpsdzB3VklPZ252NUdVeFoxeWVFYzRjbkNRSV9zYVlMaGs1aHhSMUNBb3c?oc=5\" target=\"_blank\">Юра Борисов: «Искусственный интеллект не может чувствовать боль. Это уникальная способность человека — и отличие!»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Собака.ru — Журнал о людях в Петербурге</font>",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM3VCMmpHbXN2WGRjLVZ1eWowSkdyRl8yb0lmTUxuZmt4UlVwNEZFbEpsdzB3VklPZ252NUdVeFoxeWVFYzRjbkNRSV9zYVlMaGs1aHhSMUNBb3c?oc=5\" target=\"_blank\">Эксклюзив! Первое большое интервью и съемка Юры Борисова к фильму «Искусственный интеллект». Номинант на «Золотой глобус» — ждем «Оскар» !</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Собака.ru — Журнал о людях в Петербурге</font>",
       "tags": [
         "google_news"
       ],
@@ -1238,11 +1161,11 @@
       ]
     },
     {
-      "title": "Создан сайт, который подскажет, какой ИИ запустится на вашей видеокарте - Журнал «Код»",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0FuakIyVmhrUi1hU3EwV2xTeElGU213b0pzVDBDMENBWXdVZXB1aTdxMWszVEpaV0hteWJ0SG1hbEVCeU5GZDNuYVFHbWx0VFNuV1hxQThnN0ZnalNaNE9BVVZURkNQN3ZoNUpsOG55d0VKZXpuNWV4UlU1TElVSVNGY3dXRllydDYwMkJxTzVhd9IBlwFBVV95cUxPUzRXNWYzdXlqVmxnYWVkbzlkczlyZUxxamVhWnBBbmhNRC1NQ1dwbzR4M3liWm5IMkdwUkZGcXlmc09IbkgtYnBZS0stZVhQaW5VbHBFZkR3SFZxRHJVeGUwZlFyNGo1cEU4M1gtSW5FbFo0SnhJa182ZFpyWHRYcXBNaHc2ajM0RzNZRkl6a3E2TXItYXRN?oc=5",
+      "title": "Предустановку на смартфоны российских ИИ-помощников сделают обязательной - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbGJscFpnRWtrV01yR2JsNER2YmFibUl2ZWxBNVprS3N1Y3E3RWExa3NRaXczdnkzLUZDQUc3RmFCdjlybmY1U096emgwNlHSAUtBVV95cUxNNkgtbXJQVzBuOFZpVXAyUkpQNGhHempvWjJZYzJIUlhKWXF5ZEI2UzZfYTQycnVEdUFtVWg1QkYzbWdZbFJMX3dfb1E?oc=5",
       "source": "Google News",
-      "published": "2026-12-25T08:11:40",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0FuakIyVmhrUi1hU3EwV2xTeElGU213b0pzVDBDMENBWXdVZXB1aTdxMWszVEpaV0hteWJ0SG1hbEVCeU5GZDNuYVFHbWx0VFNuV1hxQThnN0ZnalNaNE9BVVZURkNQN3ZoNUpsOG55d0VKZXpuNWV4UlU1TElVSVNGY3dXRllydDYwMkJxTzVhd9IBlwFBVV95cUxPUzRXNWYzdXlqVmxnYWVkbzlkczlyZUxxamVhWnBBbmhNRC1NQ1dwbzR4M3liWm5IMkdwUkZGcXlmc09IbkgtYnBZS0stZVhQaW5VbHBFZkR3SFZxRHJVeGUwZlFyNGo1cEU4M1gtSW5FbFo0SnhJa182ZFpyWHRYcXBNaHc2ajM0RzNZRkl6a3E2TXItYXRN?oc=5\" target=\"_blank\">Создан сайт, который подскажет, какой ИИ запустится на вашей видеокарте</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Журнал «Код»</font>",
+      "published": "2026-12-25T17:25:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbGJscFpnRWtrV01yR2JsNER2YmFibUl2ZWxBNVprS3N1Y3E3RWExa3NRaXczdnkzLUZDQUc3RmFCdjlybmY1U096emgwNlHSAUtBVV95cUxNNkgtbXJQVzBuOFZpVXAyUkpQNGhHempvWjJZYzJIUlhKWXF5ZEI2UzZfYTQycnVEdUFtVWg1QkYzbWdZbFJMX3dfb1E?oc=5\" target=\"_blank\">Предустановку на смартфоны российских ИИ-помощников сделают обязательной</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
       "tags": [
         "google_news"
       ],
@@ -1298,17 +1221,18 @@
       ]
     },
     {
-      "title": "Россияне начали массово использовать ИИ при подготовке к Новому году - Эксперт",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazViZGdXUmhUVjc2OGdYcDE3VV9FMXgwWjRTdGVyNDlUUldTMW10b05GUWN5XzJQRmdOeFItN0p3UktDRHJVNkV1YnFScUVJSGdMMnNqNVpNaEpLMWhYUzZPZEV6YURkUWN6bHhLRUhTZFJUQnp4dnJXSzVLYmlyc3lBTWUzVTJaRm12ZEhacHhDNU1HLWc?oc=5",
+      "title": "Минцифры определило сферы приоритетного применения отечественного ИИ - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lVDRicTR5TUwyZGhfVmlac05zaUMwZEM4TjRzN1hLTUdzYUptMm1vNVhNNS1jaG9ER3RzQ3VEUXhlOFBwMnhFRXVSTGNrQ03SAUtBVV95cUxNZTFwNE1JbmV4R3BkbHdwd21IS0hwMngxUTFfNUpvdVcyeUJialJhdzV3d0w3OHdYOWw5TmhKYkZtSlNmY3pnLTRzQzA?oc=5",
       "source": "Google News",
-      "published": "2026-12-25T12:03:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNazViZGdXUmhUVjc2OGdYcDE3VV9FMXgwWjRTdGVyNDlUUldTMW10b05GUWN5XzJQRmdOeFItN0p3UktDRHJVNkV1YnFScUVJSGdMMnNqNVpNaEpLMWhYUzZPZEV6YURkUWN6bHhLRUhTZFJUQnp4dnJXSzVLYmlyc3lBTWUzVTJaRm12ZEhacHhDNU1HLWc?oc=5\" target=\"_blank\">Россияне начали массово использовать ИИ при подготовке к Новому году</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Эксперт</font>",
+      "published": "2026-12-25T17:30:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lVDRicTR5TUwyZGhfVmlac05zaUMwZEM4TjRzN1hLTUdzYUptMm1vNVhNNS1jaG9ER3RzQ3VEUXhlOFBwMnhFRXVSTGNrQ03SAUtBVV95cUxNZTFwNE1JbmV4R3BkbHdwd21IS0hwMngxUTFfNUpvdVcyeUJialJhdzV3d0w3OHdYOWw5TmhKYkZtSlNmY3pnLTRzQzA?oc=5\" target=\"_blank\">Минцифры определило сферы приоритетного применения отечественного ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
       "search_topic": "ИИ",
       "matched_keywords": [
+        "Минцифры",
         "ИИ"
       ]
     },
@@ -1328,18 +1252,32 @@
       ]
     },
     {
-      "title": "Минцифры определило сферы приоритетного применения отечественного ИИ - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lVDRicTR5TUwyZGhfVmlac05zaUMwZEM4TjRzN1hLTUdzYUptMm1vNVhNNS1jaG9ER3RzQ3VEUXhlOFBwMnhFRXVSTGNrQ03SAUtBVV95cUxNZTFwNE1JbmV4R3BkbHdwd21IS0hwMngxUTFfNUpvdVcyeUJialJhdzV3d0w3OHdYOWw5TmhKYkZtSlNmY3pnLTRzQzA?oc=5",
+      "title": "Россияне начали массово использовать ИИ при подготовке к Новому году - Эксперт",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazViZGdXUmhUVjc2OGdYcDE3VV9FMXgwWjRTdGVyNDlUUldTMW10b05GUWN5XzJQRmdOeFItN0p3UktDRHJVNkV1YnFScUVJSGdMMnNqNVpNaEpLMWhYUzZPZEV6YURkUWN6bHhLRUhTZFJUQnp4dnJXSzVLYmlyc3lBTWUzVTJaRm12ZEhacHhDNU1HLWc?oc=5",
       "source": "Google News",
-      "published": "2026-12-25T17:30:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lVDRicTR5TUwyZGhfVmlac05zaUMwZEM4TjRzN1hLTUdzYUptMm1vNVhNNS1jaG9ER3RzQ3VEUXhlOFBwMnhFRXVSTGNrQ03SAUtBVV95cUxNZTFwNE1JbmV4R3BkbHdwd21IS0hwMngxUTFfNUpvdVcyeUJialJhdzV3d0w3OHdYOWw5TmhKYkZtSlNmY3pnLTRzQzA?oc=5\" target=\"_blank\">Минцифры определило сферы приоритетного применения отечественного ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
+      "published": "2026-12-25T12:03:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNazViZGdXUmhUVjc2OGdYcDE3VV9FMXgwWjRTdGVyNDlUUldTMW10b05GUWN5XzJQRmdOeFItN0p3UktDRHJVNkV1YnFScUVJSGdMMnNqNVpNaEpLMWhYUzZPZEV6YURkUWN6bHhLRUhTZFJUQnp4dnJXSzVLYmlyc3lBTWUzVTJaRm12ZEhacHhDNU1HLWc?oc=5\" target=\"_blank\">Россияне начали массово использовать ИИ при подготовке к Новому году</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Эксперт</font>",
       "tags": [
         "google_news"
       ],
       "category": "google_news",
       "search_topic": "ИИ",
       "matched_keywords": [
-        "Минцифры",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Закон об искусственном интеллекте в России дополнят правилами для автономных ИИ-агентов - TKS.RU",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWnprTzczMWpNdzFpM0thUFFEZktoYTBhTGhvQ0g3Ulh0UzRUNWJUUm4tb3gxYzQxSlNWSGxDUFJTS18tUnFEMGNTcmwxZzIxbG5LdjQtVVVJYjk2anR6ZlNOcXNuMEI3cEctbmY1VTZZREwxRUowX1gxdVRRNHJ2eEtiVVZRQ3gzTjZFUmVIYXpuMXRDaE5tY2FzeDdNNW1qOUpkeXNjajhPX1ZFaVRSZTNUNml6NlFqOU9uWmstNTRQNDlkTXZ6aDM1TlZxaG1h?oc=5",
+      "source": "Google News",
+      "published": "2026-12-25T15:49:43",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWnprTzczMWpNdzFpM0thUFFEZktoYTBhTGhvQ0g3Ulh0UzRUNWJUUm4tb3gxYzQxSlNWSGxDUFJTS18tUnFEMGNTcmwxZzIxbG5LdjQtVVVJYjk2anR6ZlNOcXNuMEI3cEctbmY1VTZZREwxRUowX1gxdVRRNHJ2eEtiVVZRQ3gzTjZFUmVIYXpuMXRDaE5tY2FzeDdNNW1qOUpkeXNjajhPX1ZFaVRSZTNUNml6NlFqOU9uWmstNTRQNDlkTXZ6aDM1TlZxaG1h?oc=5\" target=\"_blank\">Закон об искусственном интеллекте в России дополнят правилами для автономных ИИ-агентов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TKS.RU</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
         "ИИ"
       ]
     },
@@ -1359,6 +1297,52 @@
       ]
     },
     {
+      "title": "ИИ как стратегия: итоги визионерской сессии на MGMC - Институт статистических исследований и экономики знаний",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02WDNWM3c2UUN2b1d5bjNqVjhyVkV2dm83S3F3ZG1qc1E1aG10QlYtT0cwc2llS2xLVWxJUDcxaXNnQnNQMmJEa1QydjdhOGdHUGVz?oc=5",
+      "source": "Google News",
+      "published": "2026-12-25T15:57:01",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE02WDNWM3c2UUN2b1d5bjNqVjhyVkV2dm83S3F3ZG1qc1E1aG10QlYtT0cwc2llS2xLVWxJUDcxaXNnQnNQMmJEa1QydjdhOGdHUGVz?oc=5\" target=\"_blank\">ИИ как стратегия: итоги визионерской сессии на MGMC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Институт статистических исследований и экономики знаний</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Умные электросети: сможет ли ИИ управлять энергетикой стран БРИКС - TV BRICS",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWE5QTFLMlp2ZWZmY1dqcmNYSV9vMUhpdVAyWlhLNFduTWE1M2d4NU85czM1UzNhVkt6cUNVX2Q5OVBTcmpvdDdLVV9PRG5yTlNVSEdjU3BndkNDWlNGSXlhZVMxUUFjelpxVDRNeTlEMkd0MkRfeEZFZGJkU0dROGFTNE4tNUFPWGhHTnZPSF9fNUYxS1E?oc=5",
+      "source": "Google News",
+      "published": "2026-12-25T21:00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWE5QTFLMlp2ZWZmY1dqcmNYSV9vMUhpdVAyWlhLNFduTWE1M2d4NU85czM1UzNhVkt6cUNVX2Q5OVBTcmpvdDdLVV9PRG5yTlNVSEdjU3BndkNDWlNGSXlhZVMxUUFjelpxVDRNeTlEMkd0MkRfeEZFZGJkU0dROGFTNE4tNUFPWGhHTnZPSF9fNUYxS1E?oc=5\" target=\"_blank\">Умные электросети: сможет ли ИИ управлять энергетикой стран БРИКС</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TV BRICS</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Зарубежный ИИ отодвигают в сторону: Минцифры хочет сделать российские нейросети обязательными для чиновников, врачей и учителей - iXBT.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNElTTlM2QmgtNkVyMHZiSGdsVmpCOFFRTnN2M3E1TFJBVTdaUUVUUHdxUXFkSTBraS1VTkxvUmoyUGQyaXlkNmxzS1RBQWpVRzJNTUU3N0dFWjhWOUhxUHh6QWlkMlpCenBrLVFiVkhlR2pmTTFpQnljcmtFMVRCVlpFMGh0WmZmWEdUNDNVTU1TX19zLWFqR215b0VIWlVQZGFKWk5UVTREN3VWaXhrYURGMGh4VFZndmZkbVRKQzJ2VXRiLVZEYVJFUWdGbWZGZkc5X3NJbHF2MnUtUF9CTnpkbXZvWDlJaVkwZElmcEtJN0tiWDB5VVQ0bFrSAYICQVVfeXFMT3B0Q2xnaWd6di12NzVqMkFKelh4Uk54a2ZNaGdqRWkzSXhNejRVR2pqNHd1OFduUlRTTmZUOTEwRWpSS3VYSExPT3FKZHpzLUFWYkhWSVR1RU1BYU5RcHNmaXpqWm1hRmhKS1hsSnI3U0loRTNsZ2RIWWZYSTR5WFhEbEYtNjMtZURvZVpMY2JaSzJiSlNqb1A2Q1FtR1NzX0VGRnBSeFhZX0N4LXlBWGhSaHVVQkI5c2pCUzFlUll2bTkxeVEtNXlqR3pGUjZweVZXdVhOUHVIRkNZY1pYWTFCaVRxRFVmSl9VZTA1MGVhOVNBODhvb3ZxMllIcVhxbURR?oc=5",
+      "source": "Google News",
+      "published": "2026-12-25T20:13:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNElTTlM2QmgtNkVyMHZiSGdsVmpCOFFRTnN2M3E1TFJBVTdaUUVUUHdxUXFkSTBraS1VTkxvUmoyUGQyaXlkNmxzS1RBQWpVRzJNTUU3N0dFWjhWOUhxUHh6QWlkMlpCenBrLVFiVkhlR2pmTTFpQnljcmtFMVRCVlpFMGh0WmZmWEdUNDNVTU1TX19zLWFqR215b0VIWlVQZGFKWk5UVTREN3VWaXhrYURGMGh4VFZndmZkbVRKQzJ2VXRiLVZEYVJFUWdGbWZGZkc5X3NJbHF2MnUtUF9CTnpkbXZvWDlJaVkwZElmcEtJN0tiWDB5VVQ0bFrSAYICQVVfeXFMT3B0Q2xnaWd6di12NzVqMkFKelh4Uk54a2ZNaGdqRWkzSXhNejRVR2pqNHd1OFduUlRTTmZUOTEwRWpSS3VYSExPT3FKZHpzLUFWYkhWSVR1RU1BYU5RcHNmaXpqWm1hRmhKS1hsSnI3U0loRTNsZ2RIWWZYSTR5WFhEbEYtNjMtZURvZVpMY2JaSzJiSlNqb1A2Q1FtR1NzX0VGRnBSeFhZX0N4LXlBWGhSaHVVQkI5c2pCUzFlUll2bTkxeVEtNXlqR3pGUjZweVZXdVhOUHVIRkNZY1pYWTFCaVRxRFVmSl9VZTA1MGVhOVNBODhvb3ZxMllIcVhxbURR?oc=5\" target=\"_blank\">Зарубежный ИИ отодвигают в сторону: Минцифры хочет сделать российские нейросети обязательными для чиновников, врачей и учителей</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iXBT.com</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "Минцифры",
+        "ИИ"
+      ]
+    },
+    {
       "title": "Судья ВС назвала ИИ новым субъектом права в налоговых спорах - новости Право.ру - ПРАВО.Ru",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MNExRZXlfa25mcU5idzZLdlNBUlZSMndiOUotVENNaS1xWE0yOG93OEtoQ1hNV0gzczBBMWRWOUloN3fSAUhBVV95cUxNaU5wajBRSUNLTUZIQ1ZvWmdVSjBtbnFycHFId1lnelZRN1JrVnc1bW9IZW4zZ204dUo3N3pVM2RhblE5RG1wZkQ?oc=5",
       "source": "Google News",
@@ -1372,64 +1356,34 @@
       "matched_keywords": [
         "ИИ"
       ]
-    },
-    {
-      "title": "ИИ как стратегия: итоги визионерской сессии на MGMC - Институт статистических исследований и экономики знаний",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02WDNWM3c2UUN2b1d5bjNqVjhyVkV2dm83S3F3ZG1qc1E1aG10QlYtT0cwc2llS2xLVWxJUDcxaXNnQnNQMmJEa1QydjdhOGdHUGVz?oc=5",
-      "source": "Google News",
-      "published": "2026-12-25T15:22:08",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE02WDNWM3c2UUN2b1d5bjNqVjhyVkV2dm83S3F3ZG1qc1E1aG10QlYtT0cwc2llS2xLVWxJUDcxaXNnQnNQMmJEa1QydjdhOGdHUGVz?oc=5\" target=\"_blank\">ИИ как стратегия: итоги визионерской сессии на MGMC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Институт статистических исследований и экономики знаний</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Билайн улучшает поддержку клиентов домашнего интернета с помощью автоматизации и ИИ - Областная газета | Свердловская область",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaZWpvT1Y1dUZzb3QzWGNLUEpCNGxDRldTRjRxT1lVY3Nac0JQRldJX3k5MHpONEVtV2FGbnJBd3BPU2lBd0tBZDhSVUgwUFdnYi1n?oc=5",
-      "source": "Google News",
-      "published": "2026-12-25T14:36:26",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaZWpvT1Y1dUZzb3QzWGNLUEpCNGxDRldTRjRxT1lVY3Nac0JQRldJX3k5MHpONEVtV2FGbnJBd3BPU2lBd0tBZDhSVUgwUFdnYi1n?oc=5\" target=\"_blank\">Билайн улучшает поддержку клиентов домашнего интернета с помощью автоматизации и ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Областная газета | Свердловская область</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
     }
   ],
   "groups": {
     "by_source": {
       "ТАСС": 3,
-      "Интерфакс": 2,
+      "Интерфакс": 3,
       "Ведомости": 6,
       "Digital_Russia": 5,
-      "Habr_AI": 21,
+      "Habr_AI": 23,
       "CNews": 10,
-      "3DNews": 18,
-      "VC_ru_Технологии": 1,
+      "3DNews": 12,
+      "VC_ru_Технологии": 2,
       "ИИ комплаенс и этика": 1,
-      "Google News": 27
+      "Google News": 26
     },
     "by_category": {
-      "general_news": 11,
-      "tech_news": 54,
-      "ai_and_regulation": 1,
+      "general_news": 12,
+      "tech_news": 50,
+      "ai_and_regulation": 2,
       "telegram_channels": 1,
-      "google_news": 27
+      "google_news": 26
     },
     "by_keyword": {
-      "Минцифры": 15,
-      "ИИ": 70,
-      "регулирование": 8,
+      "Минцифры": 19,
+      "ИИ": 67,
+      "регулирование": 7,
       "AI": 12,
-      "искусственный интеллект": 5,
+      "искусственный интеллект": 4,
       "aigovernance": 1,
       "ESG": 4
     }
