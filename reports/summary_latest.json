@@ -1,108 +1,97 @@
 {
-  "timestamp": "2026-12-26_02-10",
-  "total_articles": 91,
+  "timestamp": "2026-12-26_14-58",
+  "total_articles": 46,
   "sources": {
-    "ТАСС": 3,
-    "Интерфакс": 3,
-    "Ведомости": 6,
-    "Digital_Russia": 5,
-    "Habr_AI": 23,
-    "CNews": 10,
-    "3DNews": 12,
-    "VC_ru_Технологии": 2,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 26
+    "Ведомости": 1,
+    "Digital_Russia": 1,
+    "Habr_AI": 17,
+    "CNews": 2,
+    "3DNews": 8,
+    "VC_ru_Технологии": 1,
+    "Google News": 16
   },
   "top_keywords": [
     [
       "ИИ",
-      67
+      38
     ],
     [
       "Минцифры",
-      19
+      8
     ],
     [
       "AI",
-      12
-    ],
-    [
-      "регулирование",
-      7
+      5
     ],
     [
       "искусственный интеллект",
-      4
+      2
     ],
     [
-      "ESG",
-      4
-    ],
-    [
-      "aigovernance",
-      1
+      "регулирование",
+      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Запускаем Qwen4-35B-A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1125384/?utm_campaign=1125384&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-25T22:24:44"
-    },
-    {
-      "title": "Иран обещает уничтожить американскую инфраструктуру ИИ в регионе в случае возобновления войны",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/world/1139009",
-      "published": "2026-12-25T21:06:00"
-    },
-    {
-      "title": "Умные электросети: сможет ли ИИ управлять энергетикой стран БРИКС - TV BRICS",
+      "title": "Можно ли заработать на новостях с помощью ИИ? Проверили на Мосбирже - Финам",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWE5QTFLMlp2ZWZmY1dqcmNYSV9vMUhpdVAyWlhLNFduTWE1M2d4NU85czM1UzNhVkt6cUNVX2Q5OVBTcmpvdDdLVV9PRG5yTlNVSEdjU3BndkNDWlNGSXlhZVMxUUFjelpxVDRNeTlEMkd0MkRfeEZFZGJkU0dROGFTNE4tNUFPWGhHTnZPSF9fNUYxS1E?oc=5",
-      "published": "2026-12-25T21:00:00"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1VGRVZ3RXdDTlBvQ2VBXzdocFozLXlESW1XVFNEYjZmelBsdUpIYlB1SGoydElsOWpfZC1obHFXYW16UGhWZGgtdF81Z1VjRHZUczdLX1gwTXh6SUZ3UlBkUWZ4WDJIeDZwZXZvMWQtVmdkSjdUeGFpNW56R2VKaVVPV3h2Z0lXUTBMTmo3SG5oWXpkUUNTRTQwWFhYY0txOVZDWnVQLW9lckNkSm1hdldITk5iQUZSdGdRXy0ySm1DS3Zo?oc=5",
+      "published": "2026-12-26T11:24:00"
     },
     {
-      "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1125370/?utm_campaign=1125370&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-25T20:38:28"
-    },
-    {
-      "title": "Список MCP серверов для подключения к Claude / ChatGPT",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1125366/?utm_campaign=1125366&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-25T20:19:56"
-    },
-    {
-      "title": "Зарубежный ИИ отодвигают в сторону: Минцифры хочет сделать российские нейросети обязательными для чиновников, врачей и учителей - iXBT.com",
+      "title": "В России могут обнулить НДС на облачные ИИ-сервисы в 2027 году - RB.RU",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNElTTlM2QmgtNkVyMHZiSGdsVmpCOFFRTnN2M3E1TFJBVTdaUUVUUHdxUXFkSTBraS1VTkxvUmoyUGQyaXlkNmxzS1RBQWpVRzJNTUU3N0dFWjhWOUhxUHh6QWlkMlpCenBrLVFiVkhlR2pmTTFpQnljcmtFMVRCVlpFMGh0WmZmWEdUNDNVTU1TX19zLWFqR215b0VIWlVQZGFKWk5UVTREN3VWaXhrYURGMGh4VFZndmZkbVRKQzJ2VXRiLVZEYVJFUWdGbWZGZkc5X3NJbHF2MnUtUF9CTnpkbXZvWDlJaVkwZElmcEtJN0tiWDB5VVQ0bFrSAYICQVVfeXFMT3B0Q2xnaWd6di12NzVqMkFKelh4Uk54a2ZNaGdqRWkzSXhNejRVR2pqNHd1OFduUlRTTmZUOTEwRWpSS3VYSExPT3FKZHpzLUFWYkhWSVR1RU1BYU5RcHNmaXpqWm1hRmhKS1hsSnI3U0loRTNsZ2RIWWZYSTR5WFhEbEYtNjMtZURvZVpMY2JaSzJiSlNqb1A2Q1FtR1NzX0VGRnBSeFhZX0N4LXlBWGhSaHVVQkI5c2pCUzFlUll2bTkxeVEtNXlqR3pGUjZweVZXdVhOUHVIRkNZY1pYWTFCaVRxRFVmSl9VZTA1MGVhOVNBODhvb3ZxMllIcVhxbURR?oc=5",
-      "published": "2026-12-25T20:13:00"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3A0cER3dURQeXZqaU5UOWRYa3FZbGxZaGVDbHpJZmQ0VjR1cWx6czlqb01GbWRHM2h5WC1YUjlqWXltX2podTVxWG95LTFKUnhJUmtNdE9NVjd5ZGktUUhVamwwaDRsM3ZqQWFnZzZoLVhodGcwR21wMkFWcGNuYzB3Nk1NbGw1UEUzd2ZhY1UtSll5MjY5VHBRWlY1dGRpUHBHS29WamRtNTVzUURITEs5d2pvUFB2Ym52QkRMM1o0OWc?oc=5",
+      "published": "2026-12-26T11:00:00"
     },
     {
-      "title": "Минцифры получило 6,17 млрд рублей на закупку услуг \"Гособлака\"",
-      "source": "ТАСС",
-      "url": "https://tass.ru/ekonomika/28455255",
-      "published": "2026-12-25T19:08:40"
+      "title": "Даже Paint и «Блокнот» по подписке: Microsoft сделала платными некоторые ИИ-функции",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153140/dage-paint-i-bloknot-po-podpiskemicrosoft-sdelala-platnimi-nekotorie-iifunktsii",
+      "published": "2026-12-26T10:09:00"
     },
     {
-      "title": "Минцифры предложило сделать суверенный ИИ обязательным в четырех сферах - Ведомости",
+      "title": "«Яндекс» неожиданно высказался о приоритете российского ИИ в ключевых отраслях - www1.ru",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTVoOGVFTm44bEhIMlprRTk4VllwR0JxZkJGclNheDkxVUlMMllJdl84bEZMRFJtV1dsV0JhUHV1TjIxbnBTMkVNeGNSaGFIQWRCQ0g5S1BCb0FMbkJqMUJoRE5LU2RObEZxTlp6bXNRVDBCOGJYNm9KUVdCQ3FGcGt2SURSTjNtTENNOFl1d29EMmRCSHgtWS1QcjhKQQ?oc=5",
-      "published": "2026-12-25T18:46:21"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejBsOVpQUEVGbUtyUW1Wamp4N1ViQlFKdkdycGxhOXNzZllQNWxnUDBJV0cydjktMUQxOUQ1X0xRMC1sekk4MGF2emlxZV80Z1d6bWNwY2ppYkVvQl9ycDI5aGRISG9zZ19say0zTDlPWmxQeVZOY29RbHd1RHN4VVY4TmxCOGZHVlF2OGxyalFtZXBRdFZJeVlQb2pXeVFnWVJWM1Q1cTl4dVcyLVJYcXdNRHBXOU810gG-AUFVX3lxTE5JbnFuZEktazZRS3pYZXlabGVCLXlGeExQa2lmaFFVaXhuUVI0RXFGdjhMcFdPNVZhVUpmbmRiQmhTb284UlBWZjdIanZ0MTBZQl9aWHh0eXpfX1FTNC1SVUlyZjRLTFF5WkxkTnVwSEtXbExrYTdEZGlxb2tyR3ZlMGFTbTZ4dE1lWEFqNE1IT0VfbGRrTmw2amtHOGYzdWRjX2pFS0E5d0NWVk9YMDN0NUVaRUVxNFI5d3ZxSFE?oc=5",
+      "published": "2026-12-26T09:53:00"
     },
     {
-      "title": "Минцифры предложило предустанавливать российские ИИ-помощники на смартфоны",
-      "source": "VC_ru_Технологии",
-      "url": "https://vc.ru/services/3354579-mincifry-predustanovka-rossiyskih-ii-pomoschnikov?from=rss",
-      "published": "2026-12-25T18:30:00"
+      "title": "Я попробовал Claude на Process Forge. Но не распробовал",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1125426/?utm_campaign=1125426&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-26T09:35:02"
     },
     {
-      "title": "Российские ИИ-помощники могут войти в список ПО для предустановки на смартфоны",
-      "source": "Ведомости",
-      "url": "https://www.vedomosti.ru/technology/news/2026/12/25/1424139-rossiiskie-ii-pomoschniki",
-      "published": "2026-12-25T18:01:54"
+      "title": "Треть застройщиков России внедрила ИИ-агентов для рутинных задач - ВФокусе Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmEtaUYxd2tJSzNiNzRWNzQ5X085RzVReUJKT1lpVDRvM0NrUUc4NEJYWjJyOGJGd09wX2dfM1FQMTJUa0NsUVQwY1ZpenRHUG1UdEMtQ01uZ0JEMGt0SkRwT0RhTUhWTXFaYTNMcjNJLUhtZ0VvRDJvazVGWkRQb3BRZmwtUQ?oc=5",
+      "published": "2026-12-26T09:26:33"
+    },
+    {
+      "title": "Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/onlinepatent/articles/1125420/?utm_campaign=1125420&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-26T09:02:03"
+    },
+    {
+      "title": "Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым - Хабр",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NSUFJdFBJWFpEUjlsaTNYdnhwYTFzRi1Xem9kQ3E2dklWelQtMjByZVNqVEZLQ1ZTX3NMUWlJdktxYXV2ak9pVEFQVlc3VHNOZVd2djVpUzllcjB2cTE5YWI0WXVlVExIWjdLZtIBWEFVX3lxTE5ibm9xNDBldDR4MjNleHhSSkJhenFSSmdaVkhFZWlyM1pRWXlSSnUxNkJHRU9EV19hSjNKenJfUDE2WEtBcHZEUjcxVHNDdFpKMGhodjBMQzk?oc=5",
+      "published": "2026-12-26T09:02:03"
+    },
+    {
+      "title": "chillffi в DevOps для LLM: или как меня игнорирует Яндекс",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-26T09:00:38"
+    },
+    {
+      "title": "«Яндекс» считает, что бизнес должен самостоятельно выбирать ИИ-модели - BFM.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuYWNDVVBfQkMtMC1kR2ZLemFiLUk1MmhMYjg4WDU0ay1fMHdIa1dNWE80ZzJna3oyXzJqUk90VUtaSWp50gFKQVVfeXFMTU9rSEhsS3dJeC1BUGVKdU5sUER0ZXhXYTdNZEJNcWdtMDBVZkhTblUyTFhfWlc0YmsxeHcxZzVPR3JuSTZQdjBMeVE?oc=5",
+      "published": "2026-12-26T08:46:05"
     }
   ]
 }
