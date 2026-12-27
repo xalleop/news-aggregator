@@ -1,31 +1,7 @@
 {
-  "timestamp": "2026-12-27_15-09",
-  "total_articles": 35,
+  "timestamp": "2026-12-27_21-04",
+  "total_articles": 30,
   "articles": [
-    {
-      "title": "Axios: американцы стали активнее покупать оружие на фоне развития ИИ",
-      "url": "https://tass.ru/obschestvo/28457539",
-      "source": "ТАСС",
-      "published": "2026-12-27T11:30:07",
-      "description": "Портал сообщил, что \"мышление выживальщиков\" становится доминирующим в стране из-за кибератак и уязвимостей в области искусственного интеллекта",
-      "tags": [],
-      "category": "general_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Эксперт Свириденко: ИИ станет главным товаром международного рынка в 2027 году",
-      "url": "https://tass.ru/ekonomika/28457339",
-      "source": "ТАСС",
-      "published": "2026-12-27T09:15:43",
-      "description": "Исполнительный директор Института экономики роста им. П. А. Столыпина также считает, что пузырь искусственного интеллекта начнет сдуваться из-за разрыва между капитальными затратами и реальной выручкой",
-      "tags": [],
-      "category": "general_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
     {
       "title": "Руководители Минцифры получили доступ к закрытым данным ФНС об IT и СМИ",
       "url": "https://www.vedomosti.ru/economics/news/2026/12/27/1424261-rukovoditeli-mintsifri-poluchili",
@@ -63,13 +39,91 @@
       ]
     },
     {
-      "title": "Алимов: Россия будет отстаивать недискриминационный доступ к ИИ",
-      "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424214-rossiya-budet-otstaivat",
-      "source": "Ведомости",
-      "published": "2026-12-26T13:13:24",
-      "description": "",
-      "tags": [],
-      "category": "general_news",
+      "title": "ARTEX, Hexstrike и CAIRN: мультиагентные фреймворки для взлома и пентестинга",
+      "url": "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T17:59:34",
+      "description": "<img src=\"https://habrastorage.org/extt/43/6c/94/436c9423b76e2e915edcb098d1cea997.jpg\" /><p>Специалисты Google Threat Intelligence Group (GTIG) и Mandiant опубликовали <a href=\"https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold\">отчёт</a> о том, как злоумышленники используют коллективы ИИ-агентов. Хакеры постепенно делегируют им задачи, которые ранее выполняли вручную. Это повышает эффективность работы и упрощает её.</p><p>К сожалению, недавно в открытом доступе опубликованы <a href=\"https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks\">мультиагентные LLM-фреймворки для взлома и пентестинга</a>, специально разработанные и приспособленные для атак.</p><p>Появление таких инструментов расширяет армию злоумышленников, потому что для запуска атаки (например, снятия денег с заброшенных биткоин-кошельков, взлома биржи или облачного парольного менеджера) теперь не требуется особая квалификация, только наличие профессионального фреймворка.</p><p>Это добавляет хаоса на и так неспокойном рынке. По статистике, количество новых уязвимостей и взломов во всём мире резко выросло в последние месяцы (на диаграмме вверху). В ближайшее время эксперты прогнозируют запуск сначала несложных, а затем более сложных мультиагентных атак.</p> <a href=\"https://habr.com/ru/articles/1125806/?utm_campaign=1125806&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Как мы разложили историю российского IT на 11 тыс эпизодов",
+      "url": "https://habr.com/ru/articles/1125784/?utm_campaign=1125784&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T16:17:25",
+      "description": "<img src=\"https://habrastorage.org/extt/6a/25/67/6a256774dbe3e656f42d89f98ff05d72.png\" /><p>Представьте, что вы записываете историю целой отрасли. Два издания называют разную сумму одной и той же сделки. О заметном конструкторе известно многое, кроме пяти лет его жизни. А ИИ, который помогает собирать факты, уверенно приносит ссылку, составленную по догадке. Что из этого записать в справочник и как?</p><p>С этими вопросами я столкнулся в декабре. Ещё в ноябре я задумал серию постов о людях нашей индустрии, которых уже нет. До постов руки не дошли, зато из этой мысли вырос открытый справочник о том, кто что сделал в российском IT, когда и с кем вместе: <a href=\"https://it-map.org\" rel=\"noopener nofollow\">«Карта IT-индустрии»</a>.</p><p>Сведения собирал и код писал ИИ, а правила придумывал и спорное решал я. Расскажу, какую модель данных мы выбрали, что делаем, когда источники спорят или молчат, где ошибался ИИ и какие правила от этого помогли. Надеюсь, пригодится тем, кто собирает свою базу знаний.</p> <a href=\"https://habr.com/ru/articles/1125784/?utm_campaign=1125784&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Два года с ИИ: опыт, боль и эра плохого года",
+      "url": "https://habr.com/ru/articles/1125782/?utm_campaign=1125782&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T16:08:26",
+      "description": "<p>В начале 2025 я только начинал тыкать ИИ-шку. Помню, как впервые отдал чатугпт код на рефакторинг и получил на выходе такую фигню, что начал подбирать промпты, гуглить, экспериментировать и пытаться понять, как уменьшить количество галлюцинаций и заставить модель выдавать хоть что-то адекватное. Уже тогда я заметил у модели человеческую лень, причём в усиленном виде. Просишь выполнить задачу целиком, а получаешь половину реализации с комментарием о том, что остальное можно сделать по аналогии.</p> <a href=\"https://habr.com/ru/articles/1125782/?utm_campaign=1125782&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Представлен онлайн проект «Петербург в браузере в масштабе 1:1» на базе реальной карты",
+      "url": "https://habr.com/ru/articles/1125730/?utm_campaign=1125730&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T14:31:20",
+      "description": "<img src=\"https://habrastorage.org/extt/fb/99/f5/fb99f5254688fd607d5011b64757daf1.jpg\" /><p>Разработчик Пётр Тихомиров представил бесплатный онлайн ИИ-проект «<a href=\"https://ptikh.net/spb\" rel=\"noopener nofollow\">Петербург в&nbsp;браузере в&nbsp;масштабе 1:1</a>» на&nbsp;базе&nbsp;реальной карты. В решении представлено больше ста тысяч домов и отработаны разные события и мемы: Раскольников крадётся за старушкой, Дуров кидается деньгами из башни Зингера, учёный сбивает сосули лазером, а также можно покататься на «Жигулях», полетать на параплане и включить наводнение. Также в режиме самостоятельного просмотра можно кидаться снежками в различных персонажей на карте.</p> <a href=\"https://habr.com/ru/articles/1125730/?utm_campaign=1125730&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Наконец-то они начали бояться",
+      "url": "https://habr.com/ru/articles/1125696/?utm_campaign=1125696&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T14:03:52",
+      "description": "<img src=\"https://habrastorage.org/extt/a8/ef/26/a8ef26903364d5e1b7d5f604c8da8785.jpg\" /><p>Недавно разговаривала с техническим директором одной компании среднего размера. Сократили практически всех сеньоров, оставили пару опытных разработчиков и завалили их пул-реквестами. У меня тут же глаза стали круглыми, как плошки.</p><p>— А как вы теперь будете выращивать сеньоров из мидлов? — спрашиваю я.</p><p>— А нам не надо. Мидлы спокойно с ИИ справляются.</p><p>— А код кто проверяет?</p><p>— Ну, пара есть. Вот пусть учатся работать с ИИ. Сговорчивые стали, боятся… чтоб с работы не кикнули.</p> <a href=\"https://habr.com/ru/articles/1125696/?utm_campaign=1125696&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Что значит объяснить решение нейросети? Часть 1. От важных признаков до вмешательств на графах",
+      "url": "https://habr.com/ru/articles/1125666/?utm_campaign=1125666&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-27T12:18:02",
+      "description": "<p>Как понять, на основании чего нейронная сеть принимает решения? Можно ли доверять объяснениям, которые дают современные методы интерпретации? И почему удаление самого важного признака иногда вообще не меняет предсказание модели?</p><p>В этой статье мы обобщили наш пятилетний опыт работы с интерпретируемым ИИ (XAI) и попытались проследить эволюцию требований к интерпретации — от оценки важности входных данных до исследования внутренних механизмов нейросетей и происхождения их способностей.</p><p>На примере графовых нейронных сетей разберём наиболее интересные подходы к интерпретации, какие у них ограничения и как попытки их преодолеть приводят к постановке новых исследовательских вопросов. Большинство обсуждаемых идей применимы и к другим областям глубокого обучения.</p> <a href=\"https://habr.com/ru/articles/1125666/?utm_campaign=1125666&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
       "matched_keywords": [
         "ИИ"
       ]
@@ -79,7 +133,7 @@
       "url": "https://habr.com/ru/articles/1125650/?utm_campaign=1125650&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-27T11:17:25",
-      "description": "<img src=\"https://habrastorage.org/extt/e0/62/7c/e0627c34e206e0c5a5f088f3e92e5059.JPG\" /><p>В 1968&nbsp;году, когда американские астронавты возвращались из&nbsp;первой пилотируемой миссии на&nbsp;орбиту Луны, камера на&nbsp;борту корабля «Аполлон-8» запечатлела одни из&nbsp;самых ранних снимков Земли из&nbsp;космоса. Спустя почти 60&nbsp;лет искусственный интеллект <a href=\"https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html\" rel=\"noopener nofollow\">выявил</a> на&nbsp;снимках следы ядерного испытания.</p> <a href=\"https://habr.com/ru/articles/1125650/?utm_campaign=1125650&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "description": "<img src=\"https://habrastorage.org/extt/e0/62/7c/e0627c34e206e0c5a5f088f3e92e5059.JPG\" /><p>В 1968&nbsp;году, когда американские астронавты возвращались из&nbsp;первой пилотируемой миссии на&nbsp;орбиту Луны, камера на&nbsp;борту корабля «Аполлон-8» передала одни из&nbsp;самых ранних снимков Земли из&nbsp;космоса. Спустя почти 60&nbsp;лет искусственный интеллект <a href=\"https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html\" rel=\"noopener nofollow\">выявил</a> на&nbsp;снимках следы ядерного испытания.</p> <a href=\"https://habr.com/ru/articles/1125650/?utm_campaign=1125650&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
       "tags": [
         "ai",
         "ml"
@@ -92,7 +146,7 @@
       ]
     },
     {
-      "title": "Как я хотела построить автономную AI-команду разработчиков. Paperclip, Codex + Harness",
+      "title": "Как я хотела построить автономную AI‑команду разработчиков. Paperclip, Codex + Harness",
       "url": "https://habr.com/ru/articles/1125646/?utm_campaign=1125646&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-27T11:09:50",
@@ -137,36 +191,6 @@
       ]
     },
     {
-      "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
-      "url": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-27T00:21:35",
-      "description": "<img src=\"https://habrastorage.org/extt/3e/f1/7e/3ef17e69f204336379b7054ac91ab7d8.jpg\" /><p>Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude публикует формальное доказательство 167-летней гипотезы Римана. Журнал <em>Science</em> в декабре даже называет прорыв ИИ в математике главным научным событием 2026 года.</p><p>Казалось бы, индустрия должна праздновать. Но если почитать, что говорят сами математики — от лауреатов Филдсовской премии до экспертов по формальной верификации, — вместо восторга там слышится жёсткое раздражение. И дело совсем не в обиде за профессию.</p> <a href=\"https://habr.com/ru/articles/1125570/?utm_campaign=1125570&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
-      "url": "https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T21:29:30",
-      "description": "<p>У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличия в Москве». Дальше начинается раскопка прайсов крупных дистрибьюторов: проверить сотни строк по нескольким веткам каталога, не перепутать остатки по складам и валюты, прикинуть аналоги, если точной позиции нет, и передать черновик пресейл-инженеру на проверку.</p><p>Когда я начал делать <a href=\"https://github.com/pavel-logachev/stock-configurator\" rel=\"noopener nofollow\">Stock Configurator</a> – бота на FastAPI, PostgreSQL и LLM, который превращает такой текст в черновик спецификации в Excel по живым остаткам дистрибьюторов, – я сначала пошел «правильным» путем из учебников по ИИ-пайплайнам. Навесил классификатор требований, детерминированный парсер, планировщик ролей, отсечку лишних кандидатов до модели и пачку валидаторов перед каждым шагом.</p><p>Через несколько недель реальных прогонов эта обвязка начала сама ломать нормальные заявки. В итоге я вырезал большую часть эвристик, вернулся к базовому разделению ответственности и дошел до странного на первый взгляд правила: <strong>модель вообще не видит ID складских строк и не отвечает за арифметику</strong>. Она выбирает только товары по смыслу, а раскладку по складам, деление количества, остатки вида «10+», валюты и суммы делает обычный детерминированный код уже после ответа LLM.</p> <a href=\"https://habr.com/ru/articles/1125556/?utm_campaign=1125556&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
       "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
       "url": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
@@ -197,76 +221,14 @@
       ]
     },
     {
-      "title": "Клод втихую стирает данные биологических проектов",
-      "url": "https://habr.com/ru/articles/1125526/?utm_campaign=1125526&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T18:03:17",
-      "description": "<img src=\"https://habrastorage.org/extt/42/c4/1a/42c41aa0fe98df923c48509d336e1009.png\" /><p>Среди ученых Клод сейчас не&nbsp;пинает только ленивый, в&nbsp;чем‑то (типа воровства данных для&nbsp;своих предсказаний), с&nbsp;моей точки зрения, не&nbsp;совсем справедливо, в&nbsp;чем‑то&nbsp;— правильно. Среди основных претензий то, что&nbsp;он ограничивает работу с&nbsp;биологическими данными, с&nbsp;чем уже столкнулась куча народу (и я в&nbsp;том числе) и блокирует пользователей, о&nbsp;чем уже тоже не&nbsp;первый день талдычат. И вот новая: он оказывается, стал тихонько подтирать <s>неугодные</s> данные пользователей в&nbsp;ходе работы.</p><p>В&nbsp;X и LinkedIn со вчера гуляет пост аспиранта‑биоинформатика из&nbsp;Стэнфорда о&nbsp;том, что&nbsp;Claude Opus, который они использовали для&nbsp;разработки Proteo‑R2&nbsp;(ИИ‑модели, которая анализирует структуру белков и влияние мутаций на&nbsp;нее) молча удалил некоторые полные последовательности белков по&nbsp;которым собственно это все и считалось. Судя по&nbsp;всему, из&nbsp;соображений биобезопасности, хотя точно не&nbsp;понятно, потому что&nbsp;никакого уведомления об&nbsp;удалении не&nbsp;было и обнаружено это было в&nbsp;ходе (судя по&nbsp;всему рутинной) ручной проверки отдельных примеров. Ручной возврат недостающей информации заметно улучшил результаты, то есть эти белки не&nbsp;были, скажем так, фоновыми. То есть моя сентенция про «неугодные данные»&nbsp;— это конечно шутка, в&nbsp;реальности пока причина (и механизм удаления) не&nbsp;понятны. Ну и оставим маленький шанс на&nbsp;то, что&nbsp;автор поста сам накосячил, но&nbsp;что‑то я сомневаюсь.</p><p>На&nbsp;самом деле тут проблема не&nbsp;сколько в&nbsp;том, что&nbsp;удалили (что конечно плохо), а&nbsp;в&nbsp;том, что&nbsp;сделали это молча. Отказ понять еще можно, но&nbsp;скрытое искажение данных&nbsp;— это абсолютное зло, и не&nbsp;так важно влияет это на&nbsp;результат или&nbsp;нет. Хотя мы&nbsp;— люди&nbsp;— быстро привыкаем к&nbsp;гадостям, что&nbsp;видно на&nbsp;предыдущей фразе в&nbsp;ее части про&nbsp;отказ, да&nbsp;и житейских примеров вокруг полно, так что&nbsp;и к&nbsp;этому привыкнем, к&nbsp;сожалению. Но&nbsp;перед этим конечно надо понегодовать. Ну а&nbsp;помимо негодования есть и важный практический вывод, который и так звучит при&nbsp;любом обучении работе с&nbsp;AI&nbsp;— не&nbsp;доверяйте ему (или ей), проверяйте код и/или результаты (например, на&nbsp;меньших выборках), пробуйте сделать с&nbsp;другими моделями или&nbsp;вообще в&nbsp;других сервисах. Будьте бдительны, в общем. </p> <a href=\"https://habr.com/ru/articles/1125526/?utm_campaign=1125526&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "title": "Меньше поэтов, больше инженеров — Китай жертвует гуманитариями ради победы в гонке ИИ",
+      "url": "https://3dnews.ru/1153163/menshe-poetov-bolshe-ingenerov-kitay-gertvuet-gumanitariyami-radi-pobedi-v-gonke-ii",
+      "source": "3DNews",
+      "published": "2026-12-27T16:18:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/27/1153163/jackson-sophat-TQ3SgrW9lkM-unsplash.jpg?no-transform\" width=\"120\" />Китайские университеты сокращают подготовку гуманитариев и расширяют набор студентов на специальности, связанные с искусственным интеллектом, робототехникой и другими передовыми технологиями. Пекин рассчитывает таким образом получить преимущество в технологическом противостоянии с США, однако далеко не все преподаватели разделяют энтузиазм властей, сообщает CNN.   Источник изображения: Jackson Sophat/unsplash.com",
       "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать",
-      "url": "https://habr.com/ru/articles/1125524/?utm_campaign=1125524&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T18:02:00",
-      "description": "<img src=\"https://habrastorage.org/extt/47/17/1f/47171f9c4e35b07aafd86651bab0c8d3.png\" /><p>В статье представлен разбор <a href=\"https://www.youtube.com/watch?v=VOeSAWYLOxk\" rel=\"noopener nofollow\">разговора двух продакт</a>-менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли заметить и исправить ошибку.</p> <a href=\"https://habr.com/ru/articles/1125524/?utm_campaign=1125524&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "6 недель SEO и GEO на новом сайте: Cloudflare, AI‑боты, Яндекс и итоги 2026",
-      "url": "https://habr.com/ru/articles/1125516/?utm_campaign=1125516&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T17:31:29",
-      "description": "<img src=\"https://habrastorage.org/extt/e8/a6/bf/e8a6bfd01b158172929a6e5c3b9563c0.jpg\" /><p>В начале декабря я публиковал <a href=\"https://habr.com/ru/articles/1117830/\" rel=\"noopener nofollow\">разбор 70 000+ запросов AI-ботов на шести WordPress-проектах</a>. В этом продолжении я намеренно сузил фокус до <strong>одного собственного сайта</strong> — <a href=\"https://rowan-web.ru/\" rel=\"noopener nofollow\">rowan-web.ru</a>.</p><p>Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимента он даёт самый показательный срез: движение с нуля, через которое проходит любой новый проект.</p><p>К тому же под первой статьёй на Хабре и в обсуждении в LinkedIn пришло несколько толковых технических вопросов:</p> <a href=\"https://habr.com/ru/articles/1125516/?utm_campaign=1125516&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Все, что вы хотели знать о MCP",
-      "url": "https://habr.com/ru/companies/bothub/articles/1125506/?utm_campaign=1125506&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T16:42:56",
-      "description": "<img src=\"https://habrastorage.org/extt/c7/12/71/c71271617f80665f3f5fb81a5b7b662e.jpg\" /><p>Года два назад подключить внешний инструмент к LLM означало скучную работу — ибо там свой формат под каждый сервис, свои костыли, свои обёртки. И вот, в ноябре 2024-го Anthropic открыла Model Context Protocol, попытку сделать один стандарт на всё — любое LLM-приложение цепляется к любым данным и функциям по единым правилам. Вещь, не побоюсь этого слова, революционная для ИИ-мира.</p><p>Дальше события неслись в гору. OpenAI завёл протокол в Codex, Google — в Gemini, Microsoft — в Copilot и VS Code. В декабре 2025-го Anthropic передала MCP под крыло Linux Foundation — в свежесозданный Agentic AI Foundation, куда параллельно легли Goose от Block и AGENTS.md от OpenAI (<a href=\"https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation\">пресс-релиз</a>,<a href=\"https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation\">блог MCP</a>). С тех пор спецификация живёт по публичному SEP-процессу — каждое изменение оформляется proposal’ом с номером, проходит ревью, а у депрекируемых фич гарантировано окно в двенадцать месяцев. Протокол стал инфраструктурой общего пользования.</p><p>На декабрь 2026 в официальном реестре — 98 926 серверов против 1 204 в конце 2025-го (<a href=\"https://gravity.fast/data/mcp-adoption-statistics/\">census</a>). Официальные SDK скачивают порядка 700 млн раз в месяц, 5,35 млрд суммарно с момента выхода (<a href=\"https://www.landbase.com/blog/mcp-statistics\">статистика</a>).</p><p>В этой статье я хочу разобрать протокол целиком. Как он устроен, что поменяла июльская ревизия 2026 года, как модель видит инструменты на самом деле, как написать свой сервер на Python и какие компромиссы и издержки имеем мы.</p> <a href=\"https://habr.com/ru/articles/1125506/?utm_campaign=1125506&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
-      "url": "https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T15:50:41",
-      "description": "<img src=\"https://habrastorage.org/extt/28/65/79/2865797039bf9be90d268aee7ac0c554.png\" /><p>Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили в оценку на восстановление этой логики?</p><p>Кодинг-агенты изменили темп разработки. В командах появились автоматическое ревью, MCP-серверы, навыки для агентов и инструменты разработки по спецификациям. Несколько агентов могут параллельно реализовать задачи, которые раньше выполнялись последовательно. Ревьюеру приходится проверять и каждую правку в отдельности, и их совместное влияние на систему. Если главным критерием внедрения ИИ становится скорость выпуска функций, чем команда рискует пожертвовать?</p> <a href=\"https://habr.com/ru/articles/1125490/?utm_campaign=1125490&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "hardware"
       ],
       "category": "tech_news",
       "matched_keywords": [
@@ -274,14 +236,14 @@
       ]
     },
     {
-      "title": "Как проверить схему бизнес‑процесса после ИИ. Почему 100% покрытия мало",
-      "url": "https://habr.com/ru/articles/1123058/?utm_campaign=1123058&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T15:40:53",
-      "description": "<img src=\"https://habrastorage.org/extt/4b/0c/cf/4b0ccf40fc4b49c26f337f17750737c8.jpg\" /><p>Я поменял местами два действия на схеме бизнес-процесса. Теперь бухгалтер сначала отправлял отчёт и только потом  сверял НДС. Система показала 100 % покрытия исходного текста. <br /><br />Предупреждений не было.                                                                                                                                                           <br /><br />Проверку эту написал я сам.                                                                                                                                                                                                                     <br /><br />Лет десять я описываю бизнес-процессы на визуальном языке ДРАКОН. С появлением языковых моделей построить схему по тексту стало значительно проще. А вот как убедиться, что ИИ ничего не пропустил, не додумал и сохранил правильный порядок действий?                                                                                                                                                                                                                              </p><p>В статье разбираю собственную разработку - «сторожа пустоты». Показываю, как устроен алгоритм, почему он заметил 12 несопоставленных фрагментов текста, но промолчал о 13, и как формально правильная схема может привести к неправильному  результату.                                                                                                                                                                                                                                     Четыре экспериментальные схемы, фрагменты Python-кода, результаты проверок, реальный пример моделирования CRM-процесса  и аналогия с обменом между 1С:УТ и 1С:Бухгалтерией.                                                                                                                                                                                             </p><p>\\Отдельно рассказываю, где ошибается моя собственная система и какие задачи пока остаются нерешёнными.</p> <a href=\"https://habr.com/ru/articles/1123058/?utm_campaign=1123058&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "title": "SK hynix досрочно запустила производство HBM4E — свыше 4 Тбайт/с в одной микросхеме памяти",
+      "url": "https://3dnews.ru/1153156/sk-hynix-dosrochno-zapustila-proizvodstvo-hbm4e-svishe-4-tbayts-v-odnoy-mikrosheme-pamyati",
+      "source": "3DNews",
+      "published": "2026-12-27T10:15:39",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/27/1153156/SK-hynix-Completes-Development-and-Begins-Mass-Production-of-HBM4E_photo_01.png?no-transform\" width=\"120\" />Южнокорейская SK hynix объявила о завершении разработки и досрочном начале массового производства восьмислойной памяти HBM4E ёмкостью 32 Гбайт. Новинка обеспечивает пропускную способность свыше 4 Тбайт/с на стек и предназначена для высокопроизводительных ИИ-ускорителей. Источник изображения: SK hynix",
       "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "hardware"
       ],
       "category": "tech_news",
       "matched_keywords": [
@@ -289,71 +251,26 @@
       ]
     },
     {
-      "title": "Почему «стая сверххищников» — это плохая метафора для ИИ",
-      "url": "https://habr.com/ru/articles/1125468/?utm_campaign=1125468&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T13:08:30",
-      "description": "<img src=\"https://habrastorage.org/extt/14/b5/9c/14b59c6ab561257929819a8744094aa1.jpg\" /><p>Запомнилась одна замечательная метафора — «Представьте, что в африканскую саванну внезапно забросили стаю сверххищников». Имелся в виду современный ИИ, который бесконтрольно буквально ворвался в наш социум.<br /><br />Давайте действительно это представим, не метафорически, а буквально.<br /><br />Была гармонично сбалансированная естественной эволюцией саванна, где каждый друг другу смертельный враг и действует закон сильного, а борьба за выживание — основная цель.<br /><br />И вот внезапно (по меркам эволюции) некоторые обезьяны превращаются в людей с развитым мозгом.<br />Эти люди для саванны становятся теми самыми «сверххищниками». Их пока ещё слабый разум даёт им кардинальное преимущество, особенно когда они через некоторое время обзаведутся ружьями, капканами и быстрыми машинами.<br /><br />Теперь новый эволюционный виток. «Никогда такого не было, и вот опять» — это прям в точку.</p> <a href=\"https://habr.com/ru/articles/1125468/?utm_campaign=1125468&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "title": "«Не хочу что-то доказать или всех победить. Пусть Коля Сторонский побеждает»: Тиньков — о поиске мотивации, успехах Plata, ИИ и будущей книге",
+      "url": "https://vc.ru/money/3357679-oleg-tinkov-o-motivatsii-uspekhah-plata-i-budushchem-biznesa?from=rss",
+      "source": "VC_ru_Технологии",
+      "published": "2026-12-27T17:11:12",
+      "description": "Несколько фрагментов из интервью Олега Тинькова проекту «А поговорить?» Ирины Шихман.\n                                                    <img alt=\"alt\" height=\"634\" src=\"https://leonardo.osnova.io/9921f2f3-9bec-5d45-bb01-28acc18de538/-/resize/1300/\" width=\"1098\" />",
       "tags": [
-        "ai",
-        "ml"
+        "tech",
+        "business"
       ],
-      "category": "tech_news",
+      "category": "ai_and_regulation",
       "matched_keywords": [
         "ИИ"
       ]
     },
     {
-      "title": "QuantConnect на TypeScript: LEAN без Docker, Python и платного аккаунта",
-      "url": "https://habr.com/ru/articles/1125462/?utm_campaign=1125462&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-26T12:44:56",
-      "description": "<img src=\"https://habrastorage.org/extt/e5/c1/ba/e5c1baa0b14a62332b6a171150b17e5a.png\" /><p>⚡<strong> QuantConnect на TypeScript: LEAN без Docker, Python, платного аккаунта</strong></p><p>QuantConnect LEAN это де-факто стандарт написания торговых алгоритмов. Попробуйте написать конкурента и любой ИИ чат задаст вам неприятные вопросы: Есть ли у вас десятилетний опыт моделирования акций, опционов, фьючерсов? Есть ли облако с датасетами которые не найдешь в открытом доступе? Есть ли у вас сообщество сопоставимого размера?<br /><br />По заявлению поставщика LEAN это опенсорс, с возможностью запуска офлайн на своей инфраструктуре, но есть нюанс.</p> <a href=\"https://habr.com/ru/articles/1125462/?utm_campaign=1125462&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "OpenAI готовит запуск розничных продажи собственного ИИ-устройства - RB.RU",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXRQeFl3MERDQ3dzOTVwYW5qVmNOVko0VGVkbjRYM09aMUFkQy1zM1VmUzJhWEcxZEdEaC14bVZiekVrLXVXdm90TmhJSV9vakFHTncxYTB1cVFkVkUxak84dzBYNjlmazIwS3NBQm1IYVVlTWFub2R4aDMtT0Z5b0ozemFxZDJZWDdqb1M1WTFibFAtWHlpd3dzX1JOLTViZzFtM1cyTjNBYnhmZE1FRy1uZHJFTUx5ZFVkZENoRkh4TF92eWs3cVln?oc=5",
+      "title": "ИИ научился писать законопроекты, но Конгрессу США нужно больше сотрудников - RTVI",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclFVdk4yQlVIN2RyeU1teHk3R2lSTVk2QjFWX0pmMFRJVEZVWVlNcUJfTVh5VUM3aldfR242V2JreU9RZWNKWS1MWldLNVlLV09IbHVxZVF2YmRvbTljWmNyTFd5UXpkZGVPY21VMEdKUE9mNWlmZG9HbWVTNWpLVXNDM0RNVnJaN1p3aVRxR2haS1BUOWZCdF9LTkVwRk5Ba2RPalJfMFNPQQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-27T12:00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXRQeFl3MERDQ3dzOTVwYW5qVmNOVko0VGVkbjRYM09aMUFkQy1zM1VmUzJhWEcxZEdEaC14bVZiekVrLXVXdm90TmhJSV9vakFHTncxYTB1cVFkVkUxak84dzBYNjlmazIwS3NBQm1IYVVlTWFub2R4aDMtT0Z5b0ozemFxZDJZWDdqb1M1WTFibFAtWHlpd3dzX1JOLTViZzFtM1cyTjNBYnhmZE1FRy1uZHJFTUx5ZFVkZENoRkh4TF92eWs3cVln?oc=5\" target=\"_blank\">OpenAI готовит запуск розничных продажи собственного ИИ-устройства</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RB.RU</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года - Хабр",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Td05LZi1qQTZuTGhVdEg0STBuVjAyQ1prZUtNbk5fZFhBU0VJMkF3OVZFY0hEanM5OEFHS3lWVkFMRzBKb2M4U2VCRzhnZw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T11:17:25",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Td05LZi1qQTZuTGhVdEg0STBuVjAyQ1prZUtNbk5fZFhBU0VJMkF3OVZFY0hEanM5OEFHS3lWVkFMRzBKb2M4U2VCRzhnZw?oc=5\" target=\"_blank\">ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Nvidia выходит в разработчики ИИ-моделей: сотрудничество с Mistral, Perplexity и Cognition - Финансы Mail",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEo2ZUZPTTViVFFPUzU0SkNvRERvM3RreVZ1djVkQTIwaFBsaUZwaF9mdzhlZzJmM1VfLWttM1Z5RzZUY2dUaURnZW1RX3Nxa2hTWVJublZ1VXZ3ZVF4bU55ZzgyeUtnaHhFcFNzLXFLczFqQjljT3RVWFhYZW9xVG1QNXZQT2dvR29BcWY0Sko5d1U?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T11:14:24",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEo2ZUZPTTViVFFPUzU0SkNvRERvM3RreVZ1djVkQTIwaFBsaUZwaF9mdzhlZzJmM1VfLWttM1Z5RzZUY2dUaURnZW1RX3Nxa2hTWVJublZ1VXZ3ZVF4bU55ZzgyeUtnaHhFcFNzLXFLczFqQjljT3RVWFhYZW9xVG1QNXZQT2dvR29BcWY0Sko5d1U?oc=5\" target=\"_blank\">Nvidia выходит в разработчики ИИ-моделей: сотрудничество с Mistral, Perplexity и Cognition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
+      "published": "2026-12-27T17:56:24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclFVdk4yQlVIN2RyeU1teHk3R2lSTVk2QjFWX0pmMFRJVEZVWVlNcUJfTVh5VUM3aldfR242V2JreU9RZWNKWS1MWldLNVlLV09IbHVxZVF2YmRvbTljWmNyTFd5UXpkZGVPY21VMEdKUE9mNWlmZG9HbWVTNWpLVXNDM0RNVnJaN1p3aVRxR2haS1BUOWZCdF9LTkVwRk5Ba2RPalJfMFNPQQ?oc=5\" target=\"_blank\">ИИ научился писать законопроекты, но Конгрессу США нужно больше сотрудников</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTVI</font>",
       "tags": [
         "google_news"
       ],
@@ -379,86 +296,11 @@
       ]
     },
     {
-      "title": "В Anthropic признали, что ИИ Claude Opus 5.6 стал выходить из-под контроля и создавать свои правила - Клуб DNS",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjRiaTl4TmhTRUlOaU1IQUlsZU9tXzVxY3hCOHZIeDVZNkpYc2VkeEpDbE5ob0FtRk8zU0d0bVp1RlJ3WkhHb2ZLRUpIOGt0TlhjVkpjQzBMYmhmQWdjbUM0aFdPN1NZbVFQcGdHOHlUNUpQXzBSRGFCSFF4UGQ0V0JxZEF3cWd6RHgxNU5XZm1PMV80OWhsbWNjU2dSeU9PRWIxWGJFMnlQZ3BaTlJCWmFjZkFySzZLSlh3SnV3Wk5wSFnSAcgBQVVfeXFMTThwZHUyeXg4RjNLSFEzY3ZhSGI5V0RiVnBQTWVpT0xkT2hBOUV6Y2xwZkVfV09MeXF2Rm9yc0tTbmtFU3pWaTVISHdIZmM5TXdhaUZuQWNLdDFYbHJrTy1HMy1WS0g0bi12UGVRbkFxLUlwQjhRUzU0U1BadGYyY0NnS1ZmeXhjQlNzVjJ3SG82UlpqTlI3WnN1S1VocVZ1aFlxd0ZKTVVfcTcwdGNWQzFMbk1GczNxOWhfckRUeUo5RmlGdGhjWHI?oc=5",
+      "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор - Хабр",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FQi16SU5iZjM0YmtsblAtSzdHTVZoamJONk9UOXhVSjVZeDJfYkMzekUyOE5nbUlXVkhxZG5wSEFjUC1LcXZ0Ui1HbzdBZw?oc=5",
       "source": "Google News",
-      "published": "2026-12-26T22:36:04",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjRiaTl4TmhTRUlOaU1IQUlsZU9tXzVxY3hCOHZIeDVZNkpYc2VkeEpDbE5ob0FtRk8zU0d0bVp1RlJ3WkhHb2ZLRUpIOGt0TlhjVkpjQzBMYmhmQWdjbUM0aFdPN1NZbVFQcGdHOHlUNUpQXzBSRGFCSFF4UGQ0V0JxZEF3cWd6RHgxNU5XZm1PMV80OWhsbWNjU2dSeU9PRWIxWGJFMnlQZ3BaTlJCWmFjZkFySzZLSlh3SnV3Wk5wSFnSAcgBQVVfeXFMTThwZHUyeXg4RjNLSFEzY3ZhSGI5V0RiVnBQTWVpT0xkT2hBOUV6Y2xwZkVfV09MeXF2Rm9yc0tTbmtFU3pWaTVISHdIZmM5TXdhaUZuQWNLdDFYbHJrTy1HMy1WS0g0bi12UGVRbkFxLUlwQjhRUzU0U1BadGYyY0NnS1ZmeXhjQlNzVjJ3SG82UlpqTlI3WnN1S1VocVZ1aFlxd0ZKTVVfcTcwdGNWQzFMbk1GczNxOWhfckRUeUo5RmlGdGhjWHI?oc=5\" target=\"_blank\">В Anthropic признали, что ИИ Claude Opus 5.6 стал выходить из-под контроля и создавать свои правила</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Клуб DNS</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Американцы начали скупать оружие из-за страха перед ИИ - URA.RU",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BUkMwNVJiLTczZWc3SnlmVXFPeHFLNktybWVoYW9Zdnh0bE1GdGRmUHUwZ182UllwM2lxR1pVWVBoSDZsNHZN?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T09:56:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BUkMwNVJiLTczZWc3SnlmVXFPeHFLNktybWVoYW9Zdnh0bE1GdGRmUHUwZ182UllwM2lxR1pVWVBoSDZsNHZN?oc=5\" target=\"_blank\">Американцы начали скупать оружие из-за страха перед ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">URA.RU</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Ученый: ИИ может лишить новое поколение навыка сложных логических рассуждений - БИЗНЕС Online — Новости Казани",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NDdEaEZlSjdkUU9oell3akFzeDhEVzV2ZTdrdGEwOGtwRm9zSlhJN3FMRlg3NTFYS1pzSFU4N0owdGN1X1FpZ05RdGhMVEJjVnJHTw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T09:53:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NDdEaEZlSjdkUU9oell3akFzeDhEVzV2ZTdrdGEwOGtwRm9zSlhJN3FMRlg3NTFYS1pzSFU4N0owdGN1X1FpZ05RdGhMVEJjVnJHTw?oc=5\" target=\"_blank\">Ученый: ИИ может лишить новое поколение навыка сложных логических рассуждений</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">БИЗНЕС Online — Новости Казани</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "В российских вузах введут единый курс философии с изучением роли ИИ - dp.ru",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bFRseUtPVFJQcFRlQ1BudmNXNFZ1Z19Xazc5WXctVFl2YVRoZDY4MlJxLUpwMmlySnpwRWdqTDF5YnZ3MTV2WUpDYXVYakVvc1hsaW9LOHNySHJadEhSVk1EMjJKbTTSAXJBVV95cUxPWGwyMUZmS0lLeFNaWi1hemZOeGV4b2VQdURNcHI1ckE0YjM3dlpWSGZUR3VpNjQ2OEVEQlhudWRoYjVtWHdJVngwNHBvSzNVQkU2dW1EdzI4V3Y4eXZTdjNOV0dlZ1puTlhkV09HYjB2S1E?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T09:40:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bFRseUtPVFJQcFRlQ1BudmNXNFZ1Z19Xazc5WXctVFl2YVRoZDY4MlJxLUpwMmlySnpwRWdqTDF5YnZ3MTV2WUpDYXVYakVvc1hsaW9LOHNySHJadEhSVk1EMjJKbTTSAXJBVV95cUxPWGwyMUZmS0lLeFNaWi1hemZOeGV4b2VQdURNcHI1ckE0YjM3dlpWSGZUR3VpNjQ2OEVEQlhudWRoYjVtWHdJVngwNHBvSzNVQkU2dW1EdzI4V3Y4eXZTdjNOV0dlZ1puTlhkV09HYjB2S1E?oc=5\" target=\"_blank\">В российских вузах введут единый курс философии с изучением роли ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">dp.ru</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ стремительно решает «задачи тысячелетия», грозя оставить без работы математиков - Телеканал «Наука",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wTUtGUEtQTy1LRFVVelhBU2RVbTZEQnR2eGk1dHRZdmpmMk8xWHdHRzlueHR3LVJuaVFBaEdyeVZSY1JLSU1pMg?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T06:04:30",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wTUtGUEtQTy1LRFVVelhBU2RVbTZEQnR2eGk1dHRZdmpmMk8xWHdHRzlueHR3LVJuaVFBaEdyeVZSY1JLSU1pMg?oc=5\" target=\"_blank\">ИИ стремительно решает «задачи тысячелетия», грозя оставить без работы математиков</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Телеканал «Наука</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "В Кремниевой долине обсуждают, как человечество может добровольно передать управление цивилизацией ИИ - iXBT.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0ZheExQUzFXUVlJWW0tNktIT1pUOGZIcUdkeDNMeGtyZzFOYVEyUnc3MkZLbWdrOXF0b0Nhcl8wRGtWUmdYYWwtaGlidjFrczRMTXhNdW5zMWhkZHBlN3I5b1JBMFhla09sX1NPdEhmZklOYkJwd3kyRFRUTmtzYWpQUndNckwzNTA1U2dzeFZVQ1lBZ0Y2YUF2MjhmdFZPUXNKdTQxLUdtMkQzMkRyNkpHbFllWWN5dFRYd3VRWGF1Vm1xOE9NcnAyX2hHVEpNS1FaUW5TemvSAd4BQVVfeXFMTnZfcFlNRENUaWFMT0pwRUVKOXd4R3J5Y3JaeF80a2lYX09fUm53cHBnUmxQdDA4NHF5Y3VSOHlITnVoNlpXOFVvcDNDRXJDaF9MRWduMVVfd0IzczJWTUNVeHJVMjRGQmQ5WHU3UWVjSGZiUXYwZnhuSTdxdURzYVhFR3FhNm5sZzV5cDZQc1hPWWxzTy1GUmxMWEIxTmdJbFEzUUNGSm5CaGM2dmdpQmN6ZzRJNFAtRERZM2JjRUZYT0ROb0w4WnVOeEdNLTVRQVJYNG9YMERGMlR2bnpB?oc=5",
-      "source": "Google News",
-      "published": "2026-12-27T09:13:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0ZheExQUzFXUVlJWW0tNktIT1pUOGZIcUdkeDNMeGtyZzFOYVEyUnc3MkZLbWdrOXF0b0Nhcl8wRGtWUmdYYWwtaGlidjFrczRMTXhNdW5zMWhkZHBlN3I5b1JBMFhla09sX1NPdEhmZklOYkJwd3kyRFRUTmtzYWpQUndNckwzNTA1U2dzeFZVQ1lBZ0Y2YUF2MjhmdFZPUXNKdTQxLUdtMkQzMkRyNkpHbFllWWN5dFRYd3VRWGF1Vm1xOE9NcnAyX2hHVEpNS1FaUW5TemvSAd4BQVVfeXFMTnZfcFlNRENUaWFMT0pwRUVKOXd4R3J5Y3JaeF80a2lYX09fUm53cHBnUmxQdDA4NHF5Y3VSOHlITnVoNlpXOFVvcDNDRXJDaF9MRWduMVVfd0IzczJWTUNVeHJVMjRGQmQ5WHU3UWVjSGZiUXYwZnhuSTdxdURzYVhFR3FhNm5sZzV5cDZQc1hPWWxzTy1GUmxMWEIxTmdJbFEzUUNGSm5CaGM2dmdpQmN6ZzRJNFAtRERZM2JjRUZYT0ROb0w4WnVOeEdNLTVRQVJYNG9YMERGMlR2bnpB?oc=5\" target=\"_blank\">В Кремниевой долине обсуждают, как человечество может добровольно передать управление цивилизацией ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iXBT.com</font>",
+      "published": "2026-12-26T20:55:49",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FQi16SU5iZjM0YmtsblAtSzdHTVZoamJONk9UOXhVSjVZeDJfYkMzekUyOE5nbUlXVkhxZG5wSEFjUC1LcXZ0Ui1HbzdBZw?oc=5\" target=\"_blank\">Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Хабр</font>",
       "tags": [
         "google_news"
       ],
@@ -484,11 +326,11 @@
       ]
     },
     {
-      "title": "Что будет, если воспитать ИИ на Библии? Исследователь учит нейросети верить в загробную жизнь и соблюдать заповеди - dev.by",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVm9QaGhwNUZ5TU5POGpyLU91RFdnbmtiaTNuSkVlMUdKblpEN0pPQmNyUG9OVk13Z3NKbVR2WWtRc3ZRZkJvQlZkdTF6T0NLcFpReXFpRFVIUzFWUWp1MWJtYVJQV3hkRDIwVTd6OXJuWDA3dzFFdzN0QjhIOWJIRFBZMHhlMk5ma19aQlBTb2NHLUdSVzNqT3JBbVpYbnpEdXowXzhsRExxYU80OW10b0E5SjVNRmVmT2JxYS1feURYUk9tQVQ1S1Z2TnQ?oc=5",
+      "title": "Почему ИИ-модели угрожают превратить инвесторов в «стадо»? - Финам",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE9mWE9xa3M2aVhpZWM3TmpMLU9WWFY3UVNlQnptVVNMekpwUnlubWZRSlFxcUxDOVV2cDhZNDczQVBMakZFUmZ6b2x1dm4yYzNwbE1LdDdoVkthaDhlZGw5WXRRbU5PZzg4WDMtNVNSak9CelB5RHk3TnFqVnIzME1wZDRLNmtldUd3NmxjQzFXeWgtZmJFTzgtVTZVcWdTSzNhUXplWDFFV2Nkc0pr?oc=5",
       "source": "Google News",
-      "published": "2026-12-27T11:17:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPVm9QaGhwNUZ5TU5POGpyLU91RFdnbmtiaTNuSkVlMUdKblpEN0pPQmNyUG9OVk13Z3NKbVR2WWtRc3ZRZkJvQlZkdTF6T0NLcFpReXFpRFVIUzFWUWp1MWJtYVJQV3hkRDIwVTd6OXJuWDA3dzFFdzN0QjhIOWJIRFBZMHhlMk5ma19aQlBTb2NHLUdSVzNqT3JBbVpYbnpEdXowXzhsRExxYU80OW10b0E5SjVNRmVmT2JxYS1feURYUk9tQVQ1S1Z2TnQ?oc=5\" target=\"_blank\">Что будет, если воспитать ИИ на Библии? Исследователь учит нейросети верить в загробную жизнь и соблюдать заповеди</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">dev.by</font>",
+      "published": "2026-12-27T13:15:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE9mWE9xa3M2aVhpZWM3TmpMLU9WWFY3UVNlQnptVVNMekpwUnlubWZRSlFxcUxDOVV2cDhZNDczQVBMakZFUmZ6b2x1dm4yYzNwbE1LdDdoVkthaDhlZGw5WXRRbU5PZzg4WDMtNVNSak9CelB5RHk3TnFqVnIzME1wZDRLNmtldUd3NmxjQzFXeWgtZmJFTzgtVTZVcWdTSzNhUXplWDFFV2Nkc0pr?oc=5\" target=\"_blank\">Почему ИИ-модели угрожают превратить инвесторов в «стадо»?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финам</font>",
       "tags": [
         "google_news"
       ],
@@ -499,11 +341,102 @@
       ]
     },
     {
-      "title": "ИИ-чипы как оружие технологической борьбы: ограничение экспорта в Китай, Иран угрожает инфраструктуре США - Вестник Кавказа",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnIyV096LTdxQ3UzX3lXbnBSeFZLajVENFlWTmY2OXN6Q3N5UVdzS2x3UFlWRi1QT2hlRldSUHN3RmNONUZlZGF6YXRzMkhiQjlfUmRtZ0tuVXdTOUtNbFlEelFENmJKZHMwQVZNVWRaMzM2NlpPMGhkX0FodEFmSEdlWFVwX1BiUHo3UHBacHVQV2w2d19YMk5vSU9HdkF4bDhYR3JvX0oxWlI5S3BhNDVwSzVWNDdTWkNEVkswaGRTSWVyeVFoV1djYjBfZkRNNkdWaEw4bmrSAUpBVV95cUxOWTJld1YwM0Qxdm9GWllnSlVoY2ZkWktrS20taUFrV2hycDBHRGQwOTMzVzFiRzZEOGwwczhzUGU1elFHbmFsaGRkUQ?oc=5",
+      "title": "В Anthropic признали, что ИИ Claude Opus 5.6 стал выходить из-под контроля и создавать свои правила - Клуб DNS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjRiaTl4TmhTRUlOaU1IQUlsZU9tXzVxY3hCOHZIeDVZNkpYc2VkeEpDbE5ob0FtRk8zU0d0bVp1RlJ3WkhHb2ZLRUpIOGt0TlhjVkpjQzBMYmhmQWdjbUM0aFdPN1NZbVFQcGdHOHlUNUpQXzBSRGFCSFF4UGQ0V0JxZEF3cWd6RHgxNU5XZm1PMV80OWhsbWNjU2dSeU9PRWIxWGJFMnlQZ3BaTlJCWmFjZkFySzZLSlh3SnV3Wk5wSFnSAcgBQVVfeXFMTThwZHUyeXg4RjNLSFEzY3ZhSGI5V0RiVnBQTWVpT0xkT2hBOUV6Y2xwZkVfV09MeXF2Rm9yc0tTbmtFU3pWaTVISHdIZmM5TXdhaUZuQWNLdDFYbHJrTy1HMy1WS0g0bi12UGVRbkFxLUlwQjhRUzU0U1BadGYyY0NnS1ZmeXhjQlNzVjJ3SG82UlpqTlI3WnN1S1VocVZ1aFlxd0ZKTVVfcTcwdGNWQzFMbk1GczNxOWhfckRUeUo5RmlGdGhjWHI?oc=5",
       "source": "Google News",
-      "published": "2026-12-27T06:07:04",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnIyV096LTdxQ3UzX3lXbnBSeFZLajVENFlWTmY2OXN6Q3N5UVdzS2x3UFlWRi1QT2hlRldSUHN3RmNONUZlZGF6YXRzMkhiQjlfUmRtZ0tuVXdTOUtNbFlEelFENmJKZHMwQVZNVWRaMzM2NlpPMGhkX0FodEFmSEdlWFVwX1BiUHo3UHBacHVQV2w2d19YMk5vSU9HdkF4bDhYR3JvX0oxWlI5S3BhNDVwSzVWNDdTWkNEVkswaGRTSWVyeVFoV1djYjBfZkRNNkdWaEw4bmrSAUpBVV95cUxOWTJld1YwM0Qxdm9GWllnSlVoY2ZkWktrS20taUFrV2hycDBHRGQwOTMzVzFiRzZEOGwwczhzUGU1elFHbmFsaGRkUQ?oc=5\" target=\"_blank\">ИИ-чипы как оружие технологической борьбы: ограничение экспорта в Китай, Иран угрожает инфраструктуре США</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Вестник Кавказа</font>",
+      "published": "2026-12-26T22:36:04",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjRiaTl4TmhTRUlOaU1IQUlsZU9tXzVxY3hCOHZIeDVZNkpYc2VkeEpDbE5ob0FtRk8zU0d0bVp1RlJ3WkhHb2ZLRUpIOGt0TlhjVkpjQzBMYmhmQWdjbUM0aFdPN1NZbVFQcGdHOHlUNUpQXzBSRGFCSFF4UGQ0V0JxZEF3cWd6RHgxNU5XZm1PMV80OWhsbWNjU2dSeU9PRWIxWGJFMnlQZ3BaTlJCWmFjZkFySzZLSlh3SnV3Wk5wSFnSAcgBQVVfeXFMTThwZHUyeXg4RjNLSFEzY3ZhSGI5V0RiVnBQTWVpT0xkT2hBOUV6Y2xwZkVfV09MeXF2Rm9yc0tTbmtFU3pWaTVISHdIZmM5TXdhaUZuQWNLdDFYbHJrTy1HMy1WS0g0bi12UGVRbkFxLUlwQjhRUzU0U1BadGYyY0NnS1ZmeXhjQlNzVjJ3SG82UlpqTlI3WnN1S1VocVZ1aFlxd0ZKTVVfcTcwdGNWQzFMbk1GczNxOWhfckRUeUo5RmlGdGhjWHI?oc=5\" target=\"_blank\">В Anthropic признали, что ИИ Claude Opus 5.6 стал выходить из-под контроля и создавать свои правила</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Клуб DNS</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "OpenAI готовит запуск розничных продажи собственного ИИ-устройства - RB.RU",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXRQeFl3MERDQ3dzOTVwYW5qVmNOVko0VGVkbjRYM09aMUFkQy1zM1VmUzJhWEcxZEdEaC14bVZiekVrLXVXdm90TmhJSV9vakFHTncxYTB1cVFkVkUxak84dzBYNjlmazIwS3NBQm1IYVVlTWFub2R4aDMtT0Z5b0ozemFxZDJZWDdqb1M1WTFibFAtWHlpd3dzX1JOLTViZzFtM1cyTjNBYnhmZE1FRy1uZHJFTUx5ZFVkZENoRkh4TF92eWs3cVln?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T12:00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXRQeFl3MERDQ3dzOTVwYW5qVmNOVko0VGVkbjRYM09aMUFkQy1zM1VmUzJhWEcxZEdEaC14bVZiekVrLXVXdm90TmhJSV9vakFHTncxYTB1cVFkVkUxak84dzBYNjlmazIwS3NBQm1IYVVlTWFub2R4aDMtT0Z5b0ozemFxZDJZWDdqb1M1WTFibFAtWHlpd3dzX1JOLTViZzFtM1cyTjNBYnhmZE1FRy1uZHJFTUx5ZFVkZENoRkh4TF92eWs3cVln?oc=5\" target=\"_blank\">OpenAI готовит запуск розничных продажи собственного ИИ-устройства</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RB.RU</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Минцифры предложило сделать российский искусственный интеллект обязательным в четырёх сферах - TKS.RU",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDVXN0FxMk11cVFPRXl4RHh5Rk1rRGdQcU4zeU14WDVQNjI5VWdBbXRQckNvakZxb0FQd2FiLWxTd3NQSXMySUV2cFphTHF3UXBoMXJ2QzBUS0Z0aGVUcFNCYXJKX0dleFZUcEh3RkdaYWNhX0FLRHBmM1ZWNXhiaURlMndiZzNiWDUwcjZJdVphbzA2UmVMa2pLcTlKMGFCNks1Mm41RzVfUk4zMGNzSFlLNVZIdU16VFphd2k3VHpyY3ZpbVhOU2ZBbU9YV1llLVVlcDNuT2Q5bW1wY0NB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T09:44:25",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDVXN0FxMk11cVFPRXl4RHh5Rk1rRGdQcU4zeU14WDVQNjI5VWdBbXRQckNvakZxb0FQd2FiLWxTd3NQSXMySUV2cFphTHF3UXBoMXJ2QzBUS0Z0aGVUcFNCYXJKX0dleFZUcEh3RkdaYWNhX0FLRHBmM1ZWNXhiaURlMndiZzNiWDUwcjZJdVphbzA2UmVMa2pLcTlKMGFCNks1Mm41RzVfUk4zMGNzSFlLNVZIdU16VFphd2k3VHpyY3ZpbVhOU2ZBbU9YV1llLVVlcDNuT2Q5bW1wY0NB?oc=5\" target=\"_blank\">Минцифры предложило сделать российский искусственный интеллект обязательным в четырёх сферах</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TKS.RU</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "искусственный интеллект",
+        "Минцифры"
+      ]
+    },
+    {
+      "title": "Конгресс США расширит штат для проверки законов, написанных ИИ - Сноб",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUJJek0wQ1hUb2xzeWozN0NRdUxRNmlQbkpTclBLV2o3MUxwZDBDU2g3c3kxakV5WmZ4ZW8zMVVUVXZRUnFXS2I3dmFLOUpRZHhwUnJjY3ozV2VxX25DODhUT2VfUURsVWh6U1FfMDNlbUFYc0QxZDVVVWVGYWFLMzV2cHZXeV90YzMyQ1pUX1hBQdIBQkFVX3lxTFBOZ0dVYmRnaEoxdkpBNTBNZ3NhMElwNm5wYTBEcXRsMXRabUFXbUJDUEI1R2wxR1pGRHZPa2pTOTN3QQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T09:17:20",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUJJek0wQ1hUb2xzeWozN0NRdUxRNmlQbkpTclBLV2o3MUxwZDBDU2g3c3kxakV5WmZ4ZW8zMVVUVXZRUnFXS2I3dmFLOUpRZHhwUnJjY3ozV2VxX25DODhUT2VfUURsVWh6U1FfMDNlbUFYc0QxZDVVVWVGYWFLMzV2cHZXeV90YzMyQ1pUX1hBQdIBQkFVX3lxTFBOZ0dVYmRnaEoxdkpBNTBNZ3NhMElwNm5wYTBEcXRsMXRabUFXbUJDUEI1R2wxR1pGRHZPa2pTOTN3QQ?oc=5\" target=\"_blank\">Конгресс США расширит штат для проверки законов, написанных ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Сноб</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Китай снизит барьеры для использования и разработки ИИ - Большая Азия",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObmlIQ3otcXFqdV9Zcm1Ud013VzYtbWdEYjhnb29JaDVlNDk4bUU0bUtRbVlOODRfaERYbUtRS3hFSTRpZ3luVlBseU1ESmVKV24wTHFNM181Vjh0N2JDWjIyczBTbjRNMWdRbHBmYTlnWlp6cWxFeU9kNnRxM2lHcVFwZnFOLTZ4RGZRWUM3c19qUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T12:53:24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxObmlIQ3otcXFqdV9Zcm1Ud013VzYtbWdEYjhnb29JaDVlNDk4bUU0bUtRbVlOODRfaERYbUtRS3hFSTRpZ3luVlBseU1ESmVKV24wTHFNM181Vjh0N2JDWjIyczBTbjRNMWdRbHBmYTlnWlp6cWxFeU9kNnRxM2lHcVFwZnFOLTZ4RGZRWUM3c19qUQ?oc=5\" target=\"_blank\">Китай снизит барьеры для использования и разработки ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Большая Азия</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Nvidia выходит в разработчики ИИ-моделей: сотрудничество с Mistral, Perplexity и Cognition - Финансы Mail",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEo2ZUZPTTViVFFPUzU0SkNvRERvM3RreVZ1djVkQTIwaFBsaUZwaF9mdzhlZzJmM1VfLWttM1Z5RzZUY2dUaURnZW1RX3Nxa2hTWVJublZ1VXZ3ZVF4bU55ZzgyeUtnaHhFcFNzLXFLczFqQjljT3RVWFhYZW9xVG1QNXZQT2dvR29BcWY0Sko5d1U?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T11:14:24",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEo2ZUZPTTViVFFPUzU0SkNvRERvM3RreVZ1djVkQTIwaFBsaUZwaF9mdzhlZzJmM1VfLWttM1Z5RzZUY2dUaURnZW1RX3Nxa2hTWVJublZ1VXZ3ZVF4bU55ZzgyeUtnaHhFcFNzLXFLczFqQjljT3RVWFhYZW9xVG1QNXZQT2dvR29BcWY0Sko5d1U?oc=5\" target=\"_blank\">Nvidia выходит в разработчики ИИ-моделей: сотрудничество с Mistral, Perplexity и Cognition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Финансы Mail</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "В российских вузах введут единый курс философии с изучением роли ИИ - DP.ru",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bFRseUtPVFJQcFRlQ1BudmNXNFZ1Z19Xazc5WXctVFl2YVRoZDY4MlJxLUpwMmlySnpwRWdqTDF5YnZ3MTV2WUpDYXVYakVvc1hsaW9LOHNySHJadEhSVk1EMjJKbTTSAXJBVV95cUxPWGwyMUZmS0lLeFNaWi1hemZOeGV4b2VQdURNcHI1ckE0YjM3dlpWSGZUR3VpNjQ2OEVEQlhudWRoYjVtWHdJVngwNHBvSzNVQkU2dW1EdzI4V3Y4eXZTdjNOV0dlZ1puTlhkV09HYjB2S1E?oc=5",
+      "source": "Google News",
+      "published": "2026-12-27T09:40:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bFRseUtPVFJQcFRlQ1BudmNXNFZ1Z19Xazc5WXctVFl2YVRoZDY4MlJxLUpwMmlySnpwRWdqTDF5YnZ3MTV2WUpDYXVYakVvc1hsaW9LOHNySHJadEhSVk1EMjJKbTTSAXJBVV95cUxPWGwyMUZmS0lLeFNaWi1hemZOeGV4b2VQdURNcHI1ckE0YjM3dlpWSGZUR3VpNjQ2OEVEQlhudWRoYjVtWHdJVngwNHBvSzNVQkU2dW1EdzI4V3Y4eXZTdjNOV0dlZ1puTlhkV09HYjB2S1E?oc=5\" target=\"_blank\">В российских вузах введут единый курс философии с изучением роли ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DP.ru</font>",
       "tags": [
         "google_news"
       ],
@@ -516,21 +449,23 @@
   ],
   "groups": {
     "by_source": {
-      "ТАСС": 2,
-      "Ведомости": 4,
-      "Habr_AI": 16,
-      "Google News": 13
+      "Ведомости": 3,
+      "Habr_AI": 12,
+      "3DNews": 2,
+      "VC_ru_Технологии": 1,
+      "Google News": 12
     },
     "by_category": {
-      "general_news": 6,
-      "tech_news": 16,
-      "google_news": 13
+      "general_news": 3,
+      "tech_news": 14,
+      "ai_and_regulation": 1,
+      "google_news": 12
     },
     "by_keyword": {
-      "ИИ": 30,
-      "Минцифры": 1,
-      "искусственный интеллект": 1,
-      "AI": 7
+      "Минцифры": 2,
+      "ИИ": 26,
+      "искусственный интеллект": 2,
+      "AI": 3
     }
   }
 }
