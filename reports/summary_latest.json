@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-28_17-53",
-  "total_articles": 81,
+  "timestamp": "2026-12-29_01-30",
+  "total_articles": 86,
   "sources": {
-    "ТАСС": 2,
-    "Интерфакс": 2,
-    "Ведомости": 2,
-    "Digital_Russia": 5,
+    "ТАСС": 1,
+    "Интерфакс": 1,
+    "Ведомости": 3,
+    "Digital_Russia": 6,
     "Habr_Топ_День": 1,
-    "Habr_AI": 20,
-    "CNews": 23,
-    "3DNews": 5,
-    "VC_ru_Технологии": 2,
+    "Habr_AI": 21,
+    "CNews": 24,
+    "3DNews": 4,
+    "VC_ru_Технологии": 1,
     "ИИ комплаенс и этика": 1,
-    "Google News": 18
+    "Google News": 23
   },
   "top_keywords": [
     [
       "ИИ",
-      67
+      69
     ],
     [
       "AI",
@@ -25,81 +25,81 @@
     ],
     [
       "Минцифры",
-      5
+      7
     ],
     [
       "ESG",
+      5
+    ],
+    [
+      "искусственный интеллект",
       3
     ],
     [
       "регулирование",
       2
-    ],
-    [
-      "искусственный интеллект",
-      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Заключено соглашение об оснащении камер видеонаблюдения Ростовской области ИИ-технологиями",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/zaklyucheno-soglashenie-ob-osnashhenii-kamer-videonablyudeniya-rostovskoj-oblasti-ii-tehnologiyami.html",
-      "published": "2026-12-28T14:47:37"
-    },
-    {
-      "title": "Для помощи жителям Дудинки используют ИИ-технологии",
+      "title": "Эксперт Гейдт рассказала, какие профессии будут востребованы в эпоху ИИ",
       "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28461085",
-      "published": "2026-12-28T14:39:33"
+      "url": "https://tass.ru/obschestvo/28462327",
+      "published": "2026-12-28T22:16:22"
     },
     {
-      "title": "Найден способ повысить качество созданных ИИ моделей нефтяных скважин",
-      "source": "ТАСС",
-      "url": "https://tass.ru/nauka/28461057",
-      "published": "2026-12-28T14:36:50"
-    },
-    {
-      "title": "«Башня монеток» в СберСити получила «бриллиантовый» уровень по ESG-сертификации - Атомная энергия 2.0",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SE5tbUhXUzF0ZndiaW00bUlKVE5DbGszNzh3NC1VV0IyUkJIcS01RXoxU3RObVhmdFY5dXVvSG5uNTQzcGtIbW1UTmt5dzFMMFN0MWhvcVh3UWtHZU55eQ?oc=5",
-      "published": "2026-12-28T14:29:51"
-    },
-    {
-      "title": "Созданная Сбербанком компания скупает доступ к чужим специалистам по нейросетям, играм, «1С», Frontend и Backend",
-      "source": "CNews",
-      "url": "https://www.cnews.ru/news/top/2026-12-25_dochka_sberbanka_kupit",
-      "published": "2026-12-28T14:28:00"
-    },
-    {
-      "title": "ИИ-агентам может потребоваться идентификация через SIM-карты - Телеспутник",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWVZUlhoenpReGY5MWpoNUhVR0RidHdNVW55Y2tHaWtaZUNrV3ZQVXoxVnR1T2ZRT0hwaU9EOEphTjduVGJ3aDU2TnBlUnpVWlpMSFBlc2x5OUdMZTAyUlVVYVlxWGdGdEk0V2xVWjFUZkltT1lpeTdEZFBtLUxNODhKWHFBb1RtMW9RUGVQaE1wZHNxVll0TkVoRENWQk55RFFvNkdFX1lQYTQ?oc=5",
-      "published": "2026-12-28T14:25:10"
-    },
-    {
-      "title": "Twitch и разработчик ИИ Character.Ai оштрафованы на 7 млн руб. каждый",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/russia/1139424",
-      "published": "2026-12-28T14:25:00"
-    },
-    {
-      "title": "Twitch и разработчик ИИ Character.Ai оштрафованы на 7 млн руб. каждый - Интерфакс",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJWkQyazlZd21YNFNEdTFEcWRkNzFRbFlfTFFHblBDSktTS3l4TW1iM1AtZ0Q3NWQtODk5OTJoa2w1aGtVcEt0T3pkeV9qajTSAUtBVV95cUxQOXFKcXp1b2RBZkhmNTY1U1NRVmVvZGFoLWZTaUJ3ODVnbWFETXBES2gzRmxkcXZBVFo3VmJ2dl9fVzh0T0c4NERvd2M?oc=5",
-      "published": "2026-12-28T14:25:00"
-    },
-    {
-      "title": "Внедряем AI в команду: учим решать задачи, а не пользоваться нейросетями",
+      "title": "Я заставил ИИ сделать мое приложение популярным, что я получил за 2 дня",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/agima/articles/1126250/?utm_campaign=1126250&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-28T14:23:26"
+      "url": "https://habr.com/ru/articles/1126400/?utm_campaign=1126400&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-28T21:49:39"
     },
     {
-      "title": "Сингапур обвинил Megaspeed любовницы главы NVIDIA в контрабанде ИИ-чипов и серверов в Китай на $160 млн - ServerNews",
+      "title": "Я заставил ИИ сделать мое приложение популярным, что я получил за 2 дня - Хабр",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zM29KQ3JZSlVncFNZSDEyOThQV3BlWDJrQ2h3UlNnZUs0OFRWQ2JVTHpHX0dhb1BXMmF4enBhb2Rqd1E?oc=5",
-      "published": "2026-12-28T14:16:00"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCQlVncXE5MTNpOEg1a3JmU2I4Vjd0dDdNaWJlcFQzSXJjeU9Xd0JUR3VVZEFUUXo1UXFXWmU5SFZESVFGdWpVcGFFNEpVQdIBWEFVX3lxTE1yRzFfZWRxYlhjVExKSzA1NVdCSjN3YjZUMGJHUjA3UGtDa2Fjc1J4RUxkNTZ5Ym9ldzB0T1BVNXJVc1FteWN3eEJPWFp6TEJzMHhCS2lfWHA?oc=5",
+      "published": "2026-12-28T21:49:39"
+    },
+    {
+      "title": "Как ИИ освоил бюрократию: 60 PR и ни одного выката",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1126396/?utm_campaign=1126396&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-28T21:42:53"
+    },
+    {
+      "title": "Распределили интеллект: что не так с подзаконными актами об отечественных ИИ-моделях - Forbes.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVB1NDFCV0ZLVEpRRkFNbXgwRVFvUzcxRjFPcllXNk5SeUVsV1EtcWZrWk43OHdaS3pKY1lSUXpDN3lYZ2phckFaYi1NTnVwc1BoNnFEQzRhQWZscTRHQTBQZjlMUXR3QmVmaUdNUURRNDRseVdUb3VNZDEtMVo2dmgwMjdGVzFyQUFNbFZqVnlveGlCdHFIMmxEQWtKbW9JVGxKRnIyN29JSXNjRklWbkIzOVF6ZjNSYnlwdHV3a1F3QQ?oc=5",
+      "published": "2026-12-28T21:00:00"
+    },
+    {
+      "title": "ИИ написал код: кто теперь отвечает за ошибки? - Реальное время",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX3RVdWJjS0gwbXp3Vm9xRW9BVmxkamhjTkhuREJEeElyeWNXbEVBQzNSX2ctZmkwWkFOOWlsaW5LUnRsMUV0X2lWak1XZXdEMWNLSkc2V2VoWHZESl9icDVSSlVLZS0zdkJmMHF1ZC11eXAyckVGUkUzbWh1Vm1xSDRiRW1tUV9YVWVEVWx3bw?oc=5",
+      "published": "2026-12-28T21:00:00"
+    },
+    {
+      "title": "Model Protocols: инженерное введение в обучение и трансформацию моделей",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1126352/?utm_campaign=1126352&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-28T19:38:02"
+    },
+    {
+      "title": "НОВИКОМ впервые получил ESG-рейтинг от АКРА на уровне АА - AKM.RU",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUU5GLUR4XzJpMmRUbENpazZGb2xvZ2J0V2pSWDZPdGhLNUpYZHlFbmtzbkVqQkszQWlIWTVxUkxmTDZuSlRSWkJvdTRsZ3daNGd3REx5UFh0a1M2TzVDYTZFcG5uTGtYN1U1NVNiRVE4THBmaEE1eXB0aGQ1eVE2OHRLSVVXcGk0RmFj?oc=5",
+      "published": "2026-12-28T18:11:20"
+    },
+    {
+      "title": "В Армии обороны Израиля появились войска беспилотных систем",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/world/1139476",
+      "published": "2026-12-28T17:50:00"
+    },
+    {
+      "title": "«Яндекс» поддержал правила Минцифры по российскому ИИ - www1.ru",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDYzU1pyWFpmU0thcnlZM3U1N1ZpdFYyVEFDXzNLVDBpa0VCQmtKbFlzR1podUt4T1JoaWI1NlN5MWFnRVgtUmdOZEk0RGcxUDRwQkxTekxsVVR1bjA3d01vdTRhN3ZoQVQ1R21oYlhuZGJqTGp5LTdCYkdzVERlUzZNeko5TEVRbnFycGttNVJLekXSAZgBQVVfeXFMUF8wWWZ0TXZBU1BKd2JKem85V29QREEtaWhyUDZmd20wWDI4V1lFTGVYanE2SVFUMnBGSjQ0Ui0xYVhfMEl1OWVDSXRBcnRYU1M3UV83TXlLdlhsQXlzd3Y4R2xYRW5zMUtHNkRBOFBiSTJORzJaSDZfNmcyWFJDaDdaLTNNZXBKajRhQjdUd08xcUNLNm9mWUY?oc=5",
+      "published": "2026-12-28T17:23:00"
     }
   ]
 }
