@@ -1,102 +1,101 @@
 {
-  "timestamp": "2026-12-29_17-00",
+  "timestamp": "2026-12-29_22-59",
   "total_articles": 71,
   "sources": {
-    "ТАСС": 2,
-    "Ведомости": 1,
-    "Digital_Russia": 3,
-    "Habr_AI": 23,
-    "CNews": 10,
-    "3DNews": 6,
+    "Интерфакс": 1,
+    "Digital_Russia": 2,
+    "Habr_AI": 24,
+    "CNews": 11,
+    "3DNews": 8,
     "ИИ комплаенс и этика": 1,
-    "Google News": 25
+    "Google News": 24
   },
   "top_keywords": [
     [
       "ИИ",
-      51
+      52
     ],
     [
       "AI",
-      11
+      8
     ],
     [
       "ESG",
-      9
+      7
     ],
     [
       "искусственный интеллект",
-      6
+      4
     ],
     [
       "Минцифры",
-      3
+      2
     ],
     [
-      "policy",
-      1
+      "регулирование",
+      2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "ФМБА создало модули ИИ, позволяющие прогнозировать внезапную смерть спортсменов",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28464611",
-      "published": "2026-12-29T13:51:14"
+      "title": "TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda",
+      "published": "2026-12-29T19:43:00"
     },
     {
-      "title": "ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126712/?utm_campaign=1126712&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T13:47:48"
-    },
-    {
-      "title": "«Золотой гусь будущего» Масаёси Сон: так просил себя человек, которому мир обязан расцветом Alibaba",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126708/?utm_campaign=1126708&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T13:34:17"
-    },
-    {
-      "title": "ИИ поможет лесопользователям измерять объём древесины за 1 минуту - Лайфхакер",
+      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - dw.com",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43a1VZZHhJUDROdmVDS3VxTDhMcTdZUENfZEU4dUJfSUNBd0xRVUFpNEY0RGRsVW5RWTktc2RYZ2lWbVdIWmZta1FmbUhOOC15ZmF5a2ptQ1hXRmxfZGFKdC1mSUcyc0nSAWxBVV95cUxQNkZubEkwYWdOWktpclVwcXBWTEhwVmtfano3NVB3ZzlXa2lxR1V4bXlCampvLUpUREJidDJOMUdseEpmZ0dKbWE5d0plY3k3WEpKTTJpVVBvcjNJTmU2OC1QZGpYM0RIOWk0dHQ?oc=5",
-      "published": "2026-12-29T13:30:00"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
+      "published": "2026-12-29T19:40:58"
     },
     {
-      "title": "Как ИИ меняет мировую политику: от чат-ботов у власти до военных алгоритмов - Эксперт",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxQWsyRUZLSUxsNmhpM1VXY3dUblVrRmRIRG0ybzMzVTY3Vnk1OE83alYzX05xck82WXczTDhoMDlvOVhaejRqU0hsOUhYM0kyeVI4U3VCUTZ5UmQyRmFTbEZtRWVDbFFHUG5PejAxRHMwWC1NR2c?oc=5",
-      "published": "2026-12-29T13:27:20"
-    },
-    {
-      "title": "Как мы автоматизировали анализ конкурентов с помощью Claude Code",
+      "title": "Автономный AI-комбайн без платных API: две AMD MI50, бот-архитектор и гибридный стек в проде (Часть 3)",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/naumen/articles/1126688/?utm_campaign=1126688&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T13:19:46"
+      "url": "https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-29T19:39:29"
     },
     {
-      "title": "В Египте заработала первая в мире ИИ-платформа для разъяснения норм ислама",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28464495",
-      "published": "2026-12-29T13:15:28"
-    },
-    {
-      "title": "«Эксперт РА» подтвердил рейтинг устойчивого развития Эн+ на уровне ESG-AA - InvestFuture",
+      "title": "Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHlSQmdBN2hqbnh3Z2I4dnIzeG1Tbi1wSnA4WG84SmFiWlpTel9TSm56eGFiSHVDbElpY0RlampzaVE0ZTZneV9IQ1pUVG1MSkE1OHRkaTRzNjFad0dpcDNDbHd0eUMxQnpCTjV2akFkbzlGaWcwY1FVWXo1N3JVTHViWVdBd0FLcktYaGJzY05oV2tKcHpmWVNfZUFMdk1PVGNIN1ZMOEpob0dvdTM5LU51REo?oc=5",
-      "published": "2026-12-29T13:11:35"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
+      "published": "2026-12-29T18:52:09"
     },
     {
-      "title": "[Перевод] 3,13 квадриллиона токенов: рынок AI в 2026 году",
+      "title": "Nvidia теряет хватку на рынке ИИ — Google готовится сравняться с ней по выпуску чипов уже в 2027-м",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153246/nvidia-teryaet-hvatku-na-rinke-ii-google-gotovitsya-sravnyatsya-s-ney-po-vipusku-chipov-uge-v-2027m",
+      "published": "2026-12-29T18:40:00"
+    },
+    {
+      "title": "Итоги 2026 года в ИИ",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126698/?utm_campaign=1126698&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T13:03:11"
+      "url": "https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-29T18:13:44"
     },
     {
-      "title": "Искусственный интеллект в налоговом планировании: как бизнес использует нейросети для работы с налогами - Финансы Mail",
+      "title": "ИИ научился выявлять скрытое воспаление сердца по стандартным КТ-сканам - Сноб",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQkd2M1dYMnRfVHkyQk8tS2VVQktMVTdEclIzaXk2dlhsYUJJV05fRV8zOWswVWtOV28xQkI0clJBcE50YnFSZXlwSXRKZ3BqcVh3cXNGUUF1aTVmTndxdDdBZkV2SU5RdXV5bk9sRjVFTUJHWFktdmlHVFZ3QlI1NjF3N2VHOHBlN1BQTnN3ZV9iVExYal9YY1d2QWpMUkVkWVVjbQ?oc=5",
-      "published": "2026-12-29T12:59:21"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmVQRXl2cERGdXNQcVNDTnlXNkhaYWNkVG9wYTlhVG1UMXA4V0czWkdRM1hnOTdsSGVwLVJkckRVNllTeGduUUpiaG1SdzNBVEJDR2J0eDY3Y09HYkFZUkx0N2V4NVFtWFNpMmx5dU9aRDR5OV83RFVpRmVQanFNYUF6c0dXRlBpT3BMUE00dkx5YWpJNlhqUC1NbUMzd9IBQkFVX3lxTE8xX1pWcGVfY0dXM2UyR0Q3RHVEZHItd0F4Z2F6aURfT1plVktpVmJiQUI0eXdsNkdIRW4wdlhVWGJIZw?oc=5",
+      "published": "2026-12-29T18:04:46"
+    },
+    {
+      "title": "Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5",
+      "published": "2026-12-29T18:03:00"
+    },
+    {
+      "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-29T17:48:22"
+    },
+    {
+      "title": "Евросоюз обновит регулирование табака - Грузия Online",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CUHZqcW5pR21lNU9xVGdHVnBzeWtJXzdOUEhfZGRvU29rcFRaY2ttaG05ZGJ5QzJPWWdRbWRpcC0xY29NT1VnQWg2SDctYWc?oc=5",
+      "published": "2026-12-29T17:18:03"
     }
   ]
 }
