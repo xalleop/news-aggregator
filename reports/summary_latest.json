@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-29_22-59",
-  "total_articles": 71,
+  "timestamp": "2026-12-30_02-54",
+  "total_articles": 70,
   "sources": {
-    "Интерфакс": 1,
+    "ТАСС": 1,
     "Digital_Russia": 2,
     "Habr_AI": 24,
     "CNews": 11,
-    "3DNews": 8,
+    "3DNews": 11,
     "ИИ комплаенс и этика": 1,
-    "Google News": 24
+    "Google News": 20
   },
   "top_keywords": [
     [
@@ -21,11 +21,11 @@
     ],
     [
       "ESG",
-      7
+      6
     ],
     [
       "искусственный интеллект",
-      4
+      3
     ],
     [
       "Минцифры",
@@ -38,64 +38,64 @@
   ],
   "recent_headlines": [
     {
+      "title": "В ГД назвали условия внедрения ИИ в госуправление и госуслуги",
+      "source": "ТАСС",
+      "url": "https://tass.ru/obschestvo/28465739",
+      "published": "2026-12-29T23:20:23"
+    },
+    {
+      "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-29T23:06:45"
+    },
+    {
+      "title": "ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let",
+      "published": "2026-12-29T22:50:00"
+    },
+    {
+      "title": "Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153189/iitogi-dekabrya-2026",
+      "published": "2026-12-29T21:00:00"
+    },
+    {
+      "title": "Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153252/kitayskaya-moore-threads-brosila-vizov-flagmanskim-stoykam-nvidia-256-uskoriteley-mtt-s6000-v-odnom-klastere",
+      "published": "2026-12-29T20:49:00"
+    },
+    {
+      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - DW.com",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
+      "published": "2026-12-29T20:05:04"
+    },
+    {
       "title": "TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года",
       "source": "3DNews",
       "url": "https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda",
       "published": "2026-12-29T19:43:00"
     },
     {
-      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - dw.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
-      "published": "2026-12-29T19:40:58"
-    },
-    {
-      "title": "Автономный AI-комбайн без платных API: две AMD MI50, бот-архитектор и гибридный стек в проде (Часть 3)",
+      "title": "Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3)",
       "source": "Habr_AI",
       "url": "https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss",
       "published": "2026-12-29T19:39:29"
+    },
+    {
+      "title": "Командующий украинскими беспилотными силами предупредил о риске потери контроля над оружием из-за ИИ - The Insider",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5",
+      "published": "2026-12-29T18:59:01"
     },
     {
       "title": "Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
       "published": "2026-12-29T18:52:09"
-    },
-    {
-      "title": "Nvidia теряет хватку на рынке ИИ — Google готовится сравняться с ней по выпуску чипов уже в 2027-м",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153246/nvidia-teryaet-hvatku-na-rinke-ii-google-gotovitsya-sravnyatsya-s-ney-po-vipusku-chipov-uge-v-2027m",
-      "published": "2026-12-29T18:40:00"
-    },
-    {
-      "title": "Итоги 2026 года в ИИ",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T18:13:44"
-    },
-    {
-      "title": "ИИ научился выявлять скрытое воспаление сердца по стандартным КТ-сканам - Сноб",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmVQRXl2cERGdXNQcVNDTnlXNkhaYWNkVG9wYTlhVG1UMXA4V0czWkdRM1hnOTdsSGVwLVJkckRVNllTeGduUUpiaG1SdzNBVEJDR2J0eDY3Y09HYkFZUkx0N2V4NVFtWFNpMmx5dU9aRDR5OV83RFVpRmVQanFNYUF6c0dXRlBpT3BMUE00dkx5YWpJNlhqUC1NbUMzd9IBQkFVX3lxTE8xX1pWcGVfY0dXM2UyR0Q3RHVEZHItd0F4Z2F6aURfT1plVktpVmJiQUI0eXdsNkdIRW4wdlhVWGJIZw?oc=5",
-      "published": "2026-12-29T18:04:46"
-    },
-    {
-      "title": "Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5",
-      "published": "2026-12-29T18:03:00"
-    },
-    {
-      "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T17:48:22"
-    },
-    {
-      "title": "Евросоюз обновит регулирование табака - Грузия Online",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CUHZqcW5pR21lNU9xVGdHVnBzeWtJXzdOUEhfZGRvU29rcFRaY2ttaG05ZGJ5QzJPWWdRbWRpcC0xY29NT1VnQWg2SDctYWc?oc=5",
-      "published": "2026-12-29T17:18:03"
     }
   ]
 }

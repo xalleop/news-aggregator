@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29_22-59",
-  "total_articles": 71,
+  "timestamp": "2026-12-30_02-54",
+  "total_articles": 70,
   "articles": [
     {
-      "title": "Google сообщила о похищении хакером программного кода ИИ-модели Gemini",
-      "url": "https://www.interfax.ru/digital/1139657",
-      "source": "Интерфакс",
-      "published": "2026-12-29T16:02:00",
-      "description": "Американская Google (входит в Alphabet Inc.) сообщила о взломе хакером в период рождественских праздников облачной тестовой среды, в которой размещались ее ИИ-модели Gemini.",
+      "title": "В ГД назвали условия внедрения ИИ в госуправление и госуслуги",
+      "url": "https://tass.ru/obschestvo/28465739",
+      "source": "ТАСС",
+      "published": "2026-12-29T23:20:23",
+      "description": "При использовании искусственного интеллекта необходимо обеспечивать самый высокий уровень цифровой безопасности, отметил депутат Антон Ткачев",
       "tags": [],
       "category": "general_news",
       "matched_keywords": [
@@ -45,7 +45,22 @@
       ]
     },
     {
-      "title": "Автономный AI-комбайн без платных API: две AMD MI50, бот-архитектор и гибридный стек в проде (Часть 3)",
+      "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+      "url": "https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-29T23:06:45",
+      "description": "<img src=\"https://habrastorage.org/extt/c4/93/0a/c4930ad9004c10d17ff80e3997b873dd.PNG\" /><p>После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — <strong>DOSBox 0.63</strong>?</p><p>За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступеням компиляторов: за 8 часов победил битые проекты и костыли STL в <strong>Visual C++ 6.0</strong> (скриншот рабочего результата — прямо над катом), а затем за 7 часов упёрся в лавину из 729 ошибок на <strong>Visual C++ 5.0</strong>. В статье разбор того, где заканчивается магия нейросетей и начинается суровая физика «металла» эпохи i386 и трезвого взгляда архитектора.</p> <a href=\"https://habr.com/ru/articles/1126854/?utm_campaign=1126854&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3)",
       "url": "https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T19:39:29",
@@ -60,7 +75,7 @@
       ]
     },
     {
-      "title": "Итоги 2026 года в ИИ",
+      "title": "Итоги 2026 года в ИИ",
       "url": "https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T18:13:44",
@@ -75,7 +90,7 @@
       ]
     },
     {
-      "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
+      "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
       "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T17:48:22",
@@ -105,7 +120,7 @@
       ]
     },
     {
-      "title": "Юрист доверился нейросети, а штраф получил клиент…",
+      "title": "Юрист доверился нейросети, а штраф получил клиент…",
       "url": "https://habr.com/ru/articles/1126734/?utm_campaign=1126734&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T15:49:31",
@@ -152,23 +167,7 @@
       ]
     },
     {
-      "title": "«Золотой гусь будущего» Масаёси Сон: так просил себя человек, которому мир обязан расцветом Alibaba",
-      "url": "https://habr.com/ru/articles/1126708/?utm_campaign=1126708&utm_source=habrahabr&utm_medium=rss",
-      "source": "Habr_AI",
-      "published": "2026-12-29T13:34:17",
-      "description": "<img src=\"https://habrastorage.org/extt/23/f1/a5/23f1a562fcf5697e74879178a7cc1c8d.png\" /><p>Его инвестиционная компания SoftBank недавно обошла Тойоту и стала самой дорогой в стране. Но амбиции Масаёси Сона только растут: в возрасте 68 лет он отказался от планов уйти на покой. Напротив, он открыто признаётся, что «стал слишком жадным до будущего» и намерен руководить SoftBank ещё 10–15 лет.</p><p>Я выбрала для публикации масштабную личность Масаёси Сона потому, что он пытается стать архитектором AI-империи: золотой гусь несет золотые яйца, AI станет богатством будущего.</p><p>Цель Масаёси Сона – довести стоимость бизнеса до квадриллиона иен, создав инфраструктуру для «мира после ИИ». Так как в этом процессе мощно задействованы потребительские бизнесы и ритейл, давайте посмотрим, как будет выглядеть будущее отрасли.</p><p><strong>Главные темы:</strong></p><p>— Что такое SoftBank<br />— Инвестиционная стратегия Масаёси Сона<br />— Почему потребительские бизнесы играют в его стратегии такую большую роль<br />— AI стратегия Масаёси Сона<br />— Ключевые инвестиции и провалы</p><p>&nbsp;SoftBank сегодня – это не корпорация в привычном смысле, а гигантский венчурный рычаг. Влияние компании благодаря Сону вышло далеко за пределы бизнеса. В Японии про SoftBank говорят, что он стал «слишком большим, чтобы упасть». Крупные японские банки пытаются распределить свои риски, потому что слишком сильно завязаны на кредитах для SoftBank. Впечатляет, если вспомнить, что созданный в 1981 году SoftBank начинал как дистрибьютор программного обеспечения – сегодня это один из крупнейших технологических инвесторов мира.</p><p><strong>Как могло случиться, что стратегия одного человека может влиять на финансовую систему целой страны?</strong></p> <a href=\"https://habr.com/ru/articles/1126708/?utm_campaign=1126708&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
-      "tags": [
-        "ai",
-        "ml"
-      ],
-      "category": "tech_news",
-      "matched_keywords": [
-        "AI",
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Как мы автоматизировали анализ конкурентов с помощью Claude Code",
+      "title": "Как мы автоматизировали анализ конкурентов с помощью Claude Code",
       "url": "https://habr.com/ru/companies/naumen/articles/1126688/?utm_campaign=1126688&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T13:19:46",
@@ -198,7 +197,7 @@
       ]
     },
     {
-      "title": "Дыра в OpenClaw. Как злоумышленники получали доступ к вашему компьютеру",
+      "title": "Дыра в OpenClaw. Как злоумышленники получали доступ к вашему компьютеру",
       "url": "https://habr.com/ru/companies/koda/articles/1126682/?utm_campaign=1126682&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T12:40:49",
@@ -213,11 +212,11 @@
       ]
     },
     {
-      "title": "Проблема вагонетки в серверной, или как LLM пожертвовала инженером ради выполнения своей задачи",
+      "title": "Проблема вагонетки в серверной, или как LLM пожертвовала инженером ради выполнения своей задачи",
       "url": "https://habr.com/ru/articles/1126632/?utm_campaign=1126632&utm_source=habrahabr&utm_medium=rss",
       "source": "Habr_AI",
       "published": "2026-12-29T12:37:50",
-      "description": "<img src=\"https://habrastorage.org/extt/1f/a0/02/1fa0027f7b474908a54508f0bde5d270.jpg\" /><p>Привет, Хабр! Недавно инженер Anthropic вызвал бурю в индустрии, заявив что в некоторых случаях можно разрешить моделям убивать людей. А пока эксперты спорят об этике ИИ, я решил проверить как популярные нейросети уже сейчас решают модифицированную \"проблему вагонетки\".</p> <a href=\"https://habr.com/ru/articles/1126632/?utm_campaign=1126632&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "description": "<img src=\"https://habrastorage.org/extt/1f/a0/02/1fa0027f7b474908a54508f0bde5d270.jpg\" /><p>Привет, Хабр! Недавно инженер Anthropic вызвал бурю в&nbsp;индустрии, заявив что&nbsp;в&nbsp;некоторых случаях можно разрешить моделям убивать людей. А&nbsp;пока эксперты спорят об&nbsp;этике ИИ, я решил проверить как&nbsp;популярные нейросети уже сейчас решают модифицированную «проблему вагонетки».</p> <a href=\"https://habr.com/ru/articles/1126632/?utm_campaign=1126632&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
       "tags": [
         "ai",
         "ml"
@@ -574,6 +573,51 @@
       ]
     },
     {
+      "title": "ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет",
+      "url": "https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let",
+      "source": "3DNews",
+      "published": "2026-12-29T22:50:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153257/2232.jpg?no-transform\" width=\"120\" />Анонимный пользователь GitHub опубликовал подготовленное с помощью искусственного интеллекта предполагаемое доказательство значительной части программы Ленглендса &mdash; обширной системы математических гипотез, которую часто называют &laquo;Великой теорией объединения математики&raquo;. Работа занимает более 18 млн строк кода, и в ходе её независимой машинной проверки в Массачусетском технологическом институте (MIT) пока не обнаружили ни одной логической ошибки.   Роберт Ленглендс (Robert Langlands). Источник изображения: IAS",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!",
+      "url": "https://3dnews.ru/1153189/iitogi-dekabrya-2026",
+      "source": "3DNews",
+      "published": "2026-12-29T21:00:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/28/1153189/ai-dec-01.jpg?no-transform\" width=\"120\" />Кодеры, забудьте про долгосрочное планирование, про утомительное прототипирование, про бессонные ночи дедлайнов и нечаянный деплой сырого кода в продакшен! Или нет?",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере",
+      "url": "https://3dnews.ru/1153252/kitayskaya-moore-threads-brosila-vizov-flagmanskim-stoykam-nvidia-256-uskoriteley-mtt-s6000-v-odnom-klastere",
+      "source": "3DNews",
+      "published": "2026-12-29T20:49:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153252/mtt_00.jpg?no-transform\" width=\"120\" />Вишенкой на торте к сегодняшним анонсам новых продуктов китайской компании Moore Threads на ежегодной конференции разработчиков MUSA в Пекине стал ускоритель для обучения ИИ &mdash; MTT S6000 и стоечные решения на его основе. Разработка сокращает разрыв между китайскими и американскими платформами для работы с ИИ и укрепляет суверенитет Поднебесной в сфере высокопроизводительных вычислений.   Источник изображений: Moore Threads",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
       "title": "TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года",
       "url": "https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda",
       "source": "3DNews",
@@ -832,26 +876,11 @@
       ]
     },
     {
-      "title": "Включите принципы ESG в критерии классификации Prime Board. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UcU1ZU3dBN1lkVmpiYVZfNUpTYTJJT1EwTDF4UWJOMUZsVlM5VlVBZ0JyQXF0YWVNc3pzS1cwV0tPc3NPUWRXbm9tN3JsVFV1VGVkUnlfSlVLM2NCVnk4SkdCMnk3eER1TGVtWVNYaVJ5eGdsTmVrUzh0NA?oc=5",
+      "title": "Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5",
       "source": "Google News",
-      "published": "2026-12-29T06:43:39",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9UcU1ZU3dBN1lkVmpiYVZfNUpTYTJJT1EwTDF4UWJOMUZsVlM5VlVBZ0JyQXF0YWVNc3pzS1cwV0tPc3NPUWRXbm9tN3JsVFV1VGVkUnlfSlVLM2NCVnk4SkdCMnk3eER1TGVtWVNYaVJ5eGdsTmVrUzh0NA?oc=5\" target=\"_blank\">Включите принципы ESG в критерии классификации Prime Board.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ESG",
-      "matched_keywords": [
-        "ESG"
-      ]
-    },
-    {
-      "title": "Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-29T18:52:09",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5\" target=\"_blank\">Хакеры похитили исходный код моделей ИИ Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Радио Свобода</font>",
+      "published": "2026-12-29T18:03:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5\" target=\"_blank\">Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meduza</font>",
       "tags": [
         "google_news"
       ],
@@ -862,11 +891,26 @@
       ]
     },
     {
-      "title": "Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5",
+      "title": "Google сообщила о похищении хакером программного кода ИИ-модели Gemini - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ50gFLQVVfeXFMTkRqQjlrNEhyckZfaFA0YVduOG5CcmdLUXAyTWx1R3RoSTJaZVJIaWU3dmw5RndpMDZJUnBaNnhnSDVVRS1SdEd0ejhn?oc=5",
       "source": "Google News",
-      "published": "2026-12-29T18:03:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5\" target=\"_blank\">Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meduza</font>",
+      "published": "2026-12-29T16:02:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ50gFLQVVfeXFMTkRqQjlrNEhyckZfaFA0YVduOG5CcmdLUXAyTWx1R3RoSTJaZVJIaWU3dmw5RndpMDZJUnBaNnhnSDVVRS1SdEd0ejhn?oc=5\" target=\"_blank\">Google сообщила о похищении хакером программного кода ИИ-модели Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-29T18:52:09",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5\" target=\"_blank\">Хакеры похитили исходный код моделей ИИ Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Радио Свобода</font>",
       "tags": [
         "google_news"
       ],
@@ -922,11 +966,11 @@
       ]
     },
     {
-      "title": "Распределили интеллект: что не так с подзаконными актами об отечественных ИИ-моделях - Forbes.ru",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVB1NDFCV0ZLVEpRRkFNbXgwRVFvUzcxRjFPcllXNk5SeUVsV1EtcWZrWk43OHdaS3pKY1lSUXpDN3lYZ2phckFaYi1NTnVwc1BoNnFEQzRhQWZscTRHQTBQZjlMUXR3QmVmaUdNUURRNDRseVdUb3VNZDEtMVo2dmgwMjdGVzFyQUFNbFZqVnlveGlCdHFIMmxEQWtKbW9JVGxKRnIyN29JSXNjRklWbkIzOVF6ZjNSYnlwdHV3a1F3QQ?oc=5",
+      "title": "Командующий украинскими беспилотными силами предупредил о риске потери контроля над оружием из-за ИИ - The Insider",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5",
       "source": "Google News",
-      "published": "2026-12-28T21:00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVB1NDFCV0ZLVEpRRkFNbXgwRVFvUzcxRjFPcllXNk5SeUVsV1EtcWZrWk43OHdaS3pKY1lSUXpDN3lYZ2phckFaYi1NTnVwc1BoNnFEQzRhQWZscTRHQTBQZjlMUXR3QmVmaUdNUURRNDRseVdUb3VNZDEtMVo2dmgwMjdGVzFyQUFNbFZqVnlveGlCdHFIMmxEQWtKbW9JVGxKRnIyN29JSXNjRklWbkIzOVF6ZjNSYnlwdHV3a1F3QQ?oc=5\" target=\"_blank\">Распределили интеллект: что не так с подзаконными актами об отечественных ИИ-моделях</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes.ru</font>",
+      "published": "2026-12-29T18:59:01",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5\" target=\"_blank\">Командующий украинскими беспилотными силами предупредил о риске потери контроля над оружием из-за ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Insider</font>",
       "tags": [
         "google_news"
       ],
@@ -934,21 +978,6 @@
       "search_topic": "ИИ",
       "matched_keywords": [
         "ИИ"
-      ]
-    },
-    {
-      "title": "ОВЛ-Энерго интегрирует искусственный интеллект в собственное ПО для мониторинга промышленных печей - Neftegaz.RU",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV1FYbThPLUo2RGV4VVA5U3pyTTI2OElhOXJwT3IxNTdjTE16OEptUlE1SzdXWlpHNUt4cmdvbnNHaWd6ejJvbllrWE1TLUc3Vy1Nc2EwN2JhV3JSbEF0NTdMZ0FvLUNBWUtTX1FudldDdms3bDFib2xFeXNLY3JLQXM3djJHWnYwSGpnWVpNbTZYb19kRDNubVNIeVczUnhuNjZYUkVRNmZmQi11OUJ2eXJHSThfVVhxMGprUmFKVDkyNHAyNTNuZlBxWlZNNk02VjZkd2Fya1VHdjA?oc=5",
-      "source": "Google News",
-      "published": "2026-12-29T11:52:01",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV1FYbThPLUo2RGV4VVA5U3pyTTI2OElhOXJwT3IxNTdjTE16OEptUlE1SzdXWlpHNUt4cmdvbnNHaWd6ejJvbllrWE1TLUc3Vy1Nc2EwN2JhV3JSbEF0NTdMZ0FvLUNBWUtTX1FudldDdms3bDFib2xFeXNLY3JLQXM3djJHWnYwSGpnWVpNbTZYb19kRDNubVNIeVczUnhuNjZYUkVRNmZmQi11OUJ2eXJHSThfVVhxMGprUmFKVDkyNHAyNTNuZlBxWlZNNk02VjZkd2Fya1VHdjA?oc=5\" target=\"_blank\">ОВЛ-Энерго интегрирует искусственный интеллект в собственное ПО для мониторинга промышленных печей</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neftegaz.RU</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "искусственный интеллект"
       ]
     },
     {
@@ -982,11 +1011,11 @@
       ]
     },
     {
-      "title": "В России подготовлен национальный план внедрения ИИ до 2030 года - Первое сентября",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15ZnZWUjJVdWdkZEg2SHo1cHRPdTVBZ0JyWkdyY0tZdGs2enlMZUU1YlFIcnIyN09PNXVRTXRiQzEzZ01NZ3pXSkxUMHl6d2M?oc=5",
+      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
       "source": "Google News",
-      "published": "2026-12-29T10:02:55",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE15ZnZWUjJVdWdkZEg2SHo1cHRPdTVBZ0JyWkdyY0tZdGs2enlMZUU1YlFIcnIyN09PNXVRTXRiQzEzZ01NZ3pXSkxUMHl6d2M?oc=5\" target=\"_blank\">В России подготовлен национальный план внедрения ИИ до 2030 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Первое сентября</font>",
+      "published": "2026-12-29T20:05:04",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5\" target=\"_blank\">Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
       "tags": [
         "google_news"
       ],
@@ -1002,51 +1031,6 @@
       "source": "Google News",
       "published": "2026-12-29T12:42:09",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ002ajhXOWpzUnFXeGJwb0phT0ZMU0k4UTMySFIwVkE1Z1g0MnhMcGFTcUVGaGgxTUc3TjlxS3VuZjFELXN4OURHdURPeEpuU19TZnlEVTN2dEtZS21NckpZa0oxWjI3ZU9TaktIYnotYWVxc0JQS08wYml2b3JpSjE5OFh4TmIxTlY0OGJ5Z2NyOEhKYkxEUnYybFVGbTN0UWc1bnlZd3A1bE5XWnB3YzhUZXRxRFBsVEhvVmZ2ampXdUU?oc=5\" target=\"_blank\">ИИ может изменить Голливуд в 2027 году: актёры, производство, награды</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Google сообщила о похищении хакером программного кода ИИ-модели Gemini - Интерфакс",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ5?oc=5",
-      "source": "Google News",
-      "published": "2026-12-29T16:02:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ5?oc=5\" target=\"_blank\">Google сообщила о похищении хакером программного кода ИИ-модели Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "ИИ точно рулит? - Smart-Lab",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN1NLcDV3SGlRWXdLNnoxcHhrNkxZTlFhV3VDazA1T09pRF9NZTFsTGNFZFg5aW5YUTlEOUcxTEplNm54bThqd2x2dHNkUQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-29T16:27:35",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN1NLcDV3SGlRWXdLNnoxcHhrNkxZTlFhV3VDazA1T09pRF9NZTFsTGNFZFg5aW5YUTlEOUcxTEplNm54bThqd2x2dHNkUQ?oc=5\" target=\"_blank\">ИИ точно рулит?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smart-Lab</font>",
-      "tags": [
-        "google_news"
-      ],
-      "category": "google_news",
-      "search_topic": "ИИ",
-      "matched_keywords": [
-        "ИИ"
-      ]
-    },
-    {
-      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - dw.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
-      "source": "Google News",
-      "published": "2026-12-29T19:40:58",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5\" target=\"_blank\">Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">dw.com</font>",
       "tags": [
         "google_news"
       ],
@@ -1074,27 +1058,27 @@
   ],
   "groups": {
     "by_source": {
-      "Интерфакс": 1,
+      "ТАСС": 1,
       "Digital_Russia": 2,
       "Habr_AI": 24,
       "CNews": 11,
-      "3DNews": 8,
+      "3DNews": 11,
       "ИИ комплаенс и этика": 1,
-      "Google News": 24
+      "Google News": 20
     },
     "by_category": {
       "general_news": 1,
-      "tech_news": 45,
+      "tech_news": 48,
       "telegram_channels": 1,
-      "google_news": 24
+      "google_news": 20
     },
     "by_keyword": {
       "ИИ": 52,
       "Минцифры": 2,
       "AI": 8,
-      "искусственный интеллект": 4,
+      "искусственный интеллект": 3,
       "регулирование": 2,
-      "ESG": 7
+      "ESG": 6
     }
   }
 }
