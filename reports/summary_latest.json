@@ -1,24 +1,23 @@
 {
-  "timestamp": "2026-12-30_16-13",
-  "total_articles": 80,
+  "timestamp": "2026-12-30_22-33",
+  "total_articles": 74,
   "sources": {
     "Интерфакс": 1,
     "Ведомости": 1,
-    "Digital_Russia": 3,
-    "Habr_AI": 27,
-    "CNews": 9,
-    "3DNews": 9,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 29
+    "Digital_Russia": 4,
+    "Habr_AI": 25,
+    "CNews": 7,
+    "3DNews": 13,
+    "Google News": 23
   },
   "top_keywords": [
     [
       "ИИ",
-      62
+      56
     ],
     [
       "AI",
-      11
+      7
     ],
     [
       "ESG",
@@ -26,77 +25,77 @@
     ],
     [
       "Минцифры",
-      4
+      5
     ],
     [
       "регулирование",
-      4
+      5
     ],
     [
       "искусственный интеллект",
-      3
+      1
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/sberbank/articles/1126676/?utm_campaign=1126676&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T13:10:46"
+      "title": "ИИ обнаружил 26-летнюю уязвимость Linux — она дает права администратора без пароля",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153290/ii-obnarugil-26letnyuyu-uyazvimost-linux-ona-daet-prava-administratora-bez-parolya",
+      "published": "2026-12-30T19:28:00"
     },
     {
-      "title": "30 фактов об ИИ в уходящем 2026-м, с которыми нам придётся жить",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/ods/articles/1127084/?utm_campaign=1127084&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T13:08:03"
+      "title": "Anthropic поймала компанию Маска на тайном обучении Grok с помощью дистилляции Claude",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153288/anthropic-poymala-kompaniyu-maska-na-taynom-obuchenii-grok-s-pomoshchyu-distillyatsii-claude",
+      "published": "2026-12-30T19:27:00"
     },
     {
-      "title": "ПАО «Интер РАО» подтвердило ESG-рейтинг уровня «AA.esg» по итогам независимой оценки НРА - AKM.RU",
+      "title": "Что будет, если чёрная дыра влетит в звезду и останется там — физики нашли адекватный ответ",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153287/chto-budet-esli-chyornaya-dira-vletit-v-zvezdu-i-ostanetsya-tam-fiziki-nashli-adekvatniy-otvet",
+      "published": "2026-12-30T19:23:00"
+    },
+    {
+      "title": "Профессор описала одним словом любящих ИИ студентов - Национальная Служба Новостей",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUtja2taSk9Bc2NyN2dTSzFUdncyY3UwLWEtQ0Z0UWZZem5VOU03bXoyOEhZQXdXSjJIczh1clRXejd0dFU3TDdzSTNYMXNQa3RmOHUzNHF6Y1pQX0MzZlZFeExPQ3FWaUxlbkJhdHEzTUo3LUdBYnlzLW1fMDF4bG9SVkl6aDhCZzQ0RU8xU2dQdko1MlIwZl9MZFUyQ05CRmVqc2xlRWkteThLYUtiWEln?oc=5",
-      "published": "2026-12-30T12:56:12"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmwzZTkyeGMxSGoxbkhoZjMwU2w2dThscXVIMURzeGVZamdQZmhrR25KMTlpWFpLUVMwLTBCZXdzcExPRW1YUnJLOHZ3U19zdnFGREFKY2s5T2F1WDFncTdTek1FcXBBYWI0dTJ5WFk1S2NRTE4tSjExVmtVUDRzNFNKV0k2ZWJYR25tUGdmSEU0b29F0gGaAUFVX3lxTFBOd0lxVlJ1SHhva1cwVF9RdVJQaTctY1lBZWhjX2FDNkdKWmFUY21yVG1MN1F3czBaNVJ1Wl9FYkNzQ2hjQmUxYVZXWFp5YjFnVW9OUndDT0oyZ0YzTVBjQ25wRFRIcnZ6T1lsSGFsUW1veHdqc3ZQOVJlY0JQOXgtN1Q5WFBUdkczNWxYbnlSSU5SbEJBRmRXUXc?oc=5",
+      "published": "2026-12-30T18:13:56"
     },
     {
-      "title": "В Хабаровском крае понизили налог по УСН для IT-компаний",
-      "source": "Digital_Russia",
-      "url": "https://d-russia.ru/v-habarovskom-krae-ponizili-nalog-po-usn-dlya-it-kompanij.html",
-      "published": "2026-12-30T12:48:04"
-    },
-    {
-      "title": "Когда «покрытие» ESG отслаивается - Vietnam.vn",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43S1dZMXR6WE0zT0VXVGY2YW1FTGlwNGgyeHRmTzZkUVk3bGlYT2VzOE1rajFyc3ZmQUxGa0JXTVc4LWtYNlk0NU9oQnhUZzJKNW5EdjExTFlHVWhISW16ZQ?oc=5",
-      "published": "2026-12-30T12:40:17"
-    },
-    {
-      "title": "Локальная модель не спасёт: как компаниям контролировать  ИИ-агентов",
+      "title": "[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/infowatch/articles/1127076/?utm_campaign=1127076&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T12:39:32"
+      "url": "https://habr.com/ru/articles/1127196/?utm_campaign=1127196&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T17:56:13"
     },
     {
-      "title": "Минцифры сообщило о запуске сетей 5G в более чем 90 городах России",
+      "title": "80 ГБ HBM2 по цене одной RTX 3090",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127194/?utm_campaign=1127194&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T17:45:29"
+    },
+    {
+      "title": "ИИ‑слона в комнате тоже заметим — как я вообще оказался в айти, и что я теперь думаю про нейросети",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127192/?utm_campaign=1127192&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T17:32:21"
+    },
+    {
+      "title": "Что мы отдали ИИ-агентам в небольшом бизнесе, а что оставили людям",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127188/?utm_campaign=1127188&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T17:21:24"
+    },
+    {
+      "title": "NRG Energy построит в Техасе электростанцию стоимостью $3,2 млрд",
       "source": "Интерфакс",
-      "url": "https://www.interfax.ru/digital/1139823",
-      "published": "2026-12-30T12:24:00"
+      "url": "https://www.interfax.ru/world/1139868",
+      "published": "2026-12-30T16:44:00"
     },
     {
-      "title": "Главы ведущих ИИ-компаний США выступят в Конгрессе по вопросам регулирования искусственного интеллекта - azərtac",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkhrZDRnR1NVcDUwQTVFbk5yVTNvRmE3blpiU1o4VTJCUTYwX3RyMmRtOV9mazNzLUdLaWpISmV3dkxkR3Mxa1c1a2sxQzM2ekNBWE9GRTBkRkpGMUQtaHZvaWMtQjQ5a3k3akJYa3E3VEpWUTgyQnMtM1JuLTVzTTAyNE9RR2VBMXVXMW9QX2dnWF9JV3RuMUQ5Und0M0FQbm5rWkwxSFVNTGhzOVJPUWNZWXI1Qk9WWFFLYWRvMWkwaHBCLVg5RkFwa2p0bjV6WkZ3ZXhmYTJIZGVt?oc=5",
-      "published": "2026-12-30T12:23:00"
-    },
-    {
-      "title": "Что происходит с Delphi и C++Builder: будущее RAD Studio в эпоху ИИ-агентов",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1127050/?utm_campaign=1127050&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T12:21:37"
-    },
-    {
-      "title": "Как защитить секреты в коде на фоне роста утечек из-за ИИ",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/companies/selectel/articles/1126722/?utm_campaign=1126722&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T12:01:36"
+      "title": "Прощай, шум вентиляторов: Frore представила самый мощный твердотельный кулер AirJet",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153280/proshchay-shum-ventilyatorov-frore-predstavila-samiy-moshchniy-tverdotelniy-kuler-airjet",
+      "published": "2026-12-30T16:16:00"
     }
   ]
 }
