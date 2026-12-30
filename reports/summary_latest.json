@@ -1,23 +1,28 @@
 {
-  "timestamp": "2026-12-30_22-33",
-  "total_articles": 74,
+  "timestamp": "2026-12-31_02-58",
+  "total_articles": 78,
   "sources": {
-    "Интерфакс": 1,
     "Ведомости": 1,
     "Digital_Russia": 4,
+    "Habr_Топ_День": 1,
     "Habr_AI": 25,
     "CNews": 7,
-    "3DNews": 13,
-    "Google News": 23
+    "3DNews": 14,
+    "ИИ комплаенс и этика": 1,
+    "Google News": 25
   },
   "top_keywords": [
     [
       "ИИ",
-      56
+      60
     ],
     [
       "AI",
-      7
+      8
+    ],
+    [
+      "регулирование",
+      6
     ],
     [
       "ESG",
@@ -28,15 +33,47 @@
       5
     ],
     [
-      "регулирование",
-      5
-    ],
-    [
       "искусственный интеллект",
-      1
+      2
     ]
   ],
   "recent_headlines": [
+    {
+      "title": "Сезон охоты на ИИ открыт — Anthropic пришлось отбиваться от хакерской атаки, похожей на взлом Google Gemini",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153296/sezon-ohoti-na-ii-otkrit-anthropic-prishlos-otbivatsya-ot-hakerskoy-ataki-pohogey-na-vzlom-google-gemini",
+      "published": "2026-12-30T22:27:00"
+    },
+    {
+      "title": "«Битва между человечеством и ИИ»: 15 прогнозов главы Microsoft AI на 2027 год - Oninvest",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWlZybUVUUThNaTg4ODVpcVhHQVBuZExvX0JOSVRGc1VaS2FBdzhFM1IxQVpsenJBeXpSVkZwdlk4aWZlaUhmX0pkdXNaSUhqTVpreGQyRjdIV1p6RlB2ZVFkMHA1TUxfZ09uSi1HalJUcDhWMUFSZTZyRXgzTDIwa0hiZ2stVWh2VjZ2OWRLWXNXRnl1X2g2UEZtYmhvRG84WWotY0V2bEpBdw?oc=5",
+      "published": "2026-12-30T21:43:23"
+    },
+    {
+      "title": "Новая статья: Калейдоскоп вайб-кодинга — 2026",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1152957/kaleydoskop-vaybkodinga-2026",
+      "published": "2026-12-30T21:00:00"
+    },
+    {
+      "title": "Призывали притормозить, но продолжали разгоняться — бигтехи выпустили 148 моделей ИИ за год",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153295/prizivali-pritormozit-no-prodolgali-razgonyatsya-bigtehi-vipustili-148-modeley-ii-za-god",
+      "published": "2026-12-30T20:22:00"
+    },
+    {
+      "title": "Все яйца в одной корзине и каждое золотое — ИИ привёл мир на грань финансовой катастрофы",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153293/vse-yaytsa-v-odnoy-korzine-i-kagdoe-zolotoe-ii-privyol-mir-na-gran-finansovoy-katastrofi",
+      "published": "2026-12-30T20:05:00"
+    },
+    {
+      "title": "Alibaba выпустила ИИ-генератор изображений Qwen-Image-3.5 — он выдерживает сотни правок подряд",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153292/alibaba-vipustila-iigenerator-izobrageniy-qwenimage35-on-vidergivaet-sotni-pravok-podryad",
+      "published": "2026-12-30T19:58:00"
+    },
     {
       "title": "ИИ обнаружил 26-летнюю уязвимость Linux — она дает права администратора без пароля",
       "source": "3DNews",
@@ -56,46 +93,10 @@
       "published": "2026-12-30T19:23:00"
     },
     {
-      "title": "Профессор описала одним словом любящих ИИ студентов - Национальная Служба Новостей",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmwzZTkyeGMxSGoxbkhoZjMwU2w2dThscXVIMURzeGVZamdQZmhrR25KMTlpWFpLUVMwLTBCZXdzcExPRW1YUnJLOHZ3U19zdnFGREFKY2s5T2F1WDFncTdTek1FcXBBYWI0dTJ5WFk1S2NRTE4tSjExVmtVUDRzNFNKV0k2ZWJYR25tUGdmSEU0b29F0gGaAUFVX3lxTFBOd0lxVlJ1SHhva1cwVF9RdVJQaTctY1lBZWhjX2FDNkdKWmFUY21yVG1MN1F3czBaNVJ1Wl9FYkNzQ2hjQmUxYVZXWFp5YjFnVW9OUndDT0oyZ0YzTVBjQ25wRFRIcnZ6T1lsSGFsUW1veHdqc3ZQOVJlY0JQOXgtN1Q5WFBUdkczNWxYbnlSSU5SbEJBRmRXUXc?oc=5",
-      "published": "2026-12-30T18:13:56"
-    },
-    {
-      "title": "[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek",
+      "title": "[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek",
       "source": "Habr_AI",
       "url": "https://habr.com/ru/articles/1127196/?utm_campaign=1127196&utm_source=habrahabr&utm_medium=rss",
       "published": "2026-12-30T17:56:13"
-    },
-    {
-      "title": "80 ГБ HBM2 по цене одной RTX 3090",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1127194/?utm_campaign=1127194&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T17:45:29"
-    },
-    {
-      "title": "ИИ‑слона в комнате тоже заметим — как я вообще оказался в айти, и что я теперь думаю про нейросети",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1127192/?utm_campaign=1127192&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T17:32:21"
-    },
-    {
-      "title": "Что мы отдали ИИ-агентам в небольшом бизнесе, а что оставили людям",
-      "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1127188/?utm_campaign=1127188&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T17:21:24"
-    },
-    {
-      "title": "NRG Energy построит в Техасе электростанцию стоимостью $3,2 млрд",
-      "source": "Интерфакс",
-      "url": "https://www.interfax.ru/world/1139868",
-      "published": "2026-12-30T16:44:00"
-    },
-    {
-      "title": "Прощай, шум вентиляторов: Frore представила самый мощный твердотельный кулер AirJet",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153280/proshchay-shum-ventilyatorov-frore-predstavila-samiy-moshchniy-tverdotelniy-kuler-airjet",
-      "published": "2026-12-30T16:16:00"
     }
   ]
 }
