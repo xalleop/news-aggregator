@@ -1,101 +1,102 @@
 {
-  "timestamp": "2026-12-30_02-54",
-  "total_articles": 70,
+  "timestamp": "2026-12-30_16-13",
+  "total_articles": 80,
   "sources": {
-    "ТАСС": 1,
-    "Digital_Russia": 2,
-    "Habr_AI": 24,
-    "CNews": 11,
-    "3DNews": 11,
+    "Интерфакс": 1,
+    "Ведомости": 1,
+    "Digital_Russia": 3,
+    "Habr_AI": 27,
+    "CNews": 9,
+    "3DNews": 9,
     "ИИ комплаенс и этика": 1,
-    "Google News": 20
+    "Google News": 29
   },
   "top_keywords": [
     [
       "ИИ",
-      52
+      62
     ],
     [
       "AI",
-      8
+      11
     ],
     [
       "ESG",
       6
     ],
     [
-      "искусственный интеллект",
-      3
-    ],
-    [
       "Минцифры",
-      2
+      4
     ],
     [
       "регулирование",
-      2
+      4
+    ],
+    [
+      "искусственный интеллект",
+      3
     ]
   ],
   "recent_headlines": [
     {
-      "title": "В ГД назвали условия внедрения ИИ в госуправление и госуслуги",
-      "source": "ТАСС",
-      "url": "https://tass.ru/obschestvo/28465739",
-      "published": "2026-12-29T23:20:23"
-    },
-    {
-      "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+      "title": "Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T23:06:45"
+      "url": "https://habr.com/ru/companies/sberbank/articles/1126676/?utm_campaign=1126676&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T13:10:46"
     },
     {
-      "title": "ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let",
-      "published": "2026-12-29T22:50:00"
-    },
-    {
-      "title": "Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153189/iitogi-dekabrya-2026",
-      "published": "2026-12-29T21:00:00"
-    },
-    {
-      "title": "Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153252/kitayskaya-moore-threads-brosila-vizov-flagmanskim-stoykam-nvidia-256-uskoriteley-mtt-s6000-v-odnom-klastere",
-      "published": "2026-12-29T20:49:00"
-    },
-    {
-      "title": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - DW.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
-      "published": "2026-12-29T20:05:04"
-    },
-    {
-      "title": "TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda",
-      "published": "2026-12-29T19:43:00"
-    },
-    {
-      "title": "Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3)",
+      "title": "30 фактов об ИИ в уходящем 2026-м, с которыми нам придётся жить",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-29T19:39:29"
+      "url": "https://habr.com/ru/companies/ods/articles/1127084/?utm_campaign=1127084&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T13:08:03"
     },
     {
-      "title": "Командующий украинскими беспилотными силами предупредил о риске потери контроля над оружием из-за ИИ - The Insider",
+      "title": "ПАО «Интер РАО» подтвердило ESG-рейтинг уровня «AA.esg» по итогам независимой оценки НРА - AKM.RU",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5",
-      "published": "2026-12-29T18:59:01"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUtja2taSk9Bc2NyN2dTSzFUdncyY3UwLWEtQ0Z0UWZZem5VOU03bXoyOEhZQXdXSjJIczh1clRXejd0dFU3TDdzSTNYMXNQa3RmOHUzNHF6Y1pQX0MzZlZFeExPQ3FWaUxlbkJhdHEzTUo3LUdBYnlzLW1fMDF4bG9SVkl6aDhCZzQ0RU8xU2dQdko1MlIwZl9MZFUyQ05CRmVqc2xlRWkteThLYUtiWEln?oc=5",
+      "published": "2026-12-30T12:56:12"
     },
     {
-      "title": "Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода",
+      "title": "В Хабаровском крае понизили налог по УСН для IT-компаний",
+      "source": "Digital_Russia",
+      "url": "https://d-russia.ru/v-habarovskom-krae-ponizili-nalog-po-usn-dlya-it-kompanij.html",
+      "published": "2026-12-30T12:48:04"
+    },
+    {
+      "title": "Когда «покрытие» ESG отслаивается - Vietnam.vn",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
-      "published": "2026-12-29T18:52:09"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43S1dZMXR6WE0zT0VXVGY2YW1FTGlwNGgyeHRmTzZkUVk3bGlYT2VzOE1rajFyc3ZmQUxGa0JXTVc4LWtYNlk0NU9oQnhUZzJKNW5EdjExTFlHVWhISW16ZQ?oc=5",
+      "published": "2026-12-30T12:40:17"
+    },
+    {
+      "title": "Локальная модель не спасёт: как компаниям контролировать  ИИ-агентов",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/infowatch/articles/1127076/?utm_campaign=1127076&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T12:39:32"
+    },
+    {
+      "title": "Минцифры сообщило о запуске сетей 5G в более чем 90 городах России",
+      "source": "Интерфакс",
+      "url": "https://www.interfax.ru/digital/1139823",
+      "published": "2026-12-30T12:24:00"
+    },
+    {
+      "title": "Главы ведущих ИИ-компаний США выступят в Конгрессе по вопросам регулирования искусственного интеллекта - azərtac",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkhrZDRnR1NVcDUwQTVFbk5yVTNvRmE3blpiU1o4VTJCUTYwX3RyMmRtOV9mazNzLUdLaWpISmV3dkxkR3Mxa1c1a2sxQzM2ekNBWE9GRTBkRkpGMUQtaHZvaWMtQjQ5a3k3akJYa3E3VEpWUTgyQnMtM1JuLTVzTTAyNE9RR2VBMXVXMW9QX2dnWF9JV3RuMUQ5Und0M0FQbm5rWkwxSFVNTGhzOVJPUWNZWXI1Qk9WWFFLYWRvMWkwaHBCLVg5RkFwa2p0bjV6WkZ3ZXhmYTJIZGVt?oc=5",
+      "published": "2026-12-30T12:23:00"
+    },
+    {
+      "title": "Что происходит с Delphi и C++Builder: будущее RAD Studio в эпоху ИИ-агентов",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127050/?utm_campaign=1127050&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T12:21:37"
+    },
+    {
+      "title": "Как защитить секреты в коде на фоне роста утечек из-за ИИ",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/companies/selectel/articles/1126722/?utm_campaign=1126722&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-30T12:01:36"
     }
   ]
 }

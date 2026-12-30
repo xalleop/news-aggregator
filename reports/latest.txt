@@ -2,9 +2,9 @@
 ======================================================================
 НОВОСТНОЙ ДАЙДЖЕСТ
 ======================================================================
-Дата формирования: 30.12.2026 02:54
-Всего статей: 70
-Источников: 7
+Дата формирования: 30.12.2026 16:13
+Всего статей: 80
+Источников: 8
 ======================================================================
 
 
@@ -12,12 +12,13 @@
 СТАТИСТИКА ПО ИСТОЧНИКАМ
 ──────────────────────────────────────────────────────────────────────
 
-  • Habr_AI                        →  24 статей
-  • Google News                    →  20 статей
-  • CNews                          →  11 статей
-  • 3DNews                         →  11 статей
-  • Digital_Russia                 →   2 статей
-  • ТАСС                           →   1 статей
+  • Google News                    →  29 статей
+  • Habr_AI                        →  27 статей
+  • CNews                          →   9 статей
+  • 3DNews                         →   9 статей
+  • Digital_Russia                 →   3 статей
+  • Интерфакс                      →   1 статей
+  • Ведомости                      →   1 статей
   • ИИ комплаенс и этика           →   1 статей
 
 
@@ -25,12 +26,12 @@
 ТОП ТЕМЫ (по упоминаниям ключевых слов)
 ──────────────────────────────────────────────────────────────────────
 
-  📌 ИИ → 52 статей
-  📌 AI → 8 статей
+  📌 ИИ → 62 статей
+  📌 AI → 11 статей
   📌 ESG → 6 статей
+  📌 Минцифры → 4 статей
+  📌 регулирование → 4 статей
   📌 искусственный интеллект → 3 статей
-  📌 Минцифры → 2 статей
-  📌 регулирование → 2 статей
 
 
 ======================================================================
@@ -38,458 +39,522 @@
 ======================================================================
 
 ──────────────────────────────────────────────────────────────────────
-📰 3DNEWS (11 статей)
+📰 3DNEWS (9 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет
+1. В Anthropic извинились за то, что Claude тайно шарился по компьютерам пользователей
+   🔗 https://3dnews.ru/1153270/v-anthropic-izvinilis-za-to-chto-claude-sharilsya-po-kompyuteram-polzovateley
+   📅 30.12.2026 10:56
+   🏷️  Темы: ИИ
+   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153270/claude.jpg?no-transform" width="120" />Инженер компании Anthropic Эдди Османи (Addy...
+
+2. Разработчики хотели найти дыры в защите, но выпустили монстра — Artex превратился в оружие хакеров
+   🔗 https://3dnews.ru/1153267/razrabotchiki-hoteli-nayti-diri-v-zashchite-no-vipustili-monstra-artex-prevratilsya-v-orugie-hakerov
+   📅 30.12.2026 08:34
+   🏷️  Темы: ИИ
+   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153267/notebook.jpg?no-transform" width="120" />ИИ-инструмент Artex, созданный для проверк...
+
+3. Huawei тоже превратилась в серверную компанию — продажи взлетели до рекордного 1 трлн юаней
+   🔗 https://3dnews.ru/1153266/huawei-toge-prevratilas-v-servernuyu-kompaniyu-prodagi-vzleteli-do-rekordnogo-1-trln-yuaney
+   📅 30.12.2026 08:23
+   🏷️  Темы: ИИ
+   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153266/huawei_pura_02.jpg?no-transform" width="120" />Компания Huawei Technologies достигл...
+
+4. ИИ приблизился к доказательству «единой теории математики», над которой учёные бьются уже 60 лет
    🔗 https://3dnews.ru/1153257/ii-priblizilsya-k-dokazatelstvu-edinoy-teorii-matematiki-nad-kotoroy-uchyonie-byutsya-uge-60-let
    📅 29.12.2026 22:50
    🏷️  Темы: ИИ
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/30/1153257/2232.jpg?no-transform" width="120" />Анонимный пользователь GitHub опубликовал подг...
 
-2. Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!
+5. Новая статья: ИИтоги декабря 2026 г.: с наступающей вас сингулярностью!
    🔗 https://3dnews.ru/1153189/iitogi-dekabrya-2026
    📅 29.12.2026 21:00
    🏷️  Темы: AI
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/28/1153189/ai-dec-01.jpg?no-transform" width="120" />Кодеры, забудьте про долгосрочное планиро...
 
-3. Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере
+6. Китайская Moore Threads бросила вызов флагманским стойкам Nvidia — 256 ускорителей MTT S6000 в одном кластере
    🔗 https://3dnews.ru/1153252/kitayskaya-moore-threads-brosila-vizov-flagmanskim-stoykam-nvidia-256-uskoriteley-mtt-s6000-v-odnom-klastere
    📅 29.12.2026 20:49
    🏷️  Темы: ИИ
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153252/mtt_00.jpg?no-transform" width="120" />Вишенкой на торте к сегодняшним анонсам новы...
 
-4. TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года
+7. TSMC планирует повысить цены на передовые техпроцессы на 5–10 % в начале 2027 года
    🔗 https://3dnews.ru/1153248/tsmc-planiruet-povisit-tseni-na-peredovie-tehprotsessi-na-510-v-nachale-2027-goda
    📅 29.12.2026 19:43
    🏷️  Темы: ИИ
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153248/p2QqhVFP7dTRWfe.jpg?no-transform" width="120" />Тайваньский контрактный производите...
 
-5. Nvidia теряет хватку на рынке ИИ — Google готовится сравняться с ней по выпуску чипов уже в 2027-м
+8. Nvidia теряет хватку на рынке ИИ — Google готовится сравняться с ней по выпуску чипов уже в 2027-м
    🔗 https://3dnews.ru/1153246/nvidia-teryaet-hvatku-na-rinke-ii-google-gotovitsya-sravnyatsya-s-ney-po-vipusku-chipov-uge-v-2027m
    📅 29.12.2026 18:40
    🏷️  Темы: ИИ
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153246/Nvidia_Jensen_Huang_1500x1000.jpg?no-transform" width="120" />Позиции Nvidia на рын...
 
-6. Хакер похитил у Google код флагманских ИИ-моделей — Gemini 4 Hydrogen и Gemini 4 Carbon
+9. Хакер похитил у Google код флагманских ИИ-моделей — Gemini 4 Hydrogen и Gemini 4 Carbon
    🔗 https://3dnews.ru/1153238/haker-pohitil-u-google-kod-flagmanskih-iimodeley-gemini-4-hydrogen-i-gemini-4-carbon
    📅 29.12.2026 16:19
    🏷️  Темы: ИИ
    📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153238/hacker-kasia-derenda-unsplash.jpg?no-transform" width="120" />24 и 25 декабря 2026 ...
 
-7. Google предложила поуправлять энергосетью с помощью ИИ
-   🔗 https://servernews.ru/1153217
-   📅 29.12.2026 15:22
-   🏷️  Темы: ИИ
-   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153217/deepmind.png?no-transform" width="120" />Лаборатория Google DeepMind представила дв...
-
-8. GTA VI переписали на языке C без уровней трансляции — код «хаотичный», но компилируется на ПК
-   🔗 https://3dnews.ru/1153231/gta-vi-perepisali-na-yazike-c-bez-urovney-translyatsii-kod-haotichniy-no-kompiliruetsya-na-pk
-   📅 29.12.2026 12:25
-   🏷️  Темы: ИИ
-   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153231/gta.jpg?no-transform" width="120" />Независимый разработчик сделал значительный шаг...
-
-9. Безопасность на «скрепках и скотче»: экс-сотрудники OpenAI и Anthropic рассказали в суде, как компании игнорируют риски ИИ
-   🔗 https://3dnews.ru/1153218/bezopasnost-skrepkah-i-skotche-bivshie-sotrudniki-openai-i-anthropic-rasskazali-v-sude-kak-kompanii-ignoriruyut-riski-ii
-   📅 29.12.2026 09:36
-   🏷️  Темы: ИИ
-   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153218/openai.jpg?no-transform" width="120" />Исследователи в области ИИ на протяжении нес...
-
-10. Китайская видеокарта MTT S180 бросила вызов RTX 5080 — в одном из ИИ-тестов она оказалась в семь раз быстрее
-   🔗 https://3dnews.ru/1153216/kitayskaya-videokarta-mtt-s180-brosila-vizov-rtx-5080-v-odnom-iz-iitestov-ona-okazalas-v-sem-raz-bistree
-   📅 29.12.2026 09:19
-   🏷️  Темы: ИИ
-   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153216/Moore-Threads-MTT-S180-GPU.jpg?no-transform" width="120" />На конференции разработч...
-
-11. «Вы правы, можете остаться дома»: ИИ даёт опасные медицинские советы, если с ним поспорить
-   🔗 https://3dnews.ru/1153214/vi-pravi-mogete-ostatsya-doma-ii-dayot-opasnie-meditsinskie-soveti-esli-s-nim-posporit
-   📅 29.12.2026 08:16
-   🏷️  Темы: ИИ
-   📝 <img align="left" border="0" hspace="10" src="https://cdn.3dnews.ru/assets/external/illustrations/2026/12/29/1153214/doctor.jpg?no-transform" width="120" />Чат-боты с ИИ, которые при первом обращении ...
-
 
 ──────────────────────────────────────────────────────────────────────
-📰 CNEWS (11 статей)
+📰 CNEWS (9 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. Скидки на доступ к западным нейросетям могут указывать на продажу переписки пользователей для обучения ИИ
+1. Хакеры украли у Google код двух ИИ-моделей, заточенных на задачи кибербезопасности
+   🔗 https://www.cnews.ru/news/top/2026-12-30_u_krupnoj_it-kompanii_ukrali
+   📅 30.12.2026 08:24
+   🏷️  Темы: ИИ
+   📝 <p>Хакеры проникли на отдельный облачный стенд Google 24-25 декабря 2026 г., воспользовавшись уязвимостью, связанной с учетными данными сотрудника. Как сообщили представители Google, они успел скопиро...
+
+2. Предприятия начали переписывать зарубежное ПО с помощью ИИ
+   🔗 https://www.cnews.ru/news/line/2026-12-30_predpriyatiya_nachali_perepisyvat
+   📅 30.12.2026 08:16
+   🏷️  Темы: ИИ
+   📝 Российские промышленные компании все чаще выбирают не полную замену зарубежных систем, а их доработку, в том числе......
+
+3. Нижегородская область вошла в тройку регионов-лидеров ПФО по числу компаний, использующих ИИ
+   🔗 https://www.cnews.ru/news/line/2026-12-30_nizhegorodskaya_oblast_voshla
+   📅 30.12.2026 07:08
+   🏷️  Темы: ИИ
+   📝 MWS Cloud, входящая в МТС Web Services, подвела итоги исследования потребления сервисов искусственного интеллекта в регионах......
+
+4. Исследование Nodul: за 15 месяцев решение бизнес-задач с помощью ИИ подешевело в 10 раз
+   🔗 https://www.cnews.ru/news/line/2026-12-30_issledovanie_nodul_za_15_mesyatsev
+   📅 30.12.2026 07:06
+   🏷️  Темы: ИИ
+   📝 Российские компании могут в 10 раз сократить расходы на решение ряда задач с помощью искусственного интеллекта......
+
+5. Достать ножи: киберзащитники готовятся к новогодним атакам с применением ИИ-агентов
+   🔗 https://www.cnews.ru/news/line/2026-12-30_dostat_nozhi_kiberzashchitniki
+   📅 30.12.2026 06:07
+   🏷️  Темы: ИИ
+   📝 Для компаний, которые и во время зимних каникул не прекращают свой бизнес, предстоящие долгие выходные – тот период......
+
+6. Альянс в сфере ИИ запустил бесплатный курс для бизнеса по оценке эффективности ИИ
+   🔗 https://www.cnews.ru/news/line/2026-12-30_alyans_v_sfere_ii_zapustil
+   📅 30.12.2026 03:54
+   🏷️  Темы: ИИ
+   📝 Участники интерактивного курса научатся оценивать финансовый эффект ИИ-проектов, в том числе — до их внедрения. В......
+
+7. Скидки на доступ к западным нейросетям могут указывать на продажу переписки пользователей для обучения ИИ
    🔗 https://www.cnews.ru/news/line/2026-12-29_skidki_na_dostup_k_zapadnym
    📅 29.12.2026 14:57
    🏷️  Темы: ИИ
    📝 Китайские фермы, которые предлагают доступ к нейросетям на 50-95% дешевле официальных тарифов разработчиков, могут......
 
-2. Подмосковная компания разработала ИИ-инструмент для создания приложений в закрытых сетях
+8. Подмосковная компания разработала ИИ-инструмент для создания приложений в закрытых сетях
    🔗 https://www.cnews.ru/news/line/2026-12-29_podmoskovnaya_kompaniya_razrabotala
    📅 29.12.2026 14:36
    🏷️  Темы: ИИ
    📝 Резидент особой экономической зоны «Дубна» Московской области компания «Хоппер ИТ» планирует в начале 2027 г. запустить......
 
-3. Число изучающих искусственный интеллект по итогам 2026 года выросло в полтора раза
+9. Число изучающих искусственный интеллект по итогам 2026 года выросло в полтора раза
    🔗 https://www.cnews.ru/news/line/2026-12-29_chislo_izuchayushchih_iskusstvennyj
    📅 29.12.2026 14:01
    🏷️  Темы: искусственный интеллект
    📝 Рынок труда и компании продолжают перестраиваться с развитием искусственного интеллекта: от сотрудников ожидают......
 
-4. ГК «Солар»: Одна уязвимость в ИИ-коде может привести к серии взломов российских компаний в 2027 году
-   🔗 https://www.cnews.ru/news/line/2026-12-29_gk_solar_odna_uyazvimost
-   📅 29.12.2026 10:36
-   🏷️  Темы: ИИ
-   📝 В 2027 г. количество атак на цепочки поставок ПО (software supply chain attacks) продолжит расти, предупреждают эксперты центра......
 
-5. Сбербанк и НСПК тестируют оплату по биометрии с подтверждением возраста
-   🔗 https://www.cnews.ru/news/line/2026-12-29_sberbank_i_nspk_testiruyut
-   📅 29.12.2026 10:32
+──────────────────────────────────────────────────────────────────────
+📰 DIGITAL_RUSSIA (3 статей)
+──────────────────────────────────────────────────────────────────────
+
+1. В Хабаровском крае понизили налог по УСН для IT-компаний
+   🔗 https://d-russia.ru/v-habarovskom-krae-ponizili-nalog-po-usn-dlya-it-kompanij.html
+   📅 30.12.2026 12:48
    🏷️  Темы: Минцифры
-   📝 Сбербанк, Национальная система платежных карт (НСПК), Центр биометрических технологий (ЦБТ) и Минцифры России......
+   📝 <p>Губернатор Хабаровского края подписал краевой закон, который вводит пониженные ставки по упрощённой системе налогообложения (УСН) для аккредитованных IT-организаций, сообщает Минцифры региона. Став...
 
-6. «Диасофт» разработал ИИ-агента для аудита ИТ-систем страховых компаний на соответствие требованиям Банка России
-   🔗 https://www.cnews.ru/news/line/2026-12-29_diasoft_razrabotal_ii-agenta
-   📅 29.12.2026 10:17
-   🏷️  Темы: ИИ
-   📝 Страховой рынок работает в условиях постоянного обновления нормативной базы: федеральные законы, положения Банка......
-
-7. «Т-Технологии» купили контрольный пакет в одном из крупнейших провайдеров России
-   🔗 https://www.cnews.ru/news/top/2026-12-29_t-tehnologii_priobreli
-   📅 29.12.2026 10:12
-   🏷️  Темы: ИИ
-   📝 <p>«Т-Технологии» приобрели контрольный пакет в компании Selectel. Стоимость сделки составила 46,4 млрд руб. В 2027 г. ожидается рост выручки Selectel более чем на 50% на фоне роста спроса на облачные...
-
-8. Infinix представляет свой первый мини-ПК Mini X1 с поддержкой локального ИИ
-   🔗 https://www.cnews.ru/news/line/2026-12-29_infinix_predstavlyaet_svoj_pervyj
-   📅 29.12.2026 09:12
-   🏷️  Темы: ИИ
-   📝 Компания Infinix представляет Mini X1, свой первый мини-ПК. Компьютер размером с ладонь подходит для офисной работы и......
-
-9. Нейросервис chad представил AI-Canvas — пространство для командной и индивидуальной работы с нейросетями в привычном интерфейсе
-   🔗 https://www.cnews.ru/news/line/2026-12-29_nejroservis_chad_predstavil
-   📅 29.12.2026 08:02
-   🏷️  Темы: AI
-   📝 Нейросервис для работы и творчества chad представил AI-Canvas  — пространство, где можно собрать весь процесс создания......
-
-10. Университет «Иннополис» запатентовал ИИ-систему для диагностики рака желудка
-   🔗 https://www.cnews.ru/news/line/2026-12-29_universitet_innopolis
-   📅 29.12.2026 07:33
-   🏷️  Темы: ИИ
-   📝 Разработка Исследовательского центра в сфере искусственного интеллекта ИТ-вуза и Московского клинического научно-практического......
-
-11. Бизнес перестает бояться ИИ, но начинает ждать от него денег
-   🔗 https://www.cnews.ru/news/line/2026-12-29_biznes_perestaet_boyatsya
-   📅 29.12.2026 07:07
-   🏷️  Темы: искусственный интеллект, ИИ
-   📝 Искусственный интеллект все реже пугает бизнес юридическими рисками и все чаще заставляет считать деньги. Год......
-
-
-──────────────────────────────────────────────────────────────────────
-📰 DIGITAL_RUSSIA (2 статей)
-──────────────────────────────────────────────────────────────────────
-
-1. ИБ-эксперты предупредили об опасности уязвимостей в ИИ-коде
-   🔗 https://d-russia.ru/ib-eksperty-predupredili-ob-opasnosti-uyazvimostej-v-ii-kode.html
-   📅 29.12.2026 12:14
-   🏷️  Темы: ИИ
-   📝 <p>В 2027 году количество атак на цепочки поставок ПО (software supply chain attacks) продолжит расти, предупреждают эксперты центра исследования киберугроз ГК «Солар». Даже одна уязвимость в ИИ-коде ...
-
-2. Подписан закон о полномочиях Минцифры разрабатывать IT-системы для Следственного комитета РФ
-   🔗 https://d-russia.ru/podpisan-zakon-o-polnomochiyah-mintsifry-razrabatyvat-it-sistemy-dlya-sledstvennogo-komiteta-rf.html
-   📅 29.12.2026 11:23
+2. Сотовой связью по региональному проекту в 2026 году охвачены 24 населённых пункта Кировской области – правительство региона
+   🔗 https://d-russia.ru/sotovoj-svyazyu-po-regionalnomu-proektu-v-2026-godu-ohvacheny-24-naselyonnyh-punkta-kirovskoj-oblasti-pravitelstvo-regiona.html
+   📅 30.12.2026 10:19
    🏷️  Темы: Минцифры
-   📝 <p>Президент России подписал закон, согласно которому Минцифры может осуществлять создание для Следственного комитета информационных систем, информационно-телекоммуникационных сетей, инфраструктуры, о...
+   📝 <p>В рамках регионального проекта «Развитие инфраструктуры связи Кировской области» в 2026 году построены базовые станции сотовой голосовой связи и мобильного Интернета в 24 малых населённых пунктах р...
+
+3. Похищены исходные коды ИИ-модели Google
+   🔗 https://d-russia.ru/pohishheny-ishodnye-kody-ii-modeli-google.html
+   📅 30.12.2026 08:48
+   🏷️  Темы: ИИ
+   📝 <p>Неустановленный хакер проник в облачное тестовое пространство и похитил копии исходного кода ИИ-моделей Google &#8212; Gemini 4 Hydrogen и Gemini 4 Carbon, сообщило во вторник агентство Bloomberg. ...
 
 
 ──────────────────────────────────────────────────────────────────────
-📰 GOOGLE NEWS (20 статей)
+📰 GOOGLE NEWS (29 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - DW.com
+1. ПАО «Интер РАО» подтвердило ESG-рейтинг уровня «AA.esg» по итогам независимой оценки НРА - AKM.RU
+   🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUtja2taSk9Bc2NyN2dTSzFUdncyY3UwLWEtQ0Z0UWZZem5VOU03bXoyOEhZQXdXSjJIczh1clRXejd0dFU3TDdzSTNYMXNQa3RmOHUzNHF6Y1pQX0MzZlZFeExPQ3FWaUxlbkJhdHEzTUo3LUdBYnlzLW1fMDF4bG9SVkl6aDhCZzQ0RU8xU2dQdko1MlIwZl9MZFUyQ05CRmVqc2xlRWkteThLYUtiWEln?oc=5
+   📅 30.12.2026 12:56
+   🏷️  Темы: ESG
+   📝 <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUtja2taSk9Bc2NyN2dTSzFUdncyY3UwLWEtQ0Z0UWZZem5VOU03bXoyOEhZQXdXSjJIczh1clRXejd0dFU3TDdzSTNYMXNQa3RmOHUzNHF6Y1pQX0MzZlZFeExPQ3FWaUxlbkJhdH...
+
+2. Когда «покрытие» ESG отслаивается - Vietnam.vn
+   🔗 https://news.google.com/rss/articles/CBMiYEFVX3lxTE43S1dZMXR6WE0zT0VXVGY2YW1FTGlwNGgyeHRmTzZkUVk3bGlYT2VzOE1rajFyc3ZmQUxGa0JXTVc4LWtYNlk0NU9oQnhUZzJKNW5EdjExTFlHVWhISW16ZQ?oc=5
+   📅 30.12.2026 12:40
+   🏷️  Темы: ESG
+   📝 <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE43S1dZMXR6WE0zT0VXVGY2YW1FTGlwNGgyeHRmTzZkUVk3bGlYT2VzOE1rajFyc3ZmQUxGa0JXTVc4LWtYNlk0NU9oQnhUZzJKNW5EdjExTFlHVWhISW16ZQ?oc=5" target="_blan...
+
+3. Главы ведущих ИИ-компаний США выступят в Конгрессе по вопросам регулирования искусственного интеллекта - azərtac
+   🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkhrZDRnR1NVcDUwQTVFbk5yVTNvRmE3blpiU1o4VTJCUTYwX3RyMmRtOV9mazNzLUdLaWpISmV3dkxkR3Mxa1c1a2sxQzM2ekNBWE9GRTBkRkpGMUQtaHZvaWMtQjQ5a3k3akJYa3E3VEpWUTgyQnMtM1JuLTVzTTAyNE9RR2VBMXVXMW9QX2dnWF9JV3RuMUQ5Und0M0FQbm5rWkwxSFVNTGhzOVJPUWNZWXI1Qk9WWFFLYWRvMWkwaHBCLVg5RkFwa2p0bjV6WkZ3ZXhmYTJIZGVt?oc=5
+   📅 30.12.2026 12:23
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkhrZDRnR1NVcDUwQTVFbk5yVTNvRmE3blpiU1o4VTJCUTYwX3RyMmRtOV9mazNzLUdLaWpISmV3dkxkR3Mxa1c1a2sxQzM2ekNBWE9GRTBkRkpGMUQtaHZvaWMtQjQ5a3k3akJYa3...
+
+4. Австралийского писателя, который за 2026 год получил восемь литературных наград, обвинили в использовании ИИ - Meduza
+   🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDdnZVJTTldrMzhpbm1kTUtyR1VEVlRfRElWbWZ6RFVZalliajgtZE45Y2VkZkduM3gwMzROUnRYdUxHQWw2N2dVWTZaeTA2SnNGdHA1eFQyX0tpQ2YyeTVVMnFYQmxURWppSWdZbldrMTRCQW1id3JacC1xeVYtUVAzVVlqanU1dUVYVGtkblNWTjlxYUI0LUJfRnZ5c1hONEVJeEpFX3BBdXZudnFFUXZKZmFPUW9KY0dQUEdSS3M1QjRvd1JqQVRuQk05b3J6QkxVanFPWdIB3AFBVV95cUxPMU5GQk9BaVFVbjd6dXRXMWdfYU50c1BUemxremRCNDV6VUFxMDZVdklMLXI4ZU9acHNjZnk5RmRETmpucE9tampLQXNnYTk4WTRDVzdJS2JXNzR2M3FHU19kUUt2bHNlR2N0OS1xX3lnT3c3MXJKZ0h3aWl6dkRqQktfckhqbjVVUGdIZ0g0bnVUNldjOHNMUUQyZFdDa0ZFSk8wZS1QUmY5TjJwU243Rm9OcDZ1Vk1tMDB6OUVoeFdCWWRSSUlJNVBlMlBQT2JGeUYxdWh4TW1Wc1gx?oc=5
+   📅 30.12.2026 11:59
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDdnZVJTTldrMzhpbm1kTUtyR1VEVlRfRElWbWZ6RFVZalliajgtZE45Y2VkZkduM3gwMzROUnRYdUxHQWw2N2dVWTZaeTA2SnNGdHA1eFQyX0tpQ2YyeTVVMnFYQmxURWppSWdZbl...
+
+5. ИИ научат распознавать ранние признаки деменции по речи человека - GISMETEO.Новости
+   🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjhlaVBHSzFNRWNnazgyeEU2SlpPQUt0czU0cUtHdy1MTld0eFBvOVlRTE5LNVowU0Y5LXpmbzdXZ0NTY3hoVTZRMVhPWmJGenZXM21NRnUtelQxa3dpa0trZWlHTlMwRDl4YVJtR19RNEE1OHQ3MUxpa1ZpQWNqUHFvOE82V3pvTXdNTTFycVl2SF9YNWlQLWFqUXJuOFhuWThQZDdqTQ?oc=5
+   📅 30.12.2026 11:25
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjhlaVBHSzFNRWNnazgyeEU2SlpPQUt0czU0cUtHdy1MTld0eFBvOVlRTE5LNVowU0Y5LXpmbzdXZ0NTY3hoVTZRMVhPWmJGenZXM21NRnUtelQxa3dpa0trZWlHTlMwRDl4YVJtR1...
+
+6. Алиса AI возглавила рейтинг популярных ИИ-сервисов в России — в топ также вошли ChatGPT и DeepSeek - RB.RU
+   🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWN6UW1OVkllOHU3YlJIQnRFQnhHNVJSNUQ3Xzk4OV8xa25SbkVJU2FyajdsaTA4cnhCdW9QekgxRkZEZHBVc1JoQjF0c2RUVk5wa19MTnY1VDE1TVg5cGZ3ZGZNcC1VRTFkNGJqZmJEa1hFQTNaazJ1QWpIUkUyUFdLQ2Z1dEVHS3JOR0JUOThOSnNoQ0FMS3FXS3JZdXRqMER4RnhxVjFvNnZKUnhET1drdjNRYUNLd2Nr?oc=5
+   📅 30.12.2026 11:15
+   🏷️  Темы: AI, ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWN6UW1OVkllOHU3YlJIQnRFQnhHNVJSNUQ3Xzk4OV8xa25SbkVJU2FyajdsaTA4cnhCdW9QekgxRkZEZHBVc1JoQjF0c2RUVk5wa19MTnY1VDE1TVg5cGZ3ZGZNcC1VRTFkNGJqZm...
+
+7. С 2027 года школьников с 5 класса предложили учить работе с ИИ - Первое сентября
+   🔗 https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtX1duaENEakZxanlueXlKZWpRTV9qUFR6dHNIcFluUW5NeWxaeDlHY21ZM3hSOC1makxRek4zbFZ0R2ZXOEdQQVkyN0dYN3c?oc=5
+   📅 30.12.2026 11:02
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtX1duaENEakZxanlueXlKZWpRTV9qUFR6dHNIcFluUW5NeWxaeDlHY21ZM3hSOC1makxRek4zbFZ0R2ZXOEdQQVkyN0dYN3c?oc=5" target="_blank">С 2027 года школьник...
+
+8. Регулирование гостевых домов на всей территории России — проект закона - PPT.ru
+   🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2pwYWxVYnRpd1BoSTRuMk5WWXFsZXJhODhPS2xwdWwyZmZ1cVZwQnRvUWxiVjEzMnB0dy1HTldLb040ZmI0dEI1NmRNakpOSGRLM042bjJONG9KT2FwaUdkTXhqNkdLZmhJcHVlNjA4TlhYM3FqYzNwS0VDS0M3QjBKQkREQkE?oc=5
+   📅 30.12.2026 10:30
+   🏷️  Темы: регулирование
+   📝 <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2pwYWxVYnRpd1BoSTRuMk5WWXFsZXJhODhPS2xwdWwyZmZ1cVZwQnRvUWxiVjEzMnB0dy1HTldLb040ZmI0dEI1NmRNakpOSGRLM042bjJONG9KT2FwaUdkTXhqNkdLZmhJcHVlNj...
+
+9. Минстрой РФ и ДОМ.РФ подвели итоги работы Экспертной группы по ИИ в 2026 году - Ведомости
+   🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjVrUTBQNzRkSnZ2MGNSaUdwc1NUcjloS0dmdXFocWk4Wm5CVktqMjVHZHVyVEF5djZkX3BNTjJORVV3VTA3RmtUODJUZEJOMkhMZWFXdGZpMjZ6czJicU5WUVhvRnZmZUNQYzdmdF81WjY3SDI2OExFWUs5bEFsaDZEY3RmNlExQV94WTJGM2JVeHZkc2ljLXR3X3RvNVJmbFZfQkVKWXMxRFVQVDVuY3NKU2MzMER1M19DV0FVUjQ0azQwZkE?oc=5
+   📅 30.12.2026 10:20
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjVrUTBQNzRkSnZ2MGNSaUdwc1NUcjloS0dmdXFocWk4Wm5CVktqMjVHZHVyVEF5djZkX3BNTjJORVV3VTA3RmtUODJUZEJOMkhMZWFXdGZpMjZ6czJicU5WUVhvRnZmZUNQYzdmdF...
+
+10. «Физический ИИ» идёт на заводы и в города: следующий шаг автоматизации - Ведомости
+   🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRVJJRGZFWFlFV25fYndQdEctX05zeWpUcGM4MU9PUUVraVUtekpva1RoTU1LSDdrcjlvTDRkV2RhRUNNcWJSXzFpYThqYlFyWEJNb3VOWUNnTlhEeHBsMkZZSGxyYmpENDhyWXprRThyU1RsR19QYk0ycDhOSWJvTHc2X3Y4cl9QOTdOb29KZFdZSlV6eDhqdENBMlRHSjUyRC1JRDF1Tl9vZ0xKV0lkZm9FY001NVdibE53b3YwUFJ2MGs?oc=5
+   📅 30.12.2026 10:20
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRVJJRGZFWFlFV25fYndQdEctX05zeWpUcGM4MU9PUUVraVUtekpva1RoTU1LSDdrcjlvTDRkV2RhRUNNcWJSXzFpYThqYlFyWEJNb3VOWUNnTlhEeHBsMkZZSGxyYmpENDhyWXprRT...
+
+11. Хакеры украли у Google код двух ИИ-моделей, заточенных на задачи кибербезопасности - CNews.ru
+   🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTFB4bV9pTGY2ZngtdjJjQUFUX3Q5TE5tU2V5emFUdUt3WWdwdHRMY25FTndXNzJkWWFJNm9OVkduUGozcW42M1pEQzNLSmlxU1hlZzlOcUFWaG1IY3V1SEc1OHpwZzhIZ2ttNE95ekNYRmpHNTlPSWxjaw?oc=5
+   📅 30.12.2026 08:45
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFB4bV9pTGY2ZngtdjJjQUFUX3Q5TE5tU2V5emFUdUt3WWdwdHRMY25FTndXNzJkWWFJNm9OVkduUGozcW42M1pEQzNLSmlxU1hlZzlOcUFWaG1IY3V1SEc1OHpwZzhIZ2ttNE95ekNYRm...
+
+12. Хакер украл у Google код новых ИИ-моделей Gemini - Интерфакс
+   🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YZUViMDQ3cFp0d2doWER1LWFlWU9VdlhubWNaTTRrSllPWXAtQkpWbWxuYy1NU0lEd3BJYWNhNmsxRmNfNGdXNjdsS0l1M0500gFLQVVfeXFMTUMtZ3doS2xrNE9YZlJ0XzBCaV9ZRjNLRnFsM1dMODh0ZHpIWWJIUm0zUXV4YW1RUHlxWS1iMWxwTS1XMnAyRlNKa3Fr?oc=5
+   📅 30.12.2026 08:45
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YZUViMDQ3cFp0d2doWER1LWFlWU9VdlhubWNaTTRrSllPWXAtQkpWbWxuYy1NU0lEd3BJYWNhNmsxRmNfNGdXNjdsS0l1M0500gFLQVVfeXFMTUMtZ3doS2xrNE9YZlJ0XzBCaV9ZRj...
+
+13. Хакер похитил у Google код двух ИИ-моделей Gemini 4 - Хакер
+   🔗 https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DaDE4UnpObW9pTDYyMFA5Y240ZjB6ZVRndi10dGdBVFY5SUZGTWpTVzZnblJLcjJiTzA0WDhjWkNsZlBfT09JSkhMZ29RU1F5U1NsTw?oc=5
+   📅 30.12.2026 08:30
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DaDE4UnpObW9pTDYyMFA5Y240ZjB6ZVRndi10dGdBVFY5SUZGTWpTVzZnblJLcjJiTzA0WDhjWkNsZlBfT09JSkhMZ29RU1F5U1NsTw?oc=5" target="_blank">Хакер похитил...
+
+14. США против китайского ИИ - Финам
+   🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTZlZWs5b1hQYlU0aG41TU1LLW1ScEV0bHJaa1VRODFsY2J4d0xTZXRFUk1fSy1zelY0V3dZQ3NFc1dGTGZOSWNSVFM3aHp3MGIzVE5uTzF0aEJGQnBCbFF1MlFMdE9BTklUNnRWNlBFY2ZXTGoyR0Q5MUpNaUxyTnB2US03UQ?oc=5
+   📅 30.12.2026 07:56
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTZlZWs5b1hQYlU0aG41TU1LLW1ScEV0bHJaa1VRODFsY2J4d0xTZXRFUk1fSy1zelY0V3dZQ3NFc1dGTGZOSWNSVFM3aHp3MGIzVE5uTzF0aEJGQnBCbFF1MlFMdE9BTklUNnRWNl...
+
+15. Google сообщила о похищении хакером кода двух моделей ИИ Gemini - Euronews.com
+   🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVRFb0lkd3c0aWtnUGdMRWR1YkkwWFEzWWRnWXFiMjU0Q2VNczRnbGpiQmlfcG91SmNlWWRHM2s2SGdwOHZCR2FfWUJFdGlrNGF6azYxenlKWnMtYmJuRWY0SC1iZVZQT0NMaDdiVXAtbklTQ25yTklFNTViNDZCeEo1Y0FyY3hURTJzZnB6MmpEWGxicUg3c1A2WXAyUFBPU1d1M05ZOTA?oc=5
+   📅 30.12.2026 07:39
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVRFb0lkd3c0aWtnUGdMRWR1YkkwWFEzWWRnWXFiMjU0Q2VNczRnbGpiQmlfcG91SmNlWWRHM2s2SGdwOHZCR2FfWUJFdGlrNGF6azYxenlKWnMtYmJuRWY0SC1iZVZQT0NMaDdiVX...
+
+16. «Эксперт РА» повысил рейтинг устойчивого развития Сбербанка до ESG-ААА - InvestFuture
+   🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxOSS0zeVJFNjhKV1Y0SUxMTVk0dGFCSV8temFUc0pGMHpCWDZPWWxDODNtODdJdWtsVHoxR0YyaUlKR1lPUnI0aDVuMVpzU0VKMWJDbk5ha0NZU3lKelROUThsQUxWNko1V0VXS3lwYVpxOEdiOF9OeTZUT0RZNFVXb09GNWlwaTR4ZEN0N2xrM3hBQVFTV3k4X3ZDcHZ3dVJVbk9rNWhIdEsydFYtVXlTRW1R?oc=5
+   📅 30.12.2026 07:25
+   🏷️  Темы: ESG
+   📝 <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOSS0zeVJFNjhKV1Y0SUxMTVk0dGFCSV8temFUc0pGMHpCWDZPWWxDODNtODdJdWtsVHoxR0YyaUlKR1lPUnI0aDVuMVpzU0VKMWJDbk5ha0NZU3lKelROUThsQUxWNko1V0VXS3lwYV...
+
+17. Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon - DW.com
    🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5
-   📅 29.12.2026 20:05
+   📅 30.12.2026 07:13
    🏷️  Темы: ИИ
    📝 <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaV...
 
-2. Командующий украинскими беспилотными силами предупредил о риске потери контроля над оружием из-за ИИ - The Insider
-   🔗 https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5
-   📅 29.12.2026 18:59
-   🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9VN0R1QS1mODhlVm9aSTU0LUZNNGF6S3g4MzllSEF5eEdTdFR0eDI0RVZoaV90NXlIeUs4cTRMVlNFdEk?oc=5" target="_blank">Командующий украинскими беспилотными...
+18. «Эксперт РА» подтвердил ESG-рейтинг «ИНК-Капитала» на уровне ESG-A- - InvestFuture
+   🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUxDekw3TDZBbFBCTXZKUWZKbnJKRnhkRjEtaTBtTWt5MlRvUnlMNElxQ2FTU3VSVTZWcGhPSVdmLWRZZE5ZVnJKZzhUdkwxRDFXY3JuYThBZFFYX3BZTDNFakU2U0FyenM2Q0gxaW14eVpWODd5MG91My1Kcm9kZnh0Q1dzTDJjNjZlQWFrU3pPOXNIaFdYZWV4N1dSYklpelBuMkFXMGc?oc=5
+   📅 30.12.2026 07:11
+   🏷️  Темы: ESG
+   📝 <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUxDekw3TDZBbFBCTXZKUWZKbnJKRnhkRjEtaTBtTWt5MlRvUnlMNElxQ2FTU3VSVTZWcGhPSVdmLWRZZE5ZVnJKZzhUdkwxRDFXY3JuYThBZFFYX3BZTDNFakU2U0FyenM2Q0gxaW...
 
-3. Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода
+19. Регулирование пивоварения: переход к Минсельхозу и господдержка - Logistics.ru
+   🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVhnTnZsOFJCQnNpZ1MyS3Bod3JhZGhfNmppeFBVY3ExbFpBLTNZZGd3RGRpbHVaVktkR0dRSmhYUGZEMnRtZzJtcXkzX2l4VWNETmxTckxOYWVFY29SWHVuWjZ6U3Q1dl9PRVhRTFNwUHg4eTNhWGtZTXZEWnZhRkZfRkFCN2ctRzAtaWt2Z0pHOGVBalUtd0RldEt6cWtwaXJiWkNka3hUdlRMMXNUR3kzVHAzRzA?oc=5
+   📅 30.12.2026 06:11
+   🏷️  Темы: регулирование
+   📝 <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVhnTnZsOFJCQnNpZ1MyS3Bod3JhZGhfNmppeFBVY3ExbFpBLTNZZGd3RGRpbHVaVktkR0dRSmhYUGZEMnRtZzJtcXkzX2l4VWNETmxTckxOYWVFY29SWHVuWjZ6U3Q1dl9PRVhRTF...
+
+20. Путин подписал закон, ужесточающий регулирование охранной деятельности - Панорама Башкортостана
+   🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEhRbE5NbWRvRDRIVFdTR1hwRnE4dEQ2OFQ4dU9YWkJvZDh2QXIyUmxxSkh2aU1RUzNXa1VCTVhreUR3T2d1SUl4WUt4ekNZU0JKbHNHWnVkX29TVWRibnpRenJqaXVhNGxNM3FnNXh0UTlJVUJCeFR4clRtX1Qwb2sxVlJlR2U3S25nY01YcDBNS2ZrVkJvUVY2bG1FZ2RNN20yU3haMU5IVjRPbktXaDR6OG5PdmdXejlRTlMzVzNTNEo0b1NF?oc=5
+   📅 30.12.2026 04:31
+   🏷️  Темы: регулирование
+   📝 <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEhRbE5NbWRvRDRIVFdTR1hwRnE4dEQ2OFQ4dU9YWkJvZDh2QXIyUmxxSkh2aU1RUzNXa1VCTVhreUR3T2d1SUl4WUt4ekNZU0JKbHNHWnVkX29TVWRibnpRenJqaXVhNGxNM3FnNX...
+
+21. Как должны реагировать компании, придерживающиеся принципов ESG, когда НДС вернется к 10%? - Vietnam.vn
+   🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0FLQlJXM3JsX09feDQ2YjJVZnpfemRCVXVNSlVBUzVtaUVjdXhkZnpfbEFkWDNlMlJDTzNRdnhjYmlKbUxuSDlGR2ZzSFROVmpHZUJGV0ZkdXhlOVBkYS04aWV0QThJaW9jc3VWajE4bTR0UHdHUVlnU0o4WDMyRXVR?oc=5
+   📅 30.12.2026 00:34
+   🏷️  Темы: ESG
+   📝 <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0FLQlJXM3JsX09feDQ2YjJVZnpfemRCVXVNSlVBUzVtaUVjdXhkZnpfbEFkWDNlMlJDTzNRdnhjYmlKbUxuSDlGR2ZzSFROVmpHZUJGV0ZkdXhlOVBkYS04aWV0QThJaW9jc3VWaj...
+
+22. Хакеры похитили исходный код моделей ИИ Gemini - Радио Свобода
    🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5
    📅 29.12.2026 18:52
    🏷️  Темы: ИИ
    📝 <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOW...
 
-4. ИИ научился выявлять скрытое воспаление сердца по стандартным КТ-сканам - Сноб
-   🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPZmVQRXl2cERGdXNQcVNDTnlXNkhaYWNkVG9wYTlhVG1UMXA4V0czWkdRM1hnOTdsSGVwLVJkckRVNllTeGduUUpiaG1SdzNBVEJDR2J0eDY3Y09HYkFZUkx0N2V4NVFtWFNpMmx5dU9aRDR5OV83RFVpRmVQanFNYUF6c0dXRlBpT3BMUE00dkx5YWpJNlhqUC1NbUMzd9IBQkFVX3lxTE8xX1pWcGVfY0dXM2UyR0Q3RHVEZHItd0F4Z2F6aURfT1plVktpVmJiQUI0eXdsNkdIRW4wdlhVWGJIZw?oc=5
-   📅 29.12.2026 18:04
-   🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPZmVQRXl2cERGdXNQcVNDTnlXNkhaYWNkVG9wYTlhVG1UMXA4V0czWkdRM1hnOTdsSGVwLVJkckRVNllTeGduUUpiaG1SdzNBVEJDR2J0eDY3Y09HYkFZUkx0N2V4NVFtWFNpMmx5dU...
-
-5. Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza
+23. Хакер похитил у Google код двух ИИ-моделей Gemini. Такого раньше не случалось - Meduza
    🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NVBuZ1c3OVJoM0dfSnVjWF9WbllIWEdJTkEwdWtic2FlUmNZckhvTS1pTDdfT0NNR1FpSC1mTVhndkVvdDFrMm1N0gG0AUFVX3lxTE5ORURxRDdzenJCN2gtYV9Kc21IZ0FwSUEwSWpPdXBnRXkyYWpBd2t4UHdIVG1EOEhqT0Z0R0h5WjNzcFVkNnA4NGN3aFQzLWs4ZTF0bWk5UGk2QjB2YUtwaV9uUWlCRkk2bGNhTW9mcmdVQVdwckRjVlFlZ1NTNVdaLVZ0S1F2aE9ZS05SdVdHV1FiSDEwMzBCRlpNSUwtaTh2LThwQmZoUVMtbWcwVWZnTk9HcQ?oc=5
    📅 29.12.2026 18:03
    🏷️  Темы: ИИ
    📝 <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2ZsRWRHUHBEYUdSWTZ5ckxmS2JoRHlnOGUzOTNjdlpwNkVhV0d4NXh5dF9VSkp3S0M0cTRraDJsT04tSnRUZWNPWENTU1FRM3hMV0ZIRVA2STJhMUtzYTVHTmoyN2hyalZpdTV0NV...
 
-6. Евросоюз обновит регулирование табака - Грузия Online
-   🔗 https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CUHZqcW5pR21lNU9xVGdHVnBzeWtJXzdOUEhfZGRvU29rcFRaY2ttaG05ZGJ5QzJPWWdRbWRpcC0xY29NT1VnQWg2SDctYWc?oc=5
-   📅 29.12.2026 17:18
-   🏷️  Темы: регулирование
-   📝 <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CUHZqcW5pR21lNU9xVGdHVnBzeWtJXzdOUEhfZGRvU29rcFRaY2ttaG05ZGJ5QzJPWWdRbWRpcC0xY29NT1VnQWg2SDctYWc?oc=5" target="_blank">Евросоюз обновит рег...
-
-7. Google сообщила о похищении хакером программного кода ИИ-модели Gemini - Интерфакс
-   🔗 https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ50gFLQVVfeXFMTkRqQjlrNEhyckZfaFA0YVduOG5CcmdLUXAyTWx1R3RoSTJaZVJIaWU3dmw5RndpMDZJUnBaNnhnSDVVRS1SdEd0ejhn?oc=5
-   📅 29.12.2026 16:02
+24. «Не все шагнут с нами в Новый год…» Ягудин репостнул ИИ-видео в память о Тарасовой - https://www.championat.ru/
+   🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmI2VUdGN1hKWnFiY0RWWVhyTjJodHdPZ1VNVmpiMmQ4RmpZWEhNY0l5NVUzS0Q2WnVOalV2UHBUZmhCeW1GU0g0VUhzck91Y1I4V05sUnNlVkoxUDVxMDF2eTJxRjlyQmVpeXdrTVdMSGJQeVFvZFpvdDJ1ZEI0NHNtUjliOWVnMFRWUER4aXJwQ3ZfWTM0dDd6cHBtUkI0d3dsVVlFdVNJSkZ0NGF4QS1HTTVjc0loT3ZLdU5sVjdtRE5jSGNqd2c4VXNqRFFadUVvei1R?oc=5
+   📅 29.12.2026 15:41
    🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQjhFR01tVXk5LXFtUmd0U3dtQW9xN081WDlnZlhiSHRvRUtMclZaVVVMSDJxdXZvVVhBclNmYkVuU1lOMnZ6RlA4bFhibGJ50gFLQVVfeXFMTkRqQjlrNEhyckZfaFA0YVduOG5Ccm...
+   📝 <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmI2VUdGN1hKWnFiY0RWWVhyTjJodHdPZ1VNVmpiMmQ4RmpZWEhNY0l5NVUzS0Q2WnVOalV2UHBUZmhCeW1GU0g0VUhzck91Y1I4V05sUnNlVkoxUDVxMDF2eTJxRjlyQmVpeXdrTV...
 
-8. В Mistral AI сообщают о взломе и просят пользователей сменить учетные данные - Хакер
-   🔗 https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xcE4tWnI0Rk12dVBMMDlyNUdsdWN3ZVJ3UG1iZW1aM2RRUkl4OXNHYzhkTC1CM3UtU3d4ZHJfYm5UdTNwdzM2X1huNWNzOTRGSi1TaFlfSQ?oc=5
-   📅 29.12.2026 15:30
-   🏷️  Темы: AI
-   📝 <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xcE4tWnI0Rk12dVBMMDlyNUdsdWN3ZVJ3UG1iZW1aM2RRUkl4OXNHYzhkTC1CM3UtU3d4ZHJfYm5UdTNwdzM2X1huNWNzOTRGSi1TaFlfSQ?oc=5" target="_blank">В Mistral...
+25. Регулирование пивоваренной отрасли перешло к Минсельхозу - shoppers.media
+   🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmh1VGp2ZlpPYTMxc3V6MU9ta3VoWlR1N1k0bWlHclllRjNmTTd6c21DeTR6M3h0UkZTcHE2RGxaYU1hNTJrMGZoT0tfeGpiLUNpVGRFVUJSR2pMSGFqdEczTzNsR081V0xiRTB6bEJIcTZoQ3FqVkpTZEpNWVJMYVVWMFlTN2d6dnR2NFVxb0U2Mms?oc=5
+   📅 29.12.2026 15:34
+   🏷️  Темы: регулирование
+   📝 <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmh1VGp2ZlpPYTMxc3V6MU9ta3VoWlR1N1k0bWlHclllRjNmTTd6c21DeTR6M3h0UkZTcHE2RGxaYU1hNTJrMGZoT0tfeGpiLUNpVGRFVUJSR2pMSGFqdEczTzNsR081V0xiRTB6bE...
 
-9. Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram - Хабр
+26. Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram - Хабр
    🔗 https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FQ2xhZVNVRDc3LVV1NDJ5ZEF1TGphVVJrOWREcVgtRWdpdlBrdlEzWjU0TzBqSEZiY05OTUM3SUUtcmlFTkRGbmVabWhyZw?oc=5
    📅 29.12.2026 14:53
    🏷️  Темы: ИИ
    📝 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FQ2xhZVNVRDc3LVV1NDJ5ZEF1TGphVVJrOWREcVgtRWdpdlBrdlEzWjU0TzBqSEZiY05OTUM3SUUtcmlFTkRGbmVabWhyZw?oc=5" target="_blank">Я поселил ИИ-агента в...
 
-10. Как ИИ меняет мировую политику: от чат-ботов у власти до военных алгоритмов - Эксперт
+27. Microsoft: ИИ-агенты работают лучше и почти вдвое дешевле, если из команды убрать «начальника - dev.by
+   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUxhWUtKZFRxX0Z6WjFqZC1lcTNwd3UwYTNfSml4RWh1eDJNUzBtSjR2RWZQX1huMGg5Zy1Xa3FTeE5MZnVsb2R5bDhJRE9KUDFHeE1OMzFIcFctN3BwMVZvcllUYWlPNGFJSDJ5NURfWVFCZGc3eXpsemUzeG5UNS1KOTcwVzAzWGJEaFZRRDJFTlRnZHBxZUJwWUZZUEgwbGtDWlJaZ0F5SXFuSFI2MVo0aENWdw?oc=5
+   📅 29.12.2026 14:53
+   🏷️  Темы: ИИ
+   📝 <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUxhWUtKZFRxX0Z6WjFqZC1lcTNwd3UwYTNfSml4RWh1eDJNUzBtSjR2RWZQX1huMGg5Zy1Xa3FTeE5MZnVsb2R5bDhJRE9KUDFHeE1OMzFIcFctN3BwMVZvcllUYWlPNGFJSDJ5NU...
+
+28. Как ИИ меняет мировую политику: от чат-ботов у власти до военных алгоритмов - Эксперт
    🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTFAxQWsyRUZLSUxsNmhpM1VXY3dUblVrRmRIRG0ybzMzVTY3Vnk1OE83alYzX05xck82WXczTDhoMDlvOVhaejRqU0hsOUhYM0kyeVI4U3VCUTZ5UmQyRmFTbEZtRWVDbFFHUG5PejAxRHMwWC1NR2c?oc=5
    📅 29.12.2026 13:27
    🏷️  Темы: ИИ
    📝 <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFAxQWsyRUZLSUxsNmhpM1VXY3dUblVrRmRIRG0ybzMzVTY3Vnk1OE83alYzX05xck82WXczTDhoMDlvOVhaejRqU0hsOUhYM0kyeVI4U3VCUTZ5UmQyRmFTbEZtRWVDbFFHUG5PejAxRH...
 
-11. «Эксперт РА» подтвердил рейтинг устойчивого развития Эн+ на уровне ESG-AA - InvestFuture
+29. «Эксперт РА» подтвердил рейтинг устойчивого развития Эн+ на уровне ESG-AA - InvestFuture
    🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHlSQmdBN2hqbnh3Z2I4dnIzeG1Tbi1wSnA4WG84SmFiWlpTel9TSm56eGFiSHVDbElpY0RlampzaVE0ZTZneV9IQ1pUVG1MSkE1OHRkaTRzNjFad0dpcDNDbHd0eUMxQnpCTjV2akFkbzlGaWcwY1FVWXo1N3JVTHViWVdBd0FLcktYaGJzY05oV2tKcHpmWVNfZUFMdk1PVGNIN1ZMOEpob0dvdTM5LU51REo?oc=5
    📅 29.12.2026 13:14
    🏷️  Темы: ESG
    📝 <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHlSQmdBN2hqbnh3Z2I4dnIzeG1Tbi1wSnA4WG84SmFiWlpTel9TSm56eGFiSHVDbElpY0RlampzaVE0ZTZneV9IQ1pUVG1MSkE1OHRkaTRzNjFad0dpcDNDbHd0eUMxQnpCTjV2ak...
 
-12. ИИ может изменить Голливуд в 2027 году: актёры, производство, награды - Euronews.com
-   🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ002ajhXOWpzUnFXeGJwb0phT0ZMU0k4UTMySFIwVkE1Z1g0MnhMcGFTcUVGaGgxTUc3TjlxS3VuZjFELXN4OURHdURPeEpuU19TZnlEVTN2dEtZS21NckpZa0oxWjI3ZU9TaktIYnotYWVxc0JQS08wYml2b3JpSjE5OFh4TmIxTlY0OGJ5Z2NyOEhKYkxEUnYybFVGbTN0UWc1bnlZd3A1bE5XWnB3YzhUZXRxRFBsVEhvVmZ2ampXdUU?oc=5
-   📅 29.12.2026 12:42
-   🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ002ajhXOWpzUnFXeGJwb0phT0ZMU0k4UTMySFIwVkE1Z1g0MnhMcGFTcUVGaGgxTUc3TjlxS3VuZjFELXN4OURHdURPeEpuU19TZnlEVTN2dEtZS21NckpZa0oxWjI3ZU9TaktIYn...
-
-13. Инарктика получила рейтинг устойчивого развития ESG-A- от «Эксперт РА» - Smart-Lab
-   🔗 https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HMXV0dVdPR3ktNUdSSTN6NzBYQ1RWcEtjV0YtQURtN0pTRFNUVVo5SzBFZURONHV0bURhTkI2bWpPb0I0RFp6SlZGbVR0Zw?oc=5
-   📅 29.12.2026 11:23
-   🏷️  Темы: ESG
-   📝 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HMXV0dVdPR3ktNUdSSTN6NzBYQ1RWcEtjV0YtQURtN0pTRFNUVVo5SzBFZURONHV0bURhTkI2bWpPb0I0RFp6SlZGbVR0Zw?oc=5" target="_blank">Инарктика получила ре...
-
-14. «Эксперт РА» присвоил «ИНАРКТИКЕ» рейтинг устойчивого развития ESG-A- - InvestFuture
-   🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkxDdzI3S3N3ZjVPdThoRXpnVjM4bkRhLTB5VlJJMmcxTWFUb1ZwTWNaTVVaTkNSZzUyQktwaEpXNTQ0N2RRWVNLMG5yRnZ3RXM5TnJIS1hEakNjVHk1MFpMYzl5eUdSZG5Rdk14azhHNC1wS0hDRU5iM015QVluNzMyTHlsSkJlVlRWcWN5cTBWTGdleTJvd0pNb0Nmd09wUklEczhuSVRod05UeFE?oc=5
-   📅 29.12.2026 11:13
-   🏷️  Темы: ESG
-   📝 <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkxDdzI3S3N3ZjVPdThoRXpnVjM4bkRhLTB5VlJJMmcxTWFUb1ZwTWNaTVVaTkNSZzUyQktwaEpXNTQ0N2RRWVNLMG5yRnZ3RXM5TnJIS1hEakNjVHk1MFpMYzl5eUdSZG5Rdk14az...
-
-15. Почему мир хочет притормозить развитие ИИ - Т—Ж
-   🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE90R3FnT3l4cEhYZjJlRWNVRzVBYVdBRlhhVlV1cXdMd3l4RTc1QmxOVXU3UUxZdXRCRWg0c094SzdVRkp1N3VJSnV6M29LRWlub0o5bkFxTG5KSzU3dzNJTktDWFR4WWgwYXk0?oc=5
-   📅 29.12.2026 10:00
-   🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE90R3FnT3l4cEhYZjJlRWNVRzVBYVdBRlhhVlV1cXdMd3l4RTc1QmxOVXU3UUxZdXRCRWg0c094SzdVRkp1N3VJSnV6M29LRWlub0o5bkFxTG5KSzU3dzNJTktDWFR4WWgwYXk0?oc=5"...
-
-16. «Эксперт РА» повысил ESG-рейтинг «Национального НПФ» до ESG-A- - InvestFuture
-   🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3dacEU2OXNfM1NabE1ZdU94ZEw5VzJBZEQ5a3g4b1NUNlhqMEx2aTVQbzRzeWVFM05uNnRwTHMyblhyQkpad2djTzdBMERtdWdwU243U2dQNDhOemFnaWRCa1BBUFdPUE9WTXN5VkFHTWdJU29hUEtybGJVSmtTMnJuR2tTb0xIMTNyc2dhVTk0WktDRng2YndWaXpFRW5yR0E?oc=5
-   📅 29.12.2026 09:57
-   🏷️  Темы: ESG
-   📝 <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3dacEU2OXNfM1NabE1ZdU94ZEw5VzJBZEQ5a3g4b1NUNlhqMEx2aTVQbzRzeWVFM05uNnRwTHMyblhyQkpad2djTzdBMERtdWdwU243U2dQNDhOemFnaWRCa1BBUFdPUE9WTXN5Vk...
-
-17. Техническое регулирование ЕАЭС в 2026 году: новые требования к товарам и устранение торговых барьеров - TKS.RU
-   🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYklka2VaZWRDQW5xRHBPQW9nbnJFbzhxTmlsRnNrRnF3c3BGdmg5b3lQVGc0eFFQQ2Ixcm5lTXRaV3VOdFRYOF9WdmY3LUpYcTRKLUdrY1Y0YWdXYWRaeTcwRVlLODkyNzN4VUV4OU9ObWNUcWVfdVVIUTkyMl9QRURtMGZQVDkyQWxMQ0lKMmg1SHN2aHNSN0VsLU9YV0daNW00OGJvLTBsUVQzQzV5Z2pjZ1RyN1FSNmwxSEZqRnhHM2NuVmk5UjZwUm1SS1pPeGJCZ05JVW1vQkUwMXhmZXJtWkZzQQ?oc=5
-   📅 29.12.2026 09:45
-   🏷️  Темы: регулирование
-   📝 <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYklka2VaZWRDQW5xRHBPQW9nbnJFbzhxTmlsRnNrRnF3c3BGdmg5b3lQVGc0eFFQQ2Ixcm5lTXRaV3VOdFRYOF9WdmY3LUpYcTRKLUdrY1Y0YWdXYWRaeTcwRVlLODkyNzN4VUV4OU...
-
-18. Безопасность на «скрепках и скотче»: экс-сотрудники OpenAI и Anthropic рассказали в суде, как компании игнорируют риски ИИ - 3DNews
-   🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXlPelQwdjdSV2pqWEh0cVA2TUdYUVZmbVplZzZUeTVRbmpWc29CSU51UlVrSDdxNDRwSFV1QW5ZalJvREhQenlEMHB5QWdNTTR3bUdVR3dTOElPZnZHM2pJcS1ZVFh4bDRIZk9uRkRZTDVQMlkzbDFDd3EyWFZnT3JBQjMtOUkxRmxFWm9zSjZDa3pEc0FWTkFHenRoc01SWlpITFlGT0E5d1JicHRBZUVsek5ScV9Kd0MxaWc4cHZ2blN1TC1ZX09JSkN5bGpyS1BzaGYzRHltWFB0MzNv0gHkAUFVX3lxTFB5a01ZaHZNM3hqWEEydzh6aGFMcUJ2bU5TeHl4a2hBWHpkMGlDYVJONW55MGh6MWsxd09MMURMVmxqbGVmOHNqQkc0SkFreWtqZ0Y5OGRuMGJaVWNNZGpheDlQbHIyNDRER2h4UjhqWU5jd3RzSWdxQXkyTDVSdGZkdlVNczcyOW5sYXRobTR2YXZDdEh6Z3JwTE54c3FKNmZiTXhwMUR4eXdYdGk5UVZ4cDRIMFFFekxBdGRjNGdlX2dJOW0wM3dlMmRWVTJVSDVQODU1MUpTZHlBTmo2bFNYelVERA?oc=5
-   📅 29.12.2026 09:36
-   🏷️  Темы: ИИ
-   📝 <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxObXlPelQwdjdSV2pqWEh0cVA2TUdYUVZmbVplZzZUeTVRbmpWc29CSU51UlVrSDdxNDRwSFV1QW5ZalJvREhQenlEMHB5QWdNTTR3bUdVR3dTOElPZnZHM2pJcS1ZVFh4bDRIZk9uRk...
-
-19. Европа смягчает ESG-требования: почему украинскому бизнесу рано радоваться победе - ФОКУС
-   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXpDZUpUNnlRLVJ3cUR2S3JDVmJEWnpWSl9oWHc3eFplYVdXN0gtMWg2d2VMN2tQQ091dkw5Zk5zY0FOb2JXbkhscl9nTThKazhRRXZ3ZmIwWHViZEU5UjJRNklDcHY2Qjg0NDlRbXdxaFp4T0VBYnh0NnU1MUxGbDBmWDlUT2ROTHRELVFpY2VMSkotNGdreUttcnN3OFczWFZ4dGRMS20tc202X1dXX29hRU02OUNP0gG-AUFVX3lxTE5wemdfeVduMFdDR0FHMTVDVmdsa3ZqOGZNXzhHbGFJRjZNX2FvRXBYMGRXamlhVlc3Q2wtMExsckVadjAyZjFGbFNOYlF3cUZwU0tEc3VKNzlzY0NudkZNNDB0VUtaaEVEYXl1WnVkMVQ1b1d3R1NJZy1UN2VYRzNPOFpXQ2MzckxkN05nN0VvZVFYbXE3MnpNV3RhOFdWN3NYWkhDNGV5Yk82elk2SWNxMTVQclkzd0ZvaVFOVEE?oc=5
-   📅 29.12.2026 08:53
-   🏷️  Темы: ESG
-   📝 <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXpDZUpUNnlRLVJ3cUR2S3JDVmJEWnpWSl9oWHc3eFplYVdXN0gtMWg2d2VMN2tQQ091dkw5Zk5zY0FOb2JXbkhscl9nTThKazhRRXZ3ZmIwWHViZEU5UjJRNklDcHY2Qjg0NDlRbX...
-
-20. НОВИКОМ впервые получил ESG-рейтинг от АКРА на уровне АА - Forbes.ru
-   🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWtBN2s5UVdLeG1ERV81R3RjZVBmMG1wRmRPZXVSQ3poU2hySC1XeXJSR2gwaDFYYXFuQkpOdUkwZl90eFVyT2l4YUotYzluMm9SdGlWNjJWTDhLX2FzOHBCbjF5OXk2VkdqRjVOQ1k0Q2F3OU4wVWhVZDdCc0taTG5MbjBHZGIwcWtPRGhIaDJlMTl4amczdm15WU0tN2ZHeW1JWQ?oc=5
-   📅 29.12.2026 08:07
-   🏷️  Темы: ESG
-   📝 <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWtBN2s5UVdLeG1ERV81R3RjZVBmMG1wRmRPZXVSQ3poU2hySC1XeXJSR2gwaDFYYXFuQkpOdUkwZl90eFVyT2l4YUotYzluMm9SdGlWNjJWTDhLX2FzOHBCbjF5OXk2VkdqRjVOQ1...
-
 
 ──────────────────────────────────────────────────────────────────────
-📰 HABR_AI (24 статей)
+📰 HABR_AI (27 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик
-   🔗 https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 23:06
+1. Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней
+   🔗 https://habr.com/ru/companies/sberbank/articles/1126676/?utm_campaign=1126676&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 13:10
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/c4/93/0a/c4930ad9004c10d17ff80e3997b873dd.PNG" /><p>После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить т...
+   📝 <p>Привет, Хабр! Мы — команда СберМедИИ (входит в индустрию здоровья Сбера). Разрабатываем мультиагентную ИИ-систему для медицины: в ней объединены 12 навыков для пациентов, врачей и организаторов здр...
 
-2. Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3)
-   🔗 https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 19:39
-   🏷️  Темы: AI
-   📝 <img src="https://habrastorage.org/extt/49/77/82/497782f5530b9d40a5c899b8ac7969d9.png" /><p>В первых двух частях цикла я оживлял пару серверных ускорителей AMD Instinct MI50 16 ГБ: в <a href="https://...
-
-3. Итоги 2026 года в ИИ
-   🔗 https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 18:13
+2. 30 фактов об ИИ в уходящем 2026-м, с которыми нам придётся жить
+   🔗 https://habr.com/ru/companies/ods/articles/1127084/?utm_campaign=1127084&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 13:08
    🏷️  Темы: ИИ
-   📝 <p>2026 год, безусловно, можно считать прорывным в сфере ИИ. Мы получили в свое распоряжение модели, которые могут работать часами и помогать в решении сложнейших задач с переднего края науки. Ниже по...
+   📝 <img src="https://habrastorage.org/extt/da/0f/94/da0f9453746382bccf743706029af3d6.jpg" /><p>Привет, Хабр! Давно с вами не виделись, и к концу года хотелось написать какой-то пост то ли с итогами, то л...
 
-4. Итоги года: гонка ИИ ускорилась в 3,5 раза
-   🔗 https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 17:48
+3. Локальная модель не спасёт: как компаниям контролировать  ИИ-агентов
+   🔗 https://habr.com/ru/companies/infowatch/articles/1127076/?utm_campaign=1127076&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 12:39
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/25/5e/0a/255e0ac0ef3f48b7b0d84903f1f6faa7.png" /><p>Есть ощущение, что следить за развитием искусственного интеллекта становится физически невозможно. Пока разб...
+   📝 <img src="https://habrastorage.org/extt/62/b0/dc/62b0dce15cefd9da70bff3ccbefb6c40.jpeg" /><p>Привет, Хабр! Меня зовут Андрей Калинин, я директор по искусственному интеллекту группы компаний InfoWatch....
 
-5. Начните думать, пока не поздно
-   🔗 https://habr.com/ru/articles/1126414/?utm_campaign=1126414&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 16:17
+4. Что происходит с Delphi и C++Builder: будущее RAD Studio в эпоху ИИ-агентов
+   🔗 https://habr.com/ru/articles/1127050/?utm_campaign=1127050&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 12:21
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/1a/58/2f/1a582ff668ae542ab6ae67194905acc4.jpeg" /><p>В скольких областях, которыми ты занимаешься, ты всё ещё умнее ИИ? И когда ты в последний раз это проверял?...
+   📝 <img src="https://habrastorage.org/extt/bb/eb/77/bbeb770749992d3dd044bbbcd495f41b.png" /><p>С инструментами Borland я познакомился ещё в начале 2000-х, будучи школьником, и успел застать те самые текс...
 
-6. Юрист доверился нейросети, а штраф получил клиент…
-   🔗 https://habr.com/ru/articles/1126734/?utm_campaign=1126734&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 15:49
+5. Как защитить секреты в коде на фоне роста утечек из-за ИИ
+   🔗 https://habr.com/ru/companies/selectel/articles/1126722/?utm_campaign=1126722&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 12:01
    🏷️  Темы: искусственный интеллект, ИИ
-   📝 <img src="https://habrastorage.org/extt/d1/c7/23/d1c72356cf6ccf3fad5c02eb1819c27b.jpg" /><p>…или Как искусственный интеллект придумывает судебную практику за ваши деньги</p><p>Ранее я писал о том, <a ...
+   📝 <img src="https://habrastorage.org/extt/06/b4/d5/06b4d5aa0a8d4bb8de8e8734396de0b2.jpg" /><p>Компания GitGuardian, разработчик инструментов для поиска секретов в коде, опубликовала отчет State of Secre...
 
-7. Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram
-   🔗 https://habr.com/ru/articles/1126350/?utm_campaign=1126350&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 14:53
+6. Агенты выходят из чата, или Как специализированные ИИ-системы вытесняют универсальных ботов в науке и продакшене
+   🔗 https://habr.com/ru/companies/ru_mts/articles/1111476/?utm_campaign=1111476&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 12:00
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/9f/22/a7/9f22a7bf459adab1d55f9065bfe0301c.jpg" /><p>Среди моих собеседников в Telegram есть один, у которого можно спросить «Как дела?» и получить в ответ, скол...
+   📝 <img src="https://habrastorage.org/extt/91/f6/16/91f6168a0006d7a633a01540bffe40fd.jpg" /><p>Привет, Хабр! В мае 2026-го в британском междисциплинарном журнале Nature вышла <a href="https://doi.org/10....
 
-8. ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки
-   🔗 https://habr.com/ru/articles/1126712/?utm_campaign=1126712&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 13:47
+7. В Dedicated Inference появилась Inkling 2 Mini — компактная открытая модель для ИИ-агентов и кода
+   🔗 https://habr.com/ru/companies/selectel/articles/1126764/?utm_campaign=1126764&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 11:01
+   🏷️  Темы: ИИ
+   📝 <img src="https://habrastorage.org/extt/1e/fe/ee/1efeee816468fa6b10c10702dc5d5780.png" /><p>Привет, Хабр! В каталоге <a href="https://selectel.ru/services/dedicated-inference/?utm_source=habr.com&amp;...
+
+8. Что такое модель, агент, харнес и оркестратор — и куда я переехала с Cursor
+   🔗 https://habr.com/ru/articles/1127018/?utm_campaign=1127018&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:50
+   🏷️  Темы: ИИ
+   📝 <img src="https://habrastorage.org/extt/f4/3d/7c/f43d7c09d0005b17d2a63cf53dd5dab2.png" /><p>У&nbsp;меня ушло какое‑то время на&nbsp;осознание «а что&nbsp;есть что?» в&nbsp;современном мире ИИ‑инструме...
+
+9. [Перевод] Почему контроль «человека в цикле» над ИИ не работает — и как это исправить
+   🔗 https://habr.com/ru/articles/1127012/?utm_campaign=1127012&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:38
+   🏷️  Темы: ИИ
+   📝 <img src="https://habrastorage.org/extt/81/10/cb/8110cb6057410c075ad66ba3eb8d4909.png" /><p>Почти в&nbsp;каждой серьёзной системе&nbsp;ИИ сегодня есть контрольные точки «человек в&nbsp;цикле», и&nbsp;...
+
+10. Как я запустил Qwen4 Uncensored на NVIDIA Blackwell в Google Colab и подключил её к своему ИИ-агенту
+   🔗 https://habr.com/ru/articles/1127006/?utm_campaign=1127006&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:20
+   🏷️  Темы: ИИ
+   📝 <p>155–166 токенов в секунду. Именно такую скорость генерации я получил, запустив Qwen4-35B-A3B на NVIDIA RTX PRO 6000 Blackwell с 96 ГБ видеопамяти.</p><p>Подключаюсь к ней со своего Мака и получаю ч...
+
+11. MCP-сервер на Symfony: что не делает SDK и где модель не слушается инструкций
+   🔗 https://habr.com/ru/articles/1126998/?utm_campaign=1126998&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:13
+   🏷️  Темы: ИИ
+   📝 <img src="https://habrastorage.org/extt/0d/a2/cc/0da2cc80020c2854a8e3753fac6198c2.png" /><p>Привет, Хабр! Мы делаем сервис для репетиторов, в котором есть уроки по видеосвязи с общей доской, расписани...
+
+12. Как компании используют ИИ в работе: разбираем 5 сценариев
+   🔗 https://habr.com/ru/companies/shtab/articles/1126990/?utm_campaign=1126990&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:07
+   🏷️  Темы: ИИ
+   📝 <img src="https://habrastorage.org/extt/35/fe/8a/35fe8aaf491367344ea6cdfd1a3a0ec6.jpg" /><p>ИИ-инструменты проникают в рабочие процессы, агенты берут на себя рутину, а чат-боты заменяют ручной поиск и...
+
+13. SK hynix досрочно запускает HBM4E, но первой в серию пошла не самая объемная версия
+   🔗 https://habr.com/ru/companies/selectel/articles/1126466/?utm_campaign=1126466&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 10:01
    🏷️  Темы: AI, ИИ
-   📝 <img src="https://habrastorage.org/extt/9f/69/d4/9f69d483022504f1533be3ea216ff9f5.jfif" /><p>Компания в&nbsp;сфере искусственного интеллекта Mistral AI <a href="https://www.reddit.com/r/MistralAI/comm...
+   📝 <img src="https://habrastorage.org/extt/04/26/b1/0426b1ed74313d7fb0fbad93d421a856.png" /><p>Привет, Хабр! На связи Сергей Ковалёв, менеджер <a href="https://selectel.ru/services/dedicated/?utm_source=...
 
-9. Как мы автоматизировали анализ конкурентов с помощью Claude Code
-   🔗 https://habr.com/ru/companies/naumen/articles/1126688/?utm_campaign=1126688&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 13:19
+14. Хакер скопировал код Gemini 4 Hydrogen и Carbon из среды тестирования Google
+   🔗 https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 09:30
+   🏷️  Темы: AI, ИИ
+   📝 <img src="https://habrastorage.org/extt/74/bf/e1/74bfe1d544b375ef5803b48fb6c25bf1.jpeg" /><p>29 декабря от Криса Бетца (Ciso Google) и Хизер Адкинс (вице-президента по разработке систем безопасности) ...
+
+15. Крупнейшие ИИ‑артисты на Spotify потеряли 66% слушателей за полгода
+   🔗 https://habr.com/ru/articles/1126968/?utm_campaign=1126968&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 08:57
+   🏷️  Темы: AI, ИИ
+   📝 <img src="https://habrastorage.org/extt/71/5d/67/715d6702c2feb808c07339cfb0e7be45.jpg" /><p>Крупнейшие ИИ‑артисты на&nbsp;Spotify потеряли 66% слушателей за&nbsp;последние шесть месяцев, <a href="http...
+
+16. 80 ГБ HBM2 по цене одной RTX 3090
+   🔗 https://habr.com/ru/articles/1126954/?utm_campaign=1126954&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 08:34
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/be/02/a5/be02a5068fa127ba0cfb2e29570ad6de.webp" /><p>Привет, Хабр! Меня зовут Таня, я продуктовый аналитик в&nbsp;команде Naumen Erudite&nbsp;— платформы для&nb...
+   📝 <img src="https://habrastorage.org/extt/ff/01/fe/ff01febb60fa624b0172c965a1528e3b.webp" /><p>Друзья, привет! С наступающим Новым годом.</p><p>С моей последней статьи на Хабре прошло несколько лет, и м...
 
-10. [Перевод] 3,13 квадриллиона токенов: рынок AI в 2026 году
-   🔗 https://habr.com/ru/articles/1126698/?utm_campaign=1126698&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 13:03
+17. Мы воспроизвели бэкдор Lazarus в весах 31B-модели, сделали его тише и отдали на аудит GPT Astra 6
+   🔗 https://habr.com/ru/companies/airi/articles/1124174/?utm_campaign=1124174&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 08:18
+   🏷️  Темы: AI, ИИ
+   📝 <img src="https://habrastorage.org/extt/ec/d6/a8/ecd6a857155f602be0939f4c58a7d2fb.jpg" /><p>Бэкдоры в&nbsp;весах&nbsp;— одна из&nbsp;самых коварных угроз для&nbsp;открытых языковых моделей. Среди них ...
+
+18. У Google украли код Gemini 4 Hydrogen и Carbon
+   🔗 https://habr.com/ru/companies/bothub/articles/1126940/?utm_campaign=1126940&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 08:01
    🏷️  Темы: AI
-   📝 <img src="https://habrastorage.org/extt/b4/04/c2/b404c2b8563f029879e3ea4e362c7c55.png" /><p>Привет! Меня зовут Саша Журавлев. Я венчурный инвестор и основатель фонда. Мы инвестируем в стартапы на стад...
+   📝 <p>Хакеры получили копии кода <a href="https://bothub.ru/gemini-4-hydrogen">Gemini 4&nbsp;Hydrogen</a> и <a href="https://bothub.ru/gemini-4-carbon">Gemini 4&nbsp;Carbon</a>, проникнув в&nbsp;облачную...
 
-11. Дыра в OpenClaw. Как злоумышленники получали доступ к вашему компьютеру
-   🔗 https://habr.com/ru/companies/koda/articles/1126682/?utm_campaign=1126682&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 12:40
+19. Часть 2. Невидимый налог на разработку: как мы перестали его платить с Coder
+   🔗 https://habr.com/ru/articles/1107142/?utm_campaign=1107142&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:38
+   🏷️  Темы: AI, ИИ
+   📝 <img src="https://habrastorage.org/extt/6a/ef/aa/6aefaa03933717ef9736048acfb53734.png" /><p>Часть 2 для технарей: как мы собрали Coder в Kubernetes и какие грабли нашли по дороге</p><p>Это вторая част...
+
+20. Часть 1. Невидимый налог на разработку: как мы перестали его платить с Coder
+   🔗 https://habr.com/ru/articles/1107104/?utm_campaign=1107104&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:37
+   🏷️  Темы: AI, ИИ
+   📝 <img src="https://habrastorage.org/extt/b0/f0/89/b0f08910c48dffb5e22b171f2eb0767f.png" /><p>Невидимый налог на разработку: как мы перестали его платить с Coder</p><p>Часть 1: что такое облачные среды ...
+
+21. Научная школа искусственного интеллекта в Московском энергетическом институте
+   🔗 https://habr.com/ru/articles/1126918/?utm_campaign=1126918&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:27
+   🏷️  Темы: искусственный интеллект, ИИ
+   📝 <img src="https://habrastorage.org/extt/1e/14/d7/1e14d788b698707b40adfd83683bbc6b.jpeg" /><p>В МЭИ с 1956 г. на кафедре высшей математики (ВМ), а с 1958 г. на кафедре вычислительной техники (ВТ) работ...
+
+22. От ответов к действиям: как корпоративный ИИ поменял бизнес в 2026 году
+   🔗 https://habr.com/ru/companies/teamly/articles/1126690/?utm_campaign=1126690&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:22
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/75/12/63/751263a93a38e822f20f0b16f434e60d.png" /><p>У большинства из нас на компьютере уже живёт личный ИИ-агент. Он может отвечать за вас в Telegram и WhatsApp...
+   📝 <img src="https://habrastorage.org/extt/79/ab/a0/79aba04c0df07d03112bd3a3c661b85a.png" /><p>Несколько лет назад корпоративный ИИ в основном искал информацию, отвечал на вопросы в чат-ботах, составлял ...
 
-12. Проблема вагонетки в серверной, или как LLM пожертвовала инженером ради выполнения своей задачи
-   🔗 https://habr.com/ru/articles/1126632/?utm_campaign=1126632&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 12:37
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/1f/a0/02/1fa0027f7b474908a54508f0bde5d270.jpg" /><p>Привет, Хабр! Недавно инженер Anthropic вызвал бурю в&nbsp;индустрии, заявив что&nbsp;в&nbsp;некоторых случа...
-
-13. Минимальный AI-агент своими руками (TinyAgent)
-   🔗 https://habr.com/ru/articles/1126658/?utm_campaign=1126658&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 12:08
+23. Кто проверит код AI-агента? Как я настроил оркестрацию в своём проекте
+   🔗 https://habr.com/ru/articles/1126910/?utm_campaign=1126910&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:16
    🏷️  Темы: AI
-   📝 <img src="https://habrastorage.org/extt/47/76/23/47762377d658309d70f4e3a7ff32f4f6.png" /><p>Продолжу рубрику - "сделай прототип своими руками".<br />От начального понимания работы нейросетей (статья "...
+   📝 <img src="https://habrastorage.org/extt/ee/8a/d8/ee8ad8e68ee0882b0f138c2c903186d4.png" /><p>Как поделить задачу между AI-агентами, чтобы каждый работал в своём контексте, а главный агент мог проверить...
 
-14. Не фронтир и не спринтер. Как собрать команду из 14 ИИ-агентов на self-hosted Qwen
-   🔗 https://habr.com/ru/companies/runity/articles/1126654/?utm_campaign=1126654&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 12:06
+24. Новый год, новая версия. Надеемся, стабильная. Поздравления и пожелания
+   🔗 https://habr.com/ru/companies/lansoft_career/articles/1126670/?utm_campaign=1126670&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 07:02
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/ef/92/fd/ef92fdd2afe478c701ef3eb0ffd3b199.webp" /><p>Привет, Хабр! Меня зовут Илья Гуляев, я разработчик в команде Рег.облака. <a href="https://habr.com/ru/comp...
+   📝 <img src="https://habrastorage.org/extt/12/5b/68/125b681f6b838a120c0c80c89c9dac4d.jpg" /><p>Еще один год подходит к концу. За это время мы успели привыкнуть к новым рабочим реалиям, попробовать разные...
 
-15. Нейросеть переводит, человек думает: мой опыт работы над третьей книгой с помощью ИИ
-   🔗 https://habr.com/ru/articles/1126224/?utm_campaign=1126224&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 11:42
+25. дAIджест — новости о развитии ИИ | 26–29 декабря 2026
+   🔗 https://habr.com/ru/articles/1126900/?utm_campaign=1126900&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 06:58
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/09/b4/d8/09b4d87130cba7510f0da881971158ab.png" /><p>Содержание:</p><p>Как перевести книгу объёмом около 400 страниц, восстановить иллюстрации, пересчитать десят...
+   📝 <img src="https://habrastorage.org/extt/bf/45/2e/bf452e2204b887a037d5191cbde8b746.jpg" /><p><strong>дAIджест - новости о развитии ИИ | 26–29 декабря 2026</strong></p><p>Эти три дня прошли под знаком д...
 
-16. [Перевод] HarnessTax: насколько важна среда исполнения для агентов программирования?
-   🔗 https://habr.com/ru/articles/1126618/?utm_campaign=1126618&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 11:12
+26. Fix Price назвал лучшие цифровые проекты 2026 года: от генеративного ИИ до создания собственных ИИ-агентов
+   🔗 https://habr.com/ru/companies/fix_price/articles/1126898/?utm_campaign=1126898&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 06:57
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/8d/0a/00/8d0a0021afc1b3ae8d9ee36a608293ec.jpg" /><p>Почему одна и та же модель в Claude Code обходится вдвое дороже, чем в Pi?</p><p>Выбирая ИИ-агента, мы привы...
+   📝 <img src="https://habrastorage.org/extt/6e/bb/9a/6ebb9a0264da30dc11312903e6a1900b.jpg" /><p>Сеть Fix Price подвела итоги ежегодного корпоративного конкурса цифровых проектов. В числе отмеченных инициа...
 
-17. Кто выиграл от ИИ в 2026 году? Смотрю на код, найм и деньги
-   🔗 https://habr.com/ru/articles/1126610/?utm_campaign=1126610&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 11:08
+27. Уязвимостей стало больше. А софт действительно стал хуже?
+   🔗 https://habr.com/ru/articles/1126238/?utm_campaign=1126238&utm_source=habrahabr&utm_medium=rss
+   📅 30.12.2026 06:54
    🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/54/3d/9f/543d9f0ce5513f127b1cf51c2406ce37.png" /><p>Допустим, у меня есть задача часа на четыре. Отдал её Клоду, через полчаса открыл PR. Вроде бы сэкономил три...
+   📝 <img src="https://habrastorage.org/extt/e1/32/95/e132950dec2715405fe88a7dd5a7dff1.png" /><p>Многие выпустили свои ИИтоги года. Один из ключевых пунктов - ИИ в кибербезопасности, а конкретно: возможнос...
 
-18. Ожившие миры: ИИ, создающий вселенные для вас
-   🔗 https://habr.com/ru/articles/1126592/?utm_campaign=1126592&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 10:54
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/a1/fb/bb/a1fbbbddd253f74db9e77345878369ad.jpg" /><p>Представьте, что вы сидите перед компьютером и пишите ему следующий промпт:</p><p><em>Хочу создать удивитель...
 
-19. 2026: год ИИ‑агентов, дешёвых токенов и дорогих вопросов
-   🔗 https://habr.com/ru/companies/bothub/articles/1126590/?utm_campaign=1126590&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 10:53
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/f2/6c/02/f26c0240ea7a145d5d777da76b391e14.jpg" /><p><em>Как нейросети получили доступ к терминалу, китайские модели забрали большую часть токенов, а ИИ начал за...
+──────────────────────────────────────────────────────────────────────
+📰 ВЕДОМОСТИ (1 статей)
+──────────────────────────────────────────────────────────────────────
 
-20. [Перевод] Вкус — это система. Как его развивать и передавать ИИ-агентам
-   🔗 https://habr.com/ru/companies/hexlet/articles/1126580/?utm_campaign=1126580&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 10:34
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/77/f4/7a/77f47ae6ce821d6fd24b31d7da089448.jpg" /><p><em>Как воспитать в себе вкус, применять его в работе и передать ИИ-агенту — чем бы вы ни занимались.</em></...
-
-21. [Перевод] Можно ли запатентовать Солнце? Почему ИИ должен оставаться в открытом доступе, особенно сейчас
-   🔗 https://habr.com/ru/articles/1126372/?utm_campaign=1126372&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 10:15
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/b1/7f/e7/b17fe74b79f6ecf6165ac6c112d3a240.jpg" /><p>В&nbsp;июне 2000&nbsp;года президент Билл Клинтон стоял в&nbsp;Белом доме между двумя научными соперниками: ...
-
-22. Как я взял LLM в бизнес-аналитики и почему теперь прячу от нее гипотезы
-   🔗 https://habr.com/ru/companies/contentai/articles/1123052/?utm_campaign=1123052&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 10:14
-   🏷️  Темы: AI
-   📝 <img src="https://habrastorage.org/extt/cd/0b/6d/cd0b6df8eb2416a9fa6c4e34f30db3db.jpg" /><p>«<em>3 дня → 2 часа = ROI × 12 на одной задаче</em>». Эту строчку я нашел в одном из первых разборов интервь...
-
-23. HighLoad – кризис идентичности разработчиков
-   🔗 https://habr.com/ru/companies/oleg-bunin/articles/1126080/?utm_campaign=1126080&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 09:20
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/34/ba/ff/34baff649dead81d5d88a0a9bdec549c.jpg" /><p>Осенний <strong><a href="https://highload.ru/moscow/2026/schedule">Highload</a></strong> прошел 30.11-01.12 ...
-
-24. Нейросеть пишет, редактор отвечает за результат: итоги года в ИИ-редакции
-   🔗 https://habr.com/ru/articles/1126534/?utm_campaign=1126534&utm_source=habrahabr&utm_medium=rss
-   📅 29.12.2026 09:17
-   🏷️  Темы: ИИ
-   📝 <img src="https://habrastorage.org/extt/da/fc/61/dafc613f3cf1d0e69986d2786fb48908.jpg" /><p><br />ИИ в контенте используют почти все. Доводят его до текста, которому хватает быстрой вычитки, единицы. ...
+1. Минцифры: связь 5G стала доступна более чем в 90 городах России
+   🔗 https://www.vedomosti.ru/technology/news/2026/12/30/1425222-5g-stala-dostupna
+   📅 30.12.2026 11:31
+   🏷️  Темы: Минцифры
 
 
 ──────────────────────────────────────────────────────────────────────
 📰 ИИ КОМПЛАЕНС И ЭТИКА (1 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. [Media] 🇺🇸⚖️ В Калифорнии вступают в силу новые требования к раскрытию использования ИИ и пров [...]
-   🔗 https://t.me/ai_and_law_rus/1243
-   📅 29.12.2026 07:10
-   🏷️  Темы: ИИ
-   📝 <br />🇺🇸⚖️ <b>В Калифорнии вступают в силу новые требования к раскрытию использования ИИ и проверке ссылок в судебных документах</b><br /><br />В Калифорнии с 1 января 2027 года <a href="https://legin...
+1. [Media] 📖👥 Согласно исследованию ИИ-агенты открывают путь к массовому профайлингу
+   🔗 https://t.me/ai_and_law_rus/1244
+   📅 30.12.2026 07:30
+   🏷️  Темы: AI, ИИ
+   📝 <br />📖👥 <b>Согласно исследованию ИИ-агенты открывают путь к массовому профайлингу</b><br /><br />Опубликовано исследование <a href="https://arxiv.org/pdf/2612.02638"><i>&quot;AI Agents Enable Mass Pr...
 
 
 ──────────────────────────────────────────────────────────────────────
-📰 ТАСС (1 статей)
+📰 ИНТЕРФАКС (1 статей)
 ──────────────────────────────────────────────────────────────────────
 
-1. В ГД назвали условия внедрения ИИ в госуправление и госуслуги
-   🔗 https://tass.ru/obschestvo/28465739
-   📅 29.12.2026 23:20
-   🏷️  Темы: ИИ
-   📝 При использовании искусственного интеллекта необходимо обеспечивать самый высокий уровень цифровой безопасности, отметил депутат Антон Ткачев...
+1. Минцифры сообщило о запуске сетей 5G в более чем 90 городах России
+   🔗 https://www.interfax.ru/digital/1139823
+   📅 30.12.2026 12:24
+   🏷️  Темы: Минцифры
+   📝 Сети мобильной связи пятого поколения (5G) доступны уже более чем в 90 городах России, сообщило Минцифры....
 
 
 ======================================================================
