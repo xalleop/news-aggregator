@@ -1,102 +1,95 @@
 {
-  "timestamp": "2026-12-31_02-58",
-  "total_articles": 78,
+  "timestamp": "2026-12-31_16-31",
+  "total_articles": 53,
   "sources": {
-    "Ведомости": 1,
-    "Digital_Russia": 4,
-    "Habr_Топ_День": 1,
-    "Habr_AI": 25,
-    "CNews": 7,
-    "3DNews": 14,
-    "ИИ комплаенс и этика": 1,
-    "Google News": 25
+    "Digital_Russia": 1,
+    "Habr_AI": 16,
+    "CNews": 1,
+    "3DNews": 16,
+    "Google News": 19
   },
   "top_keywords": [
     [
       "ИИ",
-      60
-    ],
-    [
-      "AI",
-      8
+      42
     ],
     [
       "регулирование",
       6
     ],
     [
-      "ESG",
-      6
+      "искусственный интеллект",
+      4
+    ],
+    [
+      "AI",
+      3
     ],
     [
       "Минцифры",
-      5
-    ],
-    [
-      "искусственный интеллект",
       2
     ]
   ],
   "recent_headlines": [
     {
-      "title": "Сезон охоты на ИИ открыт — Anthropic пришлось отбиваться от хакерской атаки, похожей на взлом Google Gemini",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153296/sezon-ohoti-na-ii-otkrit-anthropic-prishlos-otbivatsya-ot-hakerskoy-ataki-pohogey-na-vzlom-google-gemini",
-      "published": "2026-12-30T22:27:00"
-    },
-    {
-      "title": "«Битва между человечеством и ИИ»: 15 прогнозов главы Microsoft AI на 2027 год - Oninvest",
+      "title": "Появляется все больше свидетельств негативного влияния ИИ на рынок труда - GISMETEO.Новости",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWlZybUVUUThNaTg4ODVpcVhHQVBuZExvX0JOSVRGc1VaS2FBdzhFM1IxQVpsenJBeXpSVkZwdlk4aWZlaUhmX0pkdXNaSUhqTVpreGQyRjdIV1p6RlB2ZVFkMHA1TUxfZ09uSi1HalJUcDhWMUFSZTZyRXgzTDIwa0hiZ2stVWh2VjZ2OWRLWXNXRnl1X2g2UEZtYmhvRG84WWotY0V2bEpBdw?oc=5",
-      "published": "2026-12-30T21:43:23"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjRldXJmbTEteGZNTG9TRVRiRmRpcGNYc3ZCVzBhbGlxZlllRGV2VElSR0tQaHdKV1RkQXhzNEJ3Wm5MbkJ2RzVtREhhVnZLYXAyUGhoWjNyTnNZaWlwUHRMSXhOVEtVQmN2Qm9TWkI4THF1cDloS3pGOEVLcTJ4Z2QwT2tCUWZTT2thWmdZS1FkQjMxdDkzUU5JXzVPNzBacm9XeGFBY0g1ajRlMVN0eDNCOWo?oc=5",
+      "published": "2026-12-31T13:04:36"
     },
     {
-      "title": "Новая статья: Калейдоскоп вайб-кодинга — 2026",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1152957/kaleydoskop-vaybkodinga-2026",
-      "published": "2026-12-30T21:00:00"
+      "title": "Дед Мороз рассказал, о чем просят взрослые: ипотека, молодость и ИИ - ВФокусе Mail",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR25sbDV5bzQ1dGJTRFlvNE9FOEtPdTZmRUFxNmRKVmpDZlgxUGc5UTRoMmZYcVY4ZUNHaFA2UDJ0UVlpcmtRNUpob3N0clNSdVFYNjBESDRWcFJjemU0dHloSEZuSnNfU01Ib1g0QzVYTTlFVjZlMk9Id21IV1NnejJHMnZLNEdVbmN3dk9BTEhVd2FKei1xbDd4Y0M1cnI5eTRxSXpnRlBFRHJS?oc=5",
+      "published": "2026-12-31T12:58:21"
     },
     {
-      "title": "Призывали притормозить, но продолжали разгоняться — бигтехи выпустили 148 моделей ИИ за год",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153295/prizivali-pritormozit-no-prodolgali-razgonyatsya-bigtehi-vipustili-148-modeley-ii-za-god",
-      "published": "2026-12-30T20:22:00"
-    },
-    {
-      "title": "Все яйца в одной корзине и каждое золотое — ИИ привёл мир на грань финансовой катастрофы",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153293/vse-yaytsa-v-odnoy-korzine-i-kagdoe-zolotoe-ii-privyol-mir-na-gran-finansovoy-katastrofi",
-      "published": "2026-12-30T20:05:00"
-    },
-    {
-      "title": "Alibaba выпустила ИИ-генератор изображений Qwen-Image-3.5 — он выдерживает сотни правок подряд",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153292/alibaba-vipustila-iigenerator-izobrageniy-qwenimage35-on-vidergivaet-sotni-pravok-podryad",
-      "published": "2026-12-30T19:58:00"
-    },
-    {
-      "title": "ИИ обнаружил 26-летнюю уязвимость Linux — она дает права администратора без пароля",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153290/ii-obnarugil-26letnyuyu-uyazvimost-linux-ona-daet-prava-administratora-bez-parolya",
-      "published": "2026-12-30T19:28:00"
-    },
-    {
-      "title": "Anthropic поймала компанию Маска на тайном обучении Grok с помощью дистилляции Claude",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153288/anthropic-poymala-kompaniyu-maska-na-taynom-obuchenii-grok-s-pomoshchyu-distillyatsii-claude",
-      "published": "2026-12-30T19:27:00"
-    },
-    {
-      "title": "Что будет, если чёрная дыра влетит в звезду и останется там — физики нашли адекватный ответ",
-      "source": "3DNews",
-      "url": "https://3dnews.ru/1153287/chto-budet-esli-chyornaya-dira-vletit-v-zvezdu-i-ostanetsya-tam-fiziki-nashli-adekvatniy-otvet",
-      "published": "2026-12-30T19:23:00"
-    },
-    {
-      "title": "[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek",
+      "title": "Я сделал игру в слова для друзей. Потом за стол сели нейросети",
       "source": "Habr_AI",
-      "url": "https://habr.com/ru/articles/1127196/?utm_campaign=1127196&utm_source=habrahabr&utm_medium=rss",
-      "published": "2026-12-30T17:56:13"
+      "url": "https://habr.com/ru/articles/1126826/?utm_campaign=1126826&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-31T12:29:31"
+    },
+    {
+      "title": "Эксперт объяснила, как превратить прогнозы ИИ на год в реальный план - Российский государственный педагогический университет им. А. И. Герцена",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUdST0h5THhHSnM1cjdhbUVXeTNKLTEtSFhGemNtNkRTVEZweE00VnAzWURWcmVRbEFnZnFFTWJkNlBoSXlYcUFYWHcxNk1UaHhWbXc2RHh6ZVFYOURvOGRJeFFWMEsxME54Uw?oc=5",
+      "published": "2026-12-31T12:22:51"
+    },
+    {
+      "title": "Стеганография в Chain of Thought. Что на самом деле нашел мой детектор с AUROC 1.0",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127180/?utm_campaign=1127180&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-31T11:57:43"
+    },
+    {
+      "title": "Шадаев заявил, что с ИИ «все будет хорошо» - Мойка78.ру",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVViTjJuLWZsSmF0MFlTRXNzVE1hVWpJZjlXX040RTVaSl9sR2tTTXF3bGxGQkxvN1ZtcjFrZlkxOGYxM3pKVXdyNWh3LVZMWkJxU2RfWlhfZF9BZ1N2cmxhdDhYaDBHSmVGemRlV29hcWRiYVhaVXlUVy1pSHhEMU5CVHg4XzVQeGhVdEVRT1o?oc=5",
+      "published": "2026-12-31T11:12:54"
+    },
+    {
+      "title": "Лауреата множества премий по литературе обвинили в повсеместном использовании ИИ",
+      "source": "Habr_AI",
+      "url": "https://habr.com/ru/articles/1127276/?utm_campaign=1127276&utm_source=habrahabr&utm_medium=rss",
+      "published": "2026-12-31T11:12:46"
+    },
+    {
+      "title": "Россиянам посоветовали не поздравлять близких с Новым годом через ИИ - Национальная Служба Новостей",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWJ3d292aHRlQjJpb2k5Y2VRa1pLWDBnYVNHS2VkVlZIRElRTmJJR21FbHUtTVgwRXJiVFJpeFNEeDJDRi1pd2hvb1FxZ2xNekdUS0NOWU00LWRyeWFkaHdvc0VxYi1MaW9Jdm96YnJhNVJkdUVhSGdzVGtZSmVMWXBXYlA4bEx1M2lVOFVBT1d4aDdhaTVCWlNKRDRZYzRSM1MxUHlFbnp2UdIBrwFBVV95cUxOeS10TDl4NEZXcTZiZ3o1cGgxb1VmaE9iX05OMXI1RThJbzY3bTBVaXk0U2xPdVAyVDBDd2o5U1NteTlMMy12dEpGTWtsWGZ4S0d1Tkc5LTNHT05OaDh1RHppVnpLaUxQMkpnLWJwMXVicWJGLTBZVnVtaDZkc0xuTS1STzB3VVZZMFp1TXZhVEJDYllXaWs0bUhNS19GdFBUZmJ2aDM3YWZnTDZ3Wko4?oc=5",
+      "published": "2026-12-31T10:30:00"
+    },
+    {
+      "title": "2027-й станет годом ИИ-гаджетов — OpenAI, Apple, M**a и стартапы готовят заменители смартфонов",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153311/2027y-stanet-godom-iigadgetov-openai-apple-meta-i-startapi-gotovyat-zameniteli-smartfonov",
+      "published": "2026-12-31T10:14:00"
+    },
+    {
+      "title": "Как книги на полке — японский метод компоновки памяти HBM обманул физиков и удивил экономистов",
+      "source": "3DNews",
+      "url": "https://3dnews.ru/1153310/kak-knigi-na-polke-yaponskiy-metod-komponovki-pamyati-hbm-obmanul-fizikov-i-udivil-ekonomistov",
+      "published": "2026-12-31T10:13:00"
     }
   ]
 }
