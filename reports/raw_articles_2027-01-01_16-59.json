@@ -1,0 +1,420 @@
+{
+  "timestamp": "2027-01-01_16-59",
+  "total_articles": 26,
+  "articles": [
+    {
+      "title": "Зачем я написал свой CFD-постпроцессор, когда есть VisIt и Tecplot",
+      "url": "https://habr.com/ru/articles/1127338/?utm_campaign=1127338&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2027-01-01T13:01:31",
+      "description": "<img src=\"https://habrastorage.org/webt/6d/27/52/6d2752a079da526632f520f59d657a74.jpg\" /><p>Я являюсь одним из разработчиков CFD-решателя — программы для численного моделирования течений жидкости и газа. А идеи для своего постпроцессора часто нахожу в папке со старыми скриптами. Если после каждого расчёта я лезу туда за одним и тем же скриптом, пора превратить его в пункт меню.</p><p>Ниже — короткий обзор основных возможностей <strong>CFD Postprocessor</strong>. На примере камеры с семью форсунками покажу, как я нахожу зоны обратного течения, оцениваю пульсации скорости и слежу за движением капель. Заодно расскажу, как ускорил обработку больших сеток, зачем подключаюсь к кластеру по SSH и что поручаю ИИ-агенту.</p> <a href=\"https://habr.com/ru/articles/1127338/?utm_campaign=1127338&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Все подробности далее!</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+      "url": "https://habr.com/ru/articles/1127412/?utm_campaign=1127412&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2027-01-01T11:59:26",
+      "description": "<img src=\"https://habrastorage.org/extt/78/3a/bf/783abf716edb8578054acfed3b32da78.png\" /><p>Моя дочь учится на первом курсе в университете. До недавнего времени ИИшка в виде чата вполне справлялась со всеми её запросами о помощи. Но в последнее время всё чаще стали появляться задачи, требующие уже полноценных агентов. Например, загнать в нейронку сорок три билета по матану и попросить по каждому билету сделать выжимку в отдельном файле для подготовки к экзамену.</p><p>К чему это я? А к тому, что назрела острая необходимость оформить подписки на модели ещё и для дочери... В дополнение к этому у жены внезапно проснулся интерес к генеалогии и, как следствие, тоже потребность в агентах. Я за своими-то подписками уже уследить не могу, а здесь сразу две новые в копилку! А там и второй ребёнок подрастает...</p><p>Решил оформить доступ к&nbsp;DeepSeek V4.1 Flash по API. Пользовательское соглашение DeepSeek разрешает создавать многопользовательские приложения на базе своего API при условии, что ключ остается у владельца на сервере и не передается пользователям (<a href=\"https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html\" rel=\"noopener nofollow\">п. 1.1 и п. 2.2 DeepSeek Open Platform Terms of Service</a>). Хм, а что, если сделать прокси для модели, который будет ходить в DeepSeek с одним API-ключом на всех?</p><p>Дома без дела валялся Raspberry Pi 4 на 4 ГиБ. В голове нарисовалась примерно такая схема:</p> <a href=\"https://habr.com/ru/articles/1127412/?utm_campaign=1127412&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Claude AI помог вернуть к жизни Linux на рабочих станциях Sun Microsystems конца 1980-х годов",
+      "url": "https://habr.com/ru/articles/1127400/?utm_campaign=1127400&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2027-01-01T11:37:25",
+      "description": "<img src=\"https://habrastorage.org/extt/99/b9/0c/99b90cc8ddfc82f357abbcc42fb83560.jpg\" /><p>В&nbsp;этом году ядро ​​Linux лишилось поддержки многих устаревших аппаратных платформ. Однако в&nbsp;сфере поддержки «винтажного» оборудования для&nbsp;Linux есть исключение&nbsp;— архитектура Motorola 68 000&nbsp;(m68k), работа над которой продолжается. Благодаря помощи ИИ и больших языковых моделей, в&nbsp;том числе Claude, поддержку рабочих станций Sun-3&nbsp;UNIX конца 1980-х годов <a href=\"https://lore.kernel.org/all/20260924111851.3501100-1-daniel@0x0f.com/\" rel=\"noopener nofollow\">удалось восстановить</a>.</p> <a href=\"https://habr.com/ru/articles/1127400/?utm_campaign=1127400&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Принципы Loop Enginering: построение стабильных агентских циклов",
+      "url": "https://habr.com/ru/companies/bothub/articles/1127398/?utm_campaign=1127398&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2027-01-01T11:11:43",
+      "description": "<img src=\"https://habrastorage.org/extt/62/4d/fa/624dfaa363a47dddfcf6faef43f3471f.jpg\" /><p>Возьмите обычный агентный цикл — этак строк тридцать на каком-нибудь Python. Цикл <code>while True</code>, вызов модели, два-три инструмента, всё как у людей! На демо он безупречен, как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран - все довольны.</p><p>Но попробуйте дать ему настоящую работу. Может быть, рефактор на час, миграцию, поиск бага в чужом репозитории. Когда номера итерации будут исчисляться десятками (и тем более если сотнями) петля может начать разваливаться. Модель повторяет вызов, который уже падал, получает ту же ошибку — и повторяет снова. Теряет половину условия. Под конец вежливо отчитывается об успехе, которого не было, с «некоторыми оговорками».</p><p>К концу 2026 года разрыв между демо и продом стал главным местом, где ломаются агенты. Причины чисто количественные. METR измеряет у моделей «горизонт автономности» — длину задачи, которую система закрывает с вероятностью 50% — на наборе <a href=\"https://metr.org/time-horizons\">Time Horizon 1.1</a> из софтверных, ML и кибербезопасных задач. У Claude Opus 4.5 это около 4 часов 49 минут человеческой работы. <a href=\"https://openai.com/index/gpt-5-1-codex-max-system-card\">GPT-5.1-Codex-Max</a> OpenAI позиционирует под сутки непрерывной работы, в режиме compounding — несколько контекстных окон подряд. <a href=\"https://z.ai/blog/glm-5.1\">GLM-5.1</a> у Z.ai в их же тестах не выходит на плато даже после сотой итерации — сессии в 600+ итераций и 6000+ вызовов инструментов, автономные пробеги до 8 часов. Длинные циклы перестали быть экзотикой.</p><p>Только не путайте пупу с лупой. В этой статье мы как раз и обозрим второе — агентский цикл, agentic loop, и как строить такие циклы, которые способны реально работать без наблюдения.</p> <a href=\"https://habr.com/ru/articles/1127398/?utm_campaign=1127398&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Модульная архитектура, за которой следит агент",
+      "url": "https://habr.com/ru/articles/1127378/?utm_campaign=1127378&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2027-01-01T09:49:16",
+      "description": "<p>Архитектура традиционно остаётся одной из самых сложных сторон разработки, отсюда и такое количество паттернов и подходов к ней. Flutter, с которым я работаю больше всего, здесь не исключение. К тому же фреймворк довольно молодой, и хороших материалов по организации проекта для него немного, а по модульной структуре и того меньше. Хотя сама идея делить систему на части с понятными границами есть почти везде, будь то микросервисы, пакеты или библиотеки.</p><p>С появлением AI-агентов вопрос архитектуры стал ещё острее. Код теперь пишется быстрее, чем его успевают проверять, и всё чаще звучит мнение, что с архитектурой ИИ не справляется.</p><p>Сам я набил немало шишек, выстраивая модульную структуру с нуля в нескольких приложениях, и постепенно выработал свою концепцию. Систематизировал её в магистерской работе, а затем превратил в набор инструментов для AI-агента.</p> <a href=\"https://habr.com/ru/articles/1127378/?utm_campaign=1127378&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Опус, сделай мне единорога. Или кого всё‑таки уволят в 2027 году",
+      "url": "https://habr.com/ru/articles/1127328/?utm_campaign=1127328&utm_source=habrahabr&utm_medium=rss",
+      "source": "Habr_AI",
+      "published": "2026-12-31T15:52:11",
+      "description": "<img src=\"https://habrastorage.org/extt/b6/d4/8c/b6d48c3b0262ce7a447455c8d62e4b6f.jpg\" /><p>Весь год нас пугали, что программистов вот-вот уволят. Я решил проверить, на что реально способны лучшие нейросети накануне 2027 года.</p><p>Три задания: поздравить собачку, снять видео с выдуманной девушкой и её четырьмя братьями, создать работающий новогодний сервис.</p><p>Потратил деньги, удивился результатам и даже немного поменял своё мнение об ИИ.</p> <a href=\"https://habr.com/ru/articles/1127328/?utm_campaign=1127328&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut\">Читать далее</a>",
+      "tags": [
+        "ai",
+        "ml"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети",
+      "url": "https://3dnews.ru/1153322/ii-openai-pridumal-novuyu-matematiku-uchyonie-priznali-chto-ne-do-kontsa-ponimayut-otkritiya-neyroseti",
+      "source": "3DNews",
+      "published": "2026-12-31T19:22:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153322/deepmind_ai_math_1440x810.jpg?no-transform\" width=\"120\" />ИИ-агенты OpenAI разработали математический метод, который удалось применить к нескольким фундаментальным задачам, десятилетиями остававшимся нерешенными. Это заставило академическое сообщество пересмотреть представления о способности искусственного интеллекта генерировать оригинальные научные идеи, а не просто комбинировать существующие знания.   Источник изображения: Google DeepMind",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Бум ИИ вытесняет китайские смартфоны с европейского рынка — а санкции США осложняют работу фабрик",
+      "url": "https://3dnews.ru/1153319/bum-ii-vitesnyaet-kitayskie-smartfoni-s-evropeyskogo-rinka-a-sanktsii-ssha-oslognyayut-rabotu-fabrik",
+      "source": "3DNews",
+      "published": "2026-12-31T17:48:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153319/oppo_factory_1440x810.jpg?no-transform\" width=\"120\" />Китайские производители электроники столкнулись сразу с двумя проблемами. Бум искусственного интеллекта привел к подорожанию микросхем памяти и ослабил позиции китайских смартфонов в Европе, а новые американские экспортные ограничения могут осложнить обслуживание оборудования на полупроводниковых фабриках КНР.   Источник изображения: OPPO",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Шпион на шпионе — Anthropic напичкала Claude Desktop сетью инструментов для слежки за пользователями",
+      "url": "https://3dnews.ru/1153312/shpion-na-shpione-anthropic-napichkala-claude-desktop-setyu-instrumentov-dlya-slegki-za-polzovatelyami",
+      "source": "3DNews",
+      "published": "2026-12-31T14:15:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153312/spy.jpg?no-transform\" width=\"120\" />После скандала с экспериментальным модулем Umber Finch в приложении Claude Desktop, который Anthropic использовала якобы для выявления подозрительных аккаунтов, исследователи обнаружили в настольном приложении ещё два механизма слежения за пользователями, о которых компания &laquo;забыла&raquo; предупредить всех, кто пользовался её услугами.   Иллюстрация сгенерирована ИИ Grok",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Новая статья: Итоги 2026 года в новостях 3DNews — топ-10 самых громких и ярких сюжетов",
+      "url": "https://3dnews.ru/1153022/itogi-2026-goda",
+      "source": "3DNews",
+      "published": "2026-12-31T21:00:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/23/1153022/itogi_26_001.jpg?no-transform\" width=\"120\" />ИИ-агенты, угроза взлома шифрования, триллионные инвестиции, дефицит комплектующих, возвращение людей к Луне и скандал вокруг главы Nvidia. Вспоминаем десять главных событий и тенденций, определивших технологический 2026 год",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "В США на 15 лет запретили автомобили с китайским и российским бортовым ПО и ИИ-системами",
+      "url": "https://3dnews.ru/1153317/v-ssha-na-15-let-zapretili-avtomobili-s-kitayskim-i-rossiyskim-bortovim-po-i-iisistemami-pod-ugrozoy-dage-evropeyskie-mashini",
+      "source": "3DNews",
+      "published": "2026-12-31T17:38:00",
+      "description": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://cdn.3dnews.ru/assets/external/illustrations/2026/12/31/1153317/xpeng_g9_1440x810.jpg?no-transform\" width=\"120\" />В США приняли закон, запрещающий поставки и продажу автомобилей с определенными программными и аппаратными компонентами китайского и российского происхождения. Ограничения затронут бортовые операционные системы, телематику, системы автономного вождения, модули искусственного интеллекта и средства беспроводной связи.   Источник изображения: XPENG",
+      "tags": [
+        "tech",
+        "hardware"
+      ],
+      "category": "tech_news",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Запрет на рекламу в Telegram и контроль за «суверенным» ИИ: что изменится в законах для бизнеса и граждан с 2027 года",
+      "url": "https://vc.ru/legal/3354741-zapret-reklamy-v-telegram-i-kontrol-za-ii?from=rss",
+      "source": "VC_ru_Технологии",
+      "published": "2027-01-01T09:53:00",
+      "description": "Несколько ключевых нововведений и поправок.\n                                                    <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/28272058-8ddf-5e7d-b5dc-30712611bad7/-/resize/1300/\" width=\"1280\" />",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "category": "ai_and_regulation",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Крах FTX, суд над ИИ, расцвет The Sun: кино на новогодние каникулы",
+      "url": "https://vc.ru/media/3364045-filmy-o-tehnologiyah-i-biznese-na-novogodnie-kanikuly?from=rss",
+      "source": "VC_ru_Технологии",
+      "published": "2027-01-01T11:29:36",
+      "description": "Подборка фильмов, мультфильмов и сериалов 2026 года о технологиях и бизнесе для тех, кто уже посмотрел «Увидеть всё» и «Социальную расплату» и ждёт «Искусственный интеллект».\n                                                    <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/8f29b735-9774-547d-b984-034ad1245ea3/-/resize/1300/\" width=\"1280\" />",
+      "tags": [
+        "tech",
+        "business"
+      ],
+      "category": "ai_and_regulation",
+      "matched_keywords": [
+        "искусственный интеллект",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "«ИИ-доминирование, жесткое регулирование, мир во всем мире и биткоин ниже $40 000?» Чего мы все ждем от 2027 года - Bits Media",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcThxNFhXNEJQNjQxdlhSRnI3c182cEU5S3hyN05yU2hUNndVWk1pdkFVdnZYU0tMOGFHLWYzNktieU5EaXY1OV9Oc2I0LXNzcWZZT0FTem1Bd1RWMFJfV2dVOTVraGpTMDVTcUdVSklnd1ZmSTk1RS05TXNHR3Jkd1pPbGpaektBRUxMSXRWYVBabzFXenFVMmhvcEtYd3RKSXR1dWVRaGdfQWF4bGdnRVRVdnVkRmUzNVJSeg?oc=5",
+      "source": "Google News",
+      "published": "2026-12-31T16:45:32",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNcThxNFhXNEJQNjQxdlhSRnI3c182cEU5S3hyN05yU2hUNndVWk1pdkFVdnZYU0tMOGFHLWYzNktieU5EaXY1OV9Oc2I0LXNzcWZZT0FTem1Bd1RWMFJfV2dVOTVraGpTMDVTcUdVSklnd1ZmSTk1RS05TXNHR3Jkd1pPbGpaektBRUxMSXRWYVBabzFXenFVMmhvcEtYd3RKSXR1dWVRaGdfQWF4bGdnRVRVdnVkRmUzNVJSeg?oc=5\" target=\"_blank\">«ИИ-доминирование, жесткое регулирование, мир во всем мире и биткоин ниже $40 000?» Чего мы все ждем от 2027 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bits Media</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "регулирование",
+      "matched_keywords": [
+        "регулирование",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети - 3DNews",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTV1Xzg1ekdxQlNaOGdSa2xCYVZxZnJBR1JxdE5MdU1tS1Y1YndUYXBrdHRpSWE2Ql9hLU1QUXZJWFp0eVQ3SS1vbXVGNm9kOEl1REt0Vk1zNU5sXzB6Wkd0V1Fnc3VsRTIweXFsRUowUWdLWnJqR1RfNXNlMHpBNGxBMEF5VWF4LUFVOFQ0WUwyb0I3dG5ORzZ5d3h1dUVwamUxUWZocV9OQUlsMlJmS09WbF9wcGFsRmg2cmtFUE13OVhUMnNr0gHMAUFVX3lxTE5pbnRia2d5cHRZNG5nMGVJQ1FWMWFFa0VfYTJLLUFIZDlXMnFkdjk1cjMwbmNIZFlSNzRvRnp1MDAxNWJjYlFiQkVGUWdUX0ZkQVNhcjViTWNucnNEWHRQTlR3Q1I1dEdtRkhtd3YzNHJ1THdqQ1JnaDlrd1l3d1BPZF9qQjFSc2xNeFVCZU1BM25kRF95SlQ3U3FNYnZGS1dZalRQSkl1bGlvOFp1NUh3azVlSkszWlJ0UTFrUlN2Q2g1RG8wUkdFU1RwVw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-31T19:22:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTV1Xzg1ekdxQlNaOGdSa2xCYVZxZnJBR1JxdE5MdU1tS1Y1YndUYXBrdHRpSWE2Ql9hLU1QUXZJWFp0eVQ3SS1vbXVGNm9kOEl1REt0Vk1zNU5sXzB6Wkd0V1Fnc3VsRTIweXFsRUowUWdLWnJqR1RfNXNlMHpBNGxBMEF5VWF4LUFVOFQ0WUwyb0I3dG5ORzZ5d3h1dUVwamUxUWZocV9OQUlsMlJmS09WbF9wcGFsRmg2cmtFUE13OVhUMnNr0gHMAUFVX3lxTE5pbnRia2d5cHRZNG5nMGVJQ1FWMWFFa0VfYTJLLUFIZDlXMnFkdjk1cjMwbmNIZFlSNzRvRnp1MDAxNWJjYlFiQkVGUWdUX0ZkQVNhcjViTWNucnNEWHRQTlR3Q1I1dEdtRkhtd3YzNHJ1THdqQ1JnaDlrd1l3d1BPZF9qQjFSc2xNeFVCZU1BM25kRF95SlQ3U3FNYnZGS1dZalRQSkl1bGlvOFp1NUh3azVlSkszWlJ0UTFrUlN2Q2g1RG8wUkdFU1RwVw?oc=5\" target=\"_blank\">ИИ OpenAI придумал новую математику — учёные признали, что не до конца понимают открытия нейросети</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3DNews</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Искусственный интеллект в 2027‑м: семь прогнозов экспертов - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnppdFpMR3REaDFZclRrVXRBbDVFUDBhaDBGNWl6Qm9Ialp5MnI0cDJ1NUU3X0UwNTBJaUxxUjRmRWVhT1dLOE5pRU9GWmZZZUhiSnRqdXZwOEp0LUdCc240c2x0MTNUOEFTUkpxY1VfQy1EdC1oc1ROWllsZndjTkhRRS05N2hQX0tkLVBWY08xeUZsS3BIczFkT0ZBMUdlMncxNHlhV2NRbHkxQlhiSS0tTQ?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T13:12:45",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnppdFpMR3REaDFZclRrVXRBbDVFUDBhaDBGNWl6Qm9Ialp5MnI0cDJ1NUU3X0UwNTBJaUxxUjRmRWVhT1dLOE5pRU9GWmZZZUhiSnRqdXZwOEp0LUdCc240c2x0MTNUOEFTUkpxY1VfQy1EdC1oc1ROWllsZndjTkhRRS05N2hQX0tkLVBWY08xeUZsS3BIczFkT0ZBMUdlMncxNHlhV2NRbHkxQlhiSS0tTQ?oc=5\" target=\"_blank\">Искусственный интеллект в 2027‑м: семь прогнозов экспертов</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "искусственный интеллект"
+      ]
+    },
+    {
+      "title": "50 ИИ-врачей, точность выше 90%: как Китай развивает ИИ-больницу нового поколения - ВФокусе Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDMyV2xReG5ud0JlbHA0d1VxRzZzbUhrMGVwbjR1aGU1UjVQVjNIdzdqMWtsd0ZjVGFfOExHTU1Kd3pySl9LQ1o5ejdweTNKTnd1Wm8xRU5iWENYeDAxNWRVdlVnby1jd0x6VGE5bDk3TTZ6WWVEWmhTQkxreTk2bElUY1ZNZkdlS2pxQ0t0SHNuTnRwMnJlNWJNR0h1UF9FdWhrLUpjUDJhbzc4dFdEV3R2MmRRYkhrNjA4?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T10:31:32",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDMyV2xReG5ud0JlbHA0d1VxRzZzbUhrMGVwbjR1aGU1UjVQVjNIdzdqMWtsd0ZjVGFfOExHTU1Kd3pySl9LQ1o5ejdweTNKTnd1Wm8xRU5iWENYeDAxNWRVdlVnby1jd0x6VGE5bDk3TTZ6WWVEWmhTQkxreTk2bElUY1ZNZkdlS2pxQ0t0SHNuTnRwMnJlNWJNR0h1UF9FdWhrLUpjUDJhbzc4dFdEV3R2MmRRYkhrNjA4?oc=5\" target=\"_blank\">50 ИИ-врачей, точность выше 90%: как Китай развивает ИИ-больницу нового поколения</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ВФокусе Mail</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "От «ИИ» до нового «Пчеловода»: Названы самые ожидаемые иностранные фильмы 2027 года - Национальная Служба Новостей",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaU9PaC1neXp5dXh3dXhQQ2o2WG9UbGtqZ1ZFYzZ0ZFNJWFIxMU81M3hoY3ZQZGRfUG5IZmZLRm1pazJ3RVF1TmJ2VUN4dWo1UmdLajJ6a2pyd1lVMXEydXFfbEw3bHd2akMyZUp4Z255bHJiQjhFREVtRkFnVGhVZHVNckFCTlczZnNpU2h4QzBFZmJjdElvbVVpY3VWU1NKbFhTTtIBqgFBVV95cUxPR01UVDlDSnM0cGZaa2JwdTAxSmh2YkJ3ZEpiV2w1N1dqZDlQNlZBUUtlYzJfS0N6aFZMYzN0Y1p2MkM0WDFGM3RLTGd0R1Q3M1pQRDFFaERxWXU0ZXROYTN3dXZDQWwzREJ1YWNfRW9WemF4VzV3N2hnRUxlNFJrcEoyNzFuX3oyRHY4OHNPLVVLUHJvREI5SXBpZV9ybUZSUzdUVk9TTEhPdw?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T07:30:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPaU9PaC1neXp5dXh3dXhQQ2o2WG9UbGtqZ1ZFYzZ0ZFNJWFIxMU81M3hoY3ZQZGRfUG5IZmZLRm1pazJ3RVF1TmJ2VUN4dWo1UmdLajJ6a2pyd1lVMXEydXFfbEw3bHd2akMyZUp4Z255bHJiQjhFREVtRkFnVGhVZHVNckFCTlczZnNpU2h4QzBFZmJjdElvbVVpY3VWU1NKbFhTTtIBqgFBVV95cUxPR01UVDlDSnM0cGZaa2JwdTAxSmh2YkJ3ZEpiV2w1N1dqZDlQNlZBUUtlYzJfS0N6aFZMYzN0Y1p2MkM0WDFGM3RLTGd0R1Q3M1pQRDFFaERxWXU0ZXROYTN3dXZDQWwzREJ1YWNfRW9WemF4VzV3N2hnRUxlNFJrcEoyNzFuX3oyRHY4OHNPLVVLUHJvREI5SXBpZV9ybUZSUzdUVk9TTEhPdw?oc=5\" target=\"_blank\">От «ИИ» до нового «Пчеловода»: Названы самые ожидаемые иностранные фильмы 2027 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Национальная Служба Новостей</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Курс по ИИ введут во всех школах России с января 2027 года - Интерфакс",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnOHI4OWJYRmNBU2FtNkZucUx4enM2NGFzYXJBUHYtdHhfVUVuLTdVQjJYTTBrd3p3U096Sk5YV3JnR3FoOHpTNlQtbnFCUGPSAUtBVV95cUxNdXdiRFVZLUVtenEwazBPNkFGUEdPZVhqUXB5QmFXYlk1ZEIwdkpGNjV5UVpoVFMtMjJCbTVEMzVCaHJwRzJuUnVqTWs?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T01:14:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnOHI4OWJYRmNBU2FtNkZucUx4enM2NGFzYXJBUHYtdHhfVUVuLTdVQjJYTTBrd3p3U096Sk5YV3JnR3FoOHpTNlQtbnFCUGPSAUtBVV95cUxNdXdiRFVZLUVtenEwazBPNkFGUEdPZVhqUXB5QmFXYlk1ZEIwdkpGNjV5UVpoVFMtMjJCbTVEMzVCaHJwRzJuUnVqTWs?oc=5\" target=\"_blank\">Курс по ИИ введут во всех школах России с января 2027 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Интерфакс</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "«Это битва человечества против ИИ»: глава Microsoft AI предсказал серию кризисов и вынужденное замедление нейросетей в 2027 году - iXBT.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1QzR2JHZGlkOXJGNE9WOVM0MS1NcFl3OUlyRDlnRjhta1dieTFsMlpDVlE3b2I2QVFYbE5YOXRtZzJreGxRQ1RRZ1JTMG5RcW1GZkVialdzRW5Pb0YtdHhRMEp5S2NTSGxvcjFoeFhMZnE3Vzc1cDF3bkt2ZEZ6dkpLQTVSX2dvcDVMaHNEc3dCN0lSOUlHNzk3MWJ5N2ZQX3U1NHhjeXhmZW90a0tBZkdNVkN2bnQ4WWxxaGxxcGlYUV9fQTNJd1JwaXpJMHo4ZVpVRWo3ZUMtbGI5SUduQWhTQ3VvOGt0ejYza0htZExxd2dYY19ISFJVelnSAYICQVVfeXFMUE4yV1BEZXNnRUtHdFJ3MGQyeHhxWGY5NmNQSDkyYktSVVYzWWUycW44UWFKTmlTN1dKWC0wYUV0TmZpMjdWOE5obHZJZlpBS2M1aDNhSnBCZTNGTmlBaWFQMDE3bmF2X01iWlhheWJmcjkxNkVCZVJ3dFNfZXdNSGEyc3l5QThROWNvTGZpZjI3a0NvY2xWdExabW5WRHRfVHRIelFJSGhjbW1fMDRkZXdtekZCYnlkOGMyck1uV2NGUXV4SVNVckRvMmoydlNTdFdnOVJ1OGotTm93T0otWnhpeGtPdm10U2wzLVhiVzFyZVlONFphLUVJaFFsdlBOZlFn?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T07:22:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1QzR2JHZGlkOXJGNE9WOVM0MS1NcFl3OUlyRDlnRjhta1dieTFsMlpDVlE3b2I2QVFYbE5YOXRtZzJreGxRQ1RRZ1JTMG5RcW1GZkVialdzRW5Pb0YtdHhRMEp5S2NTSGxvcjFoeFhMZnE3Vzc1cDF3bkt2ZEZ6dkpLQTVSX2dvcDVMaHNEc3dCN0lSOUlHNzk3MWJ5N2ZQX3U1NHhjeXhmZW90a0tBZkdNVkN2bnQ4WWxxaGxxcGlYUV9fQTNJd1JwaXpJMHo4ZVpVRWo3ZUMtbGI5SUduQWhTQ3VvOGt0ejYza0htZExxd2dYY19ISFJVelnSAYICQVVfeXFMUE4yV1BEZXNnRUtHdFJ3MGQyeHhxWGY5NmNQSDkyYktSVVYzWWUycW44UWFKTmlTN1dKWC0wYUV0TmZpMjdWOE5obHZJZlpBS2M1aDNhSnBCZTNGTmlBaWFQMDE3bmF2X01iWlhheWJmcjkxNkVCZVJ3dFNfZXdNSGEyc3l5QThROWNvTGZpZjI3a0NvY2xWdExabW5WRHRfVHRIelFJSGhjbW1fMDRkZXdtekZCYnlkOGMyck1uV2NGUXV4SVNVckRvMmoydlNTdFdnOVJ1OGotTm93T0otWnhpeGtPdm10U2wzLVhiVzFyZVlONFphLUVJaFFsdlBOZlFn?oc=5\" target=\"_blank\">«Это битва человечества против ИИ»: глава Microsoft AI предсказал серию кризисов и вынужденное замедление нейросетей в 2027 году</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iXBT.com</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "AI",
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Из-за развития ИИ навыки программирования стали практически бесполезными — разработчик Microsoft - Клуб DNS",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHNTMHVYTmN0aE1tZW85dWVQcjJXOWpsai1rVDJJZFZRNEVEWWw0c2FSVU5KSVFGSWI2em9BYUVTYWs2LWxiMnl0c0lVeE91RW1IQUhuOGI0T3dNUnZTY09HVkp6TC11Yy1wcy0xQnNldV9ZQVZrU0xCeFJKYXEwU0hkWUU2aVE4NXdJYWpvcl8yUG81TkxzMjc3a0ZsU3RJSGE4OFhtMkdVRmxKcllFM1NlNjJ0MGo4cDJfb2RKaEs3emp5ODNsatIBzgFBVV95cUxQaUNIT1gtdDNWWUt6eEF1V2wySE52M0hFcHBValZMVFFmckJxNnNxWkRuZzVmcEdFemZjMjdpSjV3cEVDdlFSZG1RMlJvMFJ3b1RsQWhaZjRFeFFKdmtjTENnQmpXcUkxUThXbno3ZGNnUHZwa0EyYmVlSWJlRXBRdVBsb2VlWGU1b2UxXzkyZDNrVEF6T2FzRTdHQXhqbHJLSEFMM0l6TmNJb0prYnA2OVVfV096dnFxd0xlV0pwOW5DUEJycmNiY0JKOGxrQQ?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T11:05:23",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHNTMHVYTmN0aE1tZW85dWVQcjJXOWpsai1rVDJJZFZRNEVEWWw0c2FSVU5KSVFGSWI2em9BYUVTYWs2LWxiMnl0c0lVeE91RW1IQUhuOGI0T3dNUnZTY09HVkp6TC11Yy1wcy0xQnNldV9ZQVZrU0xCeFJKYXEwU0hkWUU2aVE4NXdJYWpvcl8yUG81TkxzMjc3a0ZsU3RJSGE4OFhtMkdVRmxKcllFM1NlNjJ0MGo4cDJfb2RKaEs3emp5ODNsatIBzgFBVV95cUxQaUNIT1gtdDNWWUt6eEF1V2wySE52M0hFcHBValZMVFFmckJxNnNxWkRuZzVmcEdFemZjMjdpSjV3cEVDdlFSZG1RMlJvMFJ3b1RsQWhaZjRFeFFKdmtjTENnQmpXcUkxUThXbno3ZGNnUHZwa0EyYmVlSWJlRXBRdVBsb2VlWGU1b2UxXzkyZDNrVEF6T2FzRTdHQXhqbHJLSEFMM0l6TmNJb0prYnA2OVVfV096dnFxd0xlV0pwOW5DUEJycmNiY0JKOGxrQQ?oc=5\" target=\"_blank\">Из-за развития ИИ навыки программирования стали практически бесполезными — разработчик Microsoft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Клуб DNS</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "В Калининграде я собрал ИИ-редакцию - Клопс",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWIwbVFpVVU1UWJRWlh5RnpsODZRc2VVS3ZoZTJyeXNGRlBtMHZvcE9LY1pNMVp4dDhQLVBCZEN0aTJ1MUJmTmN5YjFfVWRwbDFWVnRJSWsxZDgxSjJ1b1FPVTQ5Vk5NbllQRzQ1bnA5VGJMamZJd0pvbGxXNFF6Q2JYMUx0NFFDcUdUbU1rcFdEVXhMWC1KSmd1TFpiRExJam51RHotd0J5QlJlYTVfb1RBR2hLVEtVOVl6Vl95Qk9HdHJNWk9v?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T05:41:35",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWIwbVFpVVU1UWJRWlh5RnpsODZRc2VVS3ZoZTJyeXNGRlBtMHZvcE9LY1pNMVp4dDhQLVBCZEN0aTJ1MUJmTmN5YjFfVWRwbDFWVnRJSWsxZDgxSjJ1b1FPVTQ5Vk5NbllQRzQ1bnA5VGJMamZJd0pvbGxXNFF6Q2JYMUx0NFFDcUdUbU1rcFdEVXhMWC1KSmd1TFpiRExJam51RHotd0J5QlJlYTVfb1RBR2hLVEtVOVl6Vl95Qk9HdHJNWk9v?oc=5\" target=\"_blank\">В Калининграде я собрал ИИ-редакцию</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Клопс</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Почему разработчик Microsoft предпочитает утилиты от ИИ - Tproger",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3lCcXJ2Q2hXWFdZeDlSMXVtSXRZU1dxWnZ6VnpSWGl0UU5hc0VDRGNON2NvU2Z3WGdBYTVDbV95ZlhPVEkzLXlhakxTeGRqTFM1LV93Qk1PWFhHaG85cjdXZ2YxdFRXbkRHR09CdlcwTUNBc1U3MHFjQWJ3UXlaTkNlVVdLdGNTQk9xUERWTjhxNE0?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T07:29:41",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3lCcXJ2Q2hXWFdZeDlSMXVtSXRZU1dxWnZ6VnpSWGl0UU5hc0VDRGNON2NvU2Z3WGdBYTVDbV95ZlhPVEkzLXlhakxTeGRqTFM1LV93Qk1PWFhHaG85cjdXZ2YxdFRXbkRHR09CdlcwTUNBc1U3MHFjQWJ3UXlaTkNlVVdLdGNTQk9xUERWTjhxNE0?oc=5\" target=\"_blank\">Почему разработчик Microsoft предпочитает утилиты от ИИ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tproger</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Новая ИИ-модель Маска Grok 5 превосходит конкурентов в инженерных задачах - Компьютерра",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWnNhaGdUX05GR0hvSjh0ZWViTHliUEhQUEpadlUwSVJXY05DTFJwd0pyeEtlUEJob3QtRTVGUjVFNUQxTTZKTDJjdE9UTlBYTElCUHhuZ0hIVml0OU9hX1hKWXN0N0x4ckVHbl9OX015eGY5MHRYb2VjVWdBMk5IcjhaY0xIOXh1RVUtV1U2N2NWM3NwdjU5TGMwWU5RdjJRR0xfdm9wZk9ianBFYnc?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T06:34:01",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPWnNhaGdUX05GR0hvSjh0ZWViTHliUEhQUEpadlUwSVJXY05DTFJwd0pyeEtlUEJob3QtRTVGUjVFNUQxTTZKTDJjdE9UTlBYTElCUHhuZ0hIVml0OU9hX1hKWXN0N0x4ckVHbl9OX015eGY5MHRYb2VjVWdBMk5IcjhaY0xIOXh1RVUtV1U2N2NWM3NwdjU5TGMwWU5RdjJRR0xfdm9wZk9ianBFYnc?oc=5\" target=\"_blank\">Новая ИИ-модель Маска Grok 5 превосходит конкурентов в инженерных задачах</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Компьютерра</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Рэнди Уотт заявил, что новые модели ИИ могут свести на нет частную жизнь - Newsroom24",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWeWtwdXFfT2pBdjBGSnZCa2VnZGpaUEJtNER0ajVfb21KNFI3Y3ZVV05BRDdxMWlhb1B0aW9lYWZLa0JIbUlBdm1WS2ZtTGoyX2ZjMERxMmlxUkdQTy1ZNGdtMFdqMDA?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T12:32:52",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWeWtwdXFfT2pBdjBGSnZCa2VnZGpaUEJtNER0ajVfb21KNFI3Y3ZVV05BRDdxMWlhb1B0aW9lYWZLa0JIbUlBdm1WS2ZtTGoyX2ZjMERxMmlxUkdQTy1ZNGdtMFdqMDA?oc=5\" target=\"_blank\">Рэнди Уотт заявил, что новые модели ИИ могут свести на нет частную жизнь</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsroom24</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    },
+    {
+      "title": "Бум ИИ разогнал экспортный рост Южной Кореи до рекорда за 53 года - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzlNUzFnWUpkZXJXekM3a0dPNVVKR2xMdTBPMFF0NXhyM3ZSclU3UUpaYlZub21MRmd0c0tDUzNrdUFvcmM5X0xoWUlDWXJ4bTI4SHo3RUFtdHMxd092UGZGMDNqLUVXYS1FcE9aQ1Bfa05IVTNIWFU3LXRkSVA4TklaZzVQMFZsdEZHZDl3R3dObm50bDJaQkhqOHhWaXFtTnQ4YkVR?oc=5",
+      "source": "Google News",
+      "published": "2027-01-01T10:54:37",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzlNUzFnWUpkZXJXekM3a0dPNVVKR2xMdTBPMFF0NXhyM3ZSclU3UUpaYlZub21MRmd0c0tDUzNrdUFvcmM5X0xoWUlDWXJ4bTI4SHo3RUFtdHMxd092UGZGMDNqLUVXYS1FcE9aQ1Bfa05IVTNIWFU3LXRkSVA4TklaZzVQMFZsdEZHZDl3R3dObm50bDJaQkhqOHhWaXFtTnQ4YkVR?oc=5\" target=\"_blank\">Бум ИИ разогнал экспортный рост Южной Кореи до рекорда за 53 года</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+      "tags": [
+        "google_news"
+      ],
+      "category": "google_news",
+      "search_topic": "ИИ",
+      "matched_keywords": [
+        "ИИ"
+      ]
+    }
+  ],
+  "groups": {
+    "by_source": {
+      "Habr_AI": 6,
+      "3DNews": 5,
+      "VC_ru_Технологии": 2,
+      "Google News": 13
+    },
+    "by_category": {
+      "tech_news": 11,
+      "ai_and_regulation": 2,
+      "google_news": 13
+    },
+    "by_keyword": {
+      "ИИ": 24,
+      "AI": 4,
+      "искусственный интеллект": 2,
+      "регулирование": 1
+    }
+  }
+}
